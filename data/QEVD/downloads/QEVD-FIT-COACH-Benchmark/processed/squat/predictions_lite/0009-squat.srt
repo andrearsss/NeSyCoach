@@ -1,0 +1,12 @@
+1
+00:00:00,300 --> 00:00:05,300
+Your feet are too narrow, widen your stance!
+
+2
+00:00:06,300 --> 00:00:11,300
+Your knees are too far apart, keep them a little closer
+
+3
+00:00:16,966 --> 00:00:18,300
+Your feet are too narrow, widen your stance!
+

@@ -1,0 +1,4 @@
+1
+00:00:06,200 --> 00:00:11,200
+Keep your back straight!
+

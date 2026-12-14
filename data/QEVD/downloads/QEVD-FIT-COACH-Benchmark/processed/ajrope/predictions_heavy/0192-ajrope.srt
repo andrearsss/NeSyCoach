@@ -1,0 +1,8 @@
+1
+00:00:03,666 --> 00:00:08,666
+Keep your back straight!
+
+2
+00:00:16,333 --> 00:00:21,333
+Keep your back straight!
+

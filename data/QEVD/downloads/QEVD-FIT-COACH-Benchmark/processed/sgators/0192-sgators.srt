@@ -1,0 +1,12 @@
+1
+00:00:07,667 --> 00:00:09,834
+Try to slow down a little bit!
+
+2
+00:00:10,500 --> 00:00:12,700
+A little bit slower please!
+
+3
+00:00:15,867 --> 00:00:17,933
+Next time try to go a bit slower!
+

@@ -1,0 +1,392 @@
+{
+  "exercises": [
+    {
+      "label": "squat",
+      "phases": [
+        {
+          "code": "DESCENDING",
+          "expr": "$hip_velocity < -0.2",
+          "checks": [
+            {
+              "errorCode": "ERROR_FORWARD_LEAN",
+              "errorDesc": "Torso leaning too far forward",
+              "severity": 1,
+              "expr": "$trunk_f_lean > 35",
+              "correction": { "code": "MAINTAIN_TORSO_UPRIGHT", "desc": "Keep chest up and spine aligned", "priority": 2 }
+            },
+            {
+              "errorCode": "ERROR_KNEES_NARROW",
+              "errorDesc": "Knees collapsing inward (valgus)",
+              "severity": 3,
+              "expr": "$knee_distance < 0.2",
+              "correction": { "code": "DRIVE_KNEES_OUT", "desc": "Your stance is too narrow, push knees further apart!", "priority": 1 }
+            },
+            {
+              "errorCode": "ERROR_KNEES_WIDE",
+              "errorDesc": "Knees bowing outward too far (varus)",
+              "severity": 3,
+              "expr": "$knee_distance > 0.50",
+              "correction": { "code": "DRIVE_KNEES_IN", "desc": "Your knees are too far apart, keep them a little closer", "priority": 2 }
+            },
+            {
+              "errorCode": "ERROR_ANKLES_NARROW",
+              "errorDesc": "Stance too narrow",
+              "severity": 3,
+              "expr": "$ankle_distance < 0.35",
+              "correction": { "code": "WIDEN_STANCE", "desc": "Your feet are too narrow, widen your stance!", "priority": 2 }
+            }
+          ]
+        },
+        {
+          "code": "ASCENDING",
+          "expr": "$hip_velocity >= 0.2",
+          "checks": [
+            {
+              "errorCode": "ERROR_KNEES_NARROW",
+              "errorDesc": "Knees collapsing inward (valgus)",
+              "severity": 3,
+              "expr": "$knee_distance < 0.2",
+              "correction": { "code": "DRIVE_KNEES_OUT", "desc": "Your stance is too narrow, push knees further apart!", "priority": 1 }
+            },
+            {
+              "errorCode": "ERROR_KNEES_WIDE",
+              "errorDesc": "Knees bowing outward too far (varus)",
+              "severity": 3,
+              "expr": "$knee_distance > 0.50",
+              "correction": { "code": "DRIVE_KNEES_IN", "desc": "Your knees are too far apart, keep them a little closer", "priority": 2 }
+            },
+            {
+              "errorCode": "ERROR_ANKLES_NARROW",
+              "errorDesc": "Stance too narrow",
+              "severity": 3,
+              "expr": "$ankle_distance < 0.35",
+              "correction": { "code": "WIDEN_STANCE", "desc": "Your feet are too narrow, widen your stance!", "priority": 2 }
+            }
+          ]
+        },
+        {
+          "code": "STANDING",
+          "expr": "abs($hip_velocity) <= 0.2 AND $hip_angle > 150",
+          "checks": [
+            {
+              "errorCode": "ERROR_KNEES_NARROW",
+              "errorDesc": "Knees collapsing inward (valgus)",
+              "severity": 3,
+              "expr": "$knee_distance < 0.2",
+              "correction": { "code": "DRIVE_KNEES_OUT", "desc": "Your stance is too narrow, push knees further apart!", "priority": 1 }
+            },
+            {
+              "errorCode": "ERROR_KNEES_WIDE",
+              "errorDesc": "Knees bowing outward too far (varus)",
+              "severity": 3,
+              "expr": "$knee_distance > 0.50",
+              "correction": { "code": "DRIVE_KNEES_IN", "desc": "Your knees are too far apart, keep them a little closer", "priority": 2 }
+            },
+            {
+              "errorCode": "ERROR_ANKLES_NARROW",
+              "errorDesc": "Stance too narrow",
+              "severity": 3,
+              "expr": "$ankle_distance < 0.35",
+              "correction": { "code": "WIDEN_STANCE", "desc": "Your feet are too narrow, widen your stance!", "priority": 2 }
+            }
+          ]
+        },
+        {
+          "code": "DEEP_SQUAT",
+          "expr": "abs($hip_velocity) <= 0.2 AND $hip_angle <= 150",
+          "checks": [
+            {
+              "errorCode": "ERROR_POOR_DEPTH",
+              "errorDesc": "Insufficient squat depth",
+              "severity": 2,
+              "expr": "$hip_angle > 100",
+              "correction": { "code": "INCREASE_DEPTH", "desc": "Your squats are too shallow, try to squat deeper!", "priority": 1 }
+            },
+            {
+              "errorCode": "ERROR_KNEES_NARROW",
+              "errorDesc": "Knees collapsing inward (valgus)",
+              "severity": 3,
+              "expr": "$knee_distance < 0.2",
+              "correction": { "code": "DRIVE_KNEES_OUT", "desc": "Your stance is too narrow, push knees further apart!", "priority": 1 }
+            },
+            {
+              "errorCode": "ERROR_KNEES_WIDE",
+              "errorDesc": "Knees bowing outward too far (varus)",
+              "severity": 3,
+              "expr": "$knee_distance > 0.50",
+              "correction": { "code": "DRIVE_KNEES_IN", "desc": "Your knees are too far apart, keep them a little closer", "priority": 2 }
+            },
+            {
+              "errorCode": "ERROR_ANKLES_NARROW",
+              "errorDesc": "Stance too narrow",
+              "severity": 3,
+              "expr": "$ankle_distance < 0.35",
+              "correction": { "code": "WIDEN_STANCE", "desc": "Your feet are too narrow, widen your stance!", "priority": 2 }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "ttouchers",
+      "phases": [
+        {
+          "code": "STANDING",
+          "expr": "$trunk_f_lean < 50",
+          "checks": [
+            {
+              "errorCode": "ERROR_KNEE_FAR",
+              "errorDesc": "Knees and feet too further apart",
+              "severity": 2,
+              "expr": "$ankle_distance > 0.45",
+              "correction": { "code": "KNEES_CLOSER", "desc": "Keep your knees and feet closer together", "priority": 3 }
+            }
+          ]
+        },
+        {
+          "code": "STRETCH_HOLD",
+          "expr": "$trunk_f_lean >= 50",
+          "checks": [
+            {
+              "errorCode": "ERROR_BENT_KNEES",
+              "errorDesc": "Knees bending during stretch",
+              "severity": 1,
+              "expr": "$knee_angle < 100",
+              "correction": { "code": "LOCK_KNEES_SOFTLY", "desc": "Keep your legs straight!", "priority": 2 }
+            },
+            {
+              "errorCode": "ERROR_TOUCH_TOES",
+              "errorDesc": "Not touching toes",
+              "severity": 3,
+              "expr": "$wrist_feet_distance > 0.35",
+              "correction": { "code": "TOUCH_TOES", "desc": "Stretch further and try to touch your toes!", "priority": 3 }
+            },
+            {
+              "errorCode": "ERROR_KNEE_FAR",
+              "errorDesc": "Knees and feet too further apart",
+              "severity": 2,
+              "expr": "$ankle_distance > 0.45",
+              "correction": { "code": "KNEES_CLOSER", "desc": "Keep your knees and feet closer together", "priority": 3 }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "gmornings",
+      "phases": [
+        {
+          "code": "STANDING",
+          "expr": "$trunk_f_lean <= 10",
+          "checks": [
+            {
+              "errorCode": "ERROR_GM_ELBOWS_FORWARD",
+              "errorDesc": "Elbows not positioned behind the head",
+              "severity": 2,
+              "expr": "$elbow_head_offset > 0.2",
+              "correction": { "code": "GM_ELBOWS_BACK", "desc": "Pull your elbows back behind your head and keep them wide and straight", "priority": 3 }
+            },
+            {
+              "errorCode": "ERROR_GM_WIDE_STANCE",
+              "errorDesc": "Stance too wide",
+              "severity": 2,
+              "expr": "$ankle_distance > 0.55",
+              "correction": { "code": "GM_NARROW_STANCE", "desc": "Bring your feet closer together, about hip-width apart!", "priority": 3 }
+            }
+          ]
+        },
+        {
+          "code": "BOTTOM",
+          "expr": "$trunk_f_lean > 10",
+          "checks": [
+            {
+              "errorCode": "ERROR_GM_POOR_DEPTH",
+              "errorDesc": "Insufficient hip hinge depth",
+              "severity": 3,
+              "expr": "$trunk_f_lean < 65",
+              "correction": { "code": "GM_INCREASE_DEPTH", "desc": "Keep your back straight and bend lower, hinging at the hips", "priority": 1 }
+            },
+            {
+              "errorCode": "ERROR_GM_BENT_KNEES",
+              "errorDesc": "Knees bending too much during hinge",
+              "severity": 2,
+              "expr": "$knee_angle < 110",
+              "correction": { "code": "GM_SOFT_KNEES", "desc": "Keep a slight bend in the knees, but do not squat down!", "priority": 2 }
+            },
+            {
+              "errorCode": "ERROR_GM_WIDE_STANCE",
+              "errorDesc": "Stance too wide",
+              "severity": 2,
+              "expr": "$ankle_distance > 0.55",
+              "correction": { "code": "GM_NARROW_STANCE", "desc": "Bring your feet closer together, about hip-width apart!", "priority": 3 }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "bsquat",
+      "phases": [
+        {
+          "code": "PUNCH_TIMEOUT",
+          "expr": "$punch_timeout = true",
+          "checks": [
+            {
+              "errorCode": "ERROR_BS_NO_PUNCH",
+              "errorDesc": "Arm not extended into a punch at the top",
+              "severity": 2,
+              "expr": "true",
+              "correction": { "code": "BS_PUNCH", "desc": "Punch it out at the top of the squat!", "priority": 2 }
+            }
+          ]
+        },
+        {
+          "code": "DESCENDING",
+          "expr": "$punch_timeout <> true AND $hip_velocity < -0.2",
+          "checks": [
+            {
+              "errorCode": "ERROR_BS_FORWARD_LEAN",
+              "errorDesc": "Torso leaning too far forward during the squat",
+              "severity": 2,
+              "expr": "$trunk_f_lean > 45",
+              "correction": { "code": "BS_TORSO_UPRIGHT", "desc": "Keep your chest up and back straight!", "priority": 2 }
+            }
+          ]
+        },
+        {
+          "code": "ASCENDING",
+          "expr": "$punch_timeout <> true AND $hip_velocity > 0.2",
+          "checks": [
+            {
+              "errorCode": "ERROR_BS_FORWARD_LEAN",
+              "errorDesc": "Torso leaning too far forward during the squat",
+              "severity": 2,
+              "expr": "$trunk_f_lean > 45",
+              "correction": { "code": "BS_TORSO_UPRIGHT", "desc": "Keep your chest up and back straight!", "priority": 2 }
+            }
+          ]
+        },
+        {
+          "code": "STANDING",
+          "expr": "$punch_timeout <> true AND abs($hip_velocity) <= 0.2 AND $hip_angle > 150",
+          "checks": []
+        },
+        {
+          "code": "DEEP_SQUAT",
+          "expr": "$punch_timeout <> true AND abs($hip_velocity) <= 0.2 AND $hip_angle <= 150",
+          "checks": [
+            {
+              "errorCode": "ERROR_BS_POOR_DEPTH",
+              "errorDesc": "Insufficient squat depth",
+              "severity": 2,
+              "expr": "$hip_angle > 110",
+              "correction": { "code": "BS_INCREASE_DEPTH", "desc": "Squat deeper, thighs parallel to the floor!", "priority": 1 }
+            },
+            {
+              "errorCode": "ERROR_BS_TOO_DEEP",
+              "errorDesc": "Squatting too deep",
+              "severity": 1,
+              "expr": "$hip_angle < 70",
+              "correction": { "code": "BS_LESS_DEPTH", "desc": "No need to go that low, keep it a controlled squat.", "priority": 3 }
+            },
+            {
+              "errorCode": "ERROR_BS_FORWARD_LEAN",
+              "errorDesc": "Torso leaning too far forward during the squat",
+              "severity": 2,
+              "expr": "$trunk_f_lean > 45",
+              "correction": { "code": "BS_TORSO_UPRIGHT", "desc": "Keep your chest up and back straight!", "priority": 2 }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "hknees",
+      "phases": [
+        {
+          "code": "DOWN",
+          "expr": "$hip_angle >= 140",
+          "checks": [
+            {
+              "errorCode": "ERROR_HK_HANDS",
+              "errorDesc": "Hands hanging too low",
+              "severity": 1,
+              "expr": "$wrist_hip_vertical > 0.25",
+              "correction": { "code": "HK_HANDS_UP", "desc": "Keep your hands up in front of you!", "priority": 2 }
+            }
+          ]
+        },
+        {
+          "code": "KNEE_UP",
+          "expr": "$hip_angle < 140",
+          "checks": [
+            {
+              "errorCode": "ERROR_HK_LOW_KNEE",
+              "errorDesc": "Knee not raised high enough",
+              "severity": 3,
+              "expr": "$hip_knee_vertical > 0.20",
+              "correction": { "code": "HK_KNEES_UP", "desc": "Get those knees higher, up to waist height!", "priority": 1 }
+            },
+            {
+              "errorCode": "ERROR_HK_HANDS",
+              "errorDesc": "Hands hanging too low",
+              "severity": 1,
+              "expr": "$wrist_hip_vertical > 0.25",
+              "correction": { "code": "HK_HANDS_UP", "desc": "Keep your hands up in front of you!", "priority": 2 }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "ajrope",
+      "phases": [
+        {
+          "code": "ACTIVE",
+          "expr": "true",
+          "checks": [
+            {
+              "errorCode": "ERROR_AJ_ARMS_CLOSE",
+              "errorDesc": "Arms held too close to the body",
+              "severity": 2,
+              "expr": "$wrist_body_distance < 0.15",
+              "correction": { "code": "AJ_ARMS_OUT", "desc": "Keep your arms further away from your body!", "priority": 1 }
+            },
+            {
+              "errorCode": "ERROR_AJ_BACK",
+              "errorDesc": "Back not upright during skipping",
+              "severity": 1,
+              "expr": "$trunk_f_lean > 20",
+              "correction": { "code": "AJ_BACK_STRAIGHT", "desc": "Keep your back straight!", "priority": 2 }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "sgators",
+      "phases": [
+        {
+          "code": "ACTIVE",
+          "expr": "true",
+          "checks": [
+            {
+              "errorCode": "ERROR_SG_HANDS_HEAD",
+              "errorDesc": "Hands not kept behind the head",
+              "severity": 2,
+              "expr": "$wrist_head_distance > 0.35",
+              "correction": { "code": "SG_HANDS_HEAD", "desc": "Keep your hands behind your head!", "priority": 1 }
+            },
+            {
+              "errorCode": "ERROR_SG_CHEST",
+              "errorDesc": "Chest not kept up",
+              "severity": 1,
+              "expr": "$trunk_f_lean > 20",
+              "correction": { "code": "SG_CHEST_UP", "desc": "Keep your chest up!", "priority": 2 }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

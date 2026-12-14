@@ -1,0 +1,963 @@
+{
+  "clips": {
+    "0006-squat": {
+      "overlapping_pairs": 3,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 5,
+      "true_positives": 3,
+      "matched_gt_count": 3,
+      "matched_pred_count": 3,
+      "false_negatives_count": 0,
+      "false_positives_count": 2,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "13.00-13.00s",
+          "text": "Jump a little higher, but let's see some real squats."
+        },
+        {
+          "time": "16.67-16.67s",
+          "text": "Let's try to do more reps next time."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.59999999999988,
+        "recall": 0.9999999999996666,
+        "f1": 0.7499999999993436
+      },
+      "scores": [
+        {
+          "gt_time": "2.80-2.80s",
+          "gt_text": "Your stance is too narrow and your squats are too shallow!",
+          "pred_text": "Nice! Let's keep moving. Let's go!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8582463264465332,
+              "recall": 0.8453641533851624,
+              "f1": 0.8517565727233887
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.04201680672268908
+          }
+        },
+        {
+          "gt_time": "7.47-7.47s",
+          "gt_text": "Good! That's a deeper squat! But your stance is too narrow, widen out!",
+          "pred_text": "Real fast, but make sure you squat all the way down!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8771519660949707,
+              "recall": 0.8587894439697266,
+              "f1": 0.8678736090660095
+            },
+            "rouge": {
+              "precision": 0.09090909090909091,
+              "recall": 0.07142857142857142,
+              "f1": 0.08
+            },
+            "meteor": 0.1142857142857143
+          }
+        },
+        {
+          "gt_time": "10.23-10.23s",
+          "gt_text": "Yes! That's it! Good stance! Now try going even deeper into your squat!",
+          "pred_text": "I want to see you squat lower!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8833470940589905,
+              "recall": 0.8576402068138123,
+              "f1": 0.8703038692474365
+            },
+            "rouge": {
+              "precision": 0.14285714285714285,
+              "recall": 0.07142857142857142,
+              "f1": 0.09523809523809523
+            },
+            "meteor": 0.058823529411764705
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8729151288668314,
+          "recall": 0.8539312680562338,
+          "f1": 0.8633113503456116
+        },
+        "rouge": {
+          "precision": 0.07792207792207792,
+          "recall": 0.047619047619047616,
+          "f1": 0.058412698412698416
+        },
+        "meteor": 0.07170868347338936
+      }
+    },
+    "0009-squat": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 5,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 5,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "5.00-5.00s",
+          "text": "I love your squat form! Now try to add in a quick snap to the front!"
+        },
+        {
+          "time": "7.92-7.92s",
+          "text": "Good."
+        },
+        {
+          "time": "9.67-9.67s",
+          "text": "Nice."
+        },
+        {
+          "time": "11.67-11.67s",
+          "text": "Even stronger than before!"
+        },
+        {
+          "time": "15.92-15.92s",
+          "text": "You are crushing these squats!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0010-squat": {
+      "overlapping_pairs": 5,
+      "total_gt_subtitles": 5,
+      "total_pred_subtitles": 7,
+      "true_positives": 5,
+      "matched_gt_count": 5,
+      "matched_pred_count": 5,
+      "false_negatives_count": 0,
+      "false_positives_count": 2,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "18.00-18.00s",
+          "text": "20"
+        },
+        {
+          "time": "20.08-20.08s",
+          "text": "That was a good session! Keep on squatting!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.7142857142856123,
+        "recall": 0.9999999999997999,
+        "f1": 0.8333333333327083
+      },
+      "scores": [
+        {
+          "gt_time": "3.23-3.23s",
+          "gt_text": "Yes! Now try to go deeper with your squats!",
+          "pred_text": "Great work! You are at ten reps! Keep going!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8860577344894409,
+              "recall": 0.8922945857048035,
+              "f1": 0.8891652226448059
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.13513513513513514
+          }
+        },
+        {
+          "gt_time": "5.77-5.77s",
+          "gt_text": "That's better! Now widen out the space between your feet!",
+          "pred_text": "Wow, you are crushing these squats!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.872951328754425,
+              "recall": 0.8608049154281616,
+              "f1": 0.8668355941772461
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.04
+          }
+        },
+        {
+          "gt_time": "8.77-8.77s",
+          "gt_text": "Hmm your stance is still too narrow! Widen out champ!",
+          "pred_text": "Now you are at fifteen! Keep going!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9003621339797974,
+              "recall": 0.870964527130127,
+              "f1": 0.8854194283485413
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.08547008547008547
+          }
+        },
+        {
+          "gt_time": "12.33-12.33s",
+          "gt_text": "I am waiting! Widen out!",
+          "pred_text": "That is how you do it!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8507459163665771,
+              "recall": 0.8518460988998413,
+              "f1": 0.8512956500053406
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.07142857142857142
+          }
+        },
+        {
+          "gt_time": "17.57-17.57s",
+          "gt_text": "Good effort! But try to widen your stance next time.",
+          "pred_text": "20",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8275473117828369,
+              "recall": 0.8183798789978027,
+              "f1": 0.822938084602356
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8675328850746155,
+          "recall": 0.8588580012321472,
+          "f1": 0.863130795955658
+        },
+        "rouge": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "meteor": 0.0664067584067584
+      }
+    },
+    "0011-squat": {
+      "overlapping_pairs": 3,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 6,
+      "true_positives": 3,
+      "matched_gt_count": 3,
+      "matched_pred_count": 3,
+      "false_negatives_count": 0,
+      "false_positives_count": 3,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "12.67-12.67s",
+          "text": "As far down as you can go."
+        },
+        {
+          "time": "15.42-15.42s",
+          "text": "Knees should be at a 90 degree angle, just like mine."
+        },
+        {
+          "time": "19.17-19.17s",
+          "text": "Your knees should be at a 90 degree angle."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.4999999999999167,
+        "recall": 0.9999999999996666,
+        "f1": 0.6666666666660741
+      },
+      "scores": [
+        {
+          "gt_time": "3.87-3.87s",
+          "gt_text": "Give me a nice wide stance, knees further apart.",
+          "pred_text": "You can start with some small step jumps between each one.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8524780869483948,
+              "recall": 0.8508481979370117,
+              "f1": 0.8516623973846436
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.04504504504504504
+          }
+        },
+        {
+          "gt_time": "7.73-7.73s",
+          "gt_text": "I like the depth of the squat! But your stance is still too narrow..",
+          "pred_text": "Awesome! This speed is just right.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8930968642234802,
+              "recall": 0.869210958480835,
+              "f1": 0.8809919953346252
+            },
+            "rouge": {
+              "precision": 0.16666666666666666,
+              "recall": 0.07142857142857142,
+              "f1": 0.1
+            },
+            "meteor": 0.09868421052631579
+          }
+        },
+        {
+          "gt_time": "11.87-11.87s",
+          "gt_text": "Come on! Wider stance! You still have time!",
+          "pred_text": "As far down as you can go.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8341469168663025,
+              "recall": 0.8256319165229797,
+              "f1": 0.8298675417900085
+            },
+            "rouge": {
+              "precision": 0.14285714285714285,
+              "recall": 0.125,
+              "f1": 0.13333333333333333
+            },
+            "meteor": 0.04672897196261682
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8599072893460592,
+          "recall": 0.8485636909802755,
+          "f1": 0.8541739781697592
+        },
+        "rouge": {
+          "precision": 0.10317460317460318,
+          "recall": 0.06547619047619048,
+          "f1": 0.07777777777777778
+        },
+        "meteor": 0.06348607584465922
+      }
+    },
+    "0012-squat": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 5,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 3,
+      "false_negatives": [
+        {
+          "time": "0.00-0.00s",
+          "text": "Ok! Try to keep your hands out in front or to your sides!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "10.67-10.67s",
+          "text": "Really squat down low where you meet those legs."
+        },
+        {
+          "time": "14.25-14.25s",
+          "text": "I can see those knees moving, but don't forget to squat."
+        },
+        {
+          "time": "17.00-17.00s",
+          "text": "Let's see if you can do better."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.39999999999992,
+        "recall": 0.6666666666664445,
+        "f1": 0.4999999999994062
+      },
+      "scores": [
+        {
+          "gt_time": "2.43-2.43s",
+          "gt_text": "Yes! Now give me a nice wide stance, knees further apart.",
+          "pred_text": "You can be a pro at squats!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8726474046707153,
+              "recall": 0.8507763147354126,
+              "f1": 0.8615731000900269
+            },
+            "rouge": {
+              "precision": 0.14285714285714285,
+              "recall": 0.09090909090909091,
+              "f1": 0.1111111111111111
+            },
+            "meteor": 0.07462686567164178
+          }
+        },
+        {
+          "gt_time": "7.80-7.80s",
+          "gt_text": "Try to go deeper into the squat with a nice wide stance!",
+          "pred_text": "Awesome.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9347681999206543,
+              "recall": 0.8342515826225281,
+              "f1": 0.8816541433334351
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.9037078022956848,
+          "recall": 0.8425139486789703,
+          "f1": 0.871613621711731
+        },
+        "rouge": {
+          "precision": 0.07142857142857142,
+          "recall": 0.045454545454545456,
+          "f1": 0.05555555555555555
+        },
+        "meteor": 0.03731343283582089
+      }
+    },
+    "0013-squat": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 4,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 3,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "10.60-10.60s",
+          "text": "More space between your knees and deeper squats, please."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "8.50-8.50s",
+          "text": "I can see you, now get into a standing position."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.7499999999998125,
+        "recall": 0.6666666666664445,
+        "f1": 0.7058823529404705
+      },
+      "scores": [
+        {
+          "gt_time": "3.10-3.10s",
+          "gt_text": "Make sure the space between your legs isn't too narrow. Try to go deeper with the squats.",
+          "pred_text": "Let's squat!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.843856692314148,
+              "recall": 0.8308231234550476,
+              "f1": 0.8372892141342163
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.02717391304347826
+          }
+        },
+        {
+          "gt_time": "7.17-7.17s",
+          "gt_text": "Your stance is still too narrow! The squats are too shallow.",
+          "pred_text": "I can see you, now get into a standing position.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8622009754180908,
+              "recall": 0.8673214912414551,
+              "f1": 0.8647536039352417
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.03875968992248062
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8530288338661194,
+          "recall": 0.8490723073482513,
+          "f1": 0.851021409034729
+        },
+        "rouge": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "meteor": 0.03296680148297944
+      }
+    },
+    "0014-squat": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 5,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 4,
+      "false_negatives": [
+        {
+          "time": "2.13-2.13s",
+          "text": "Hey! Your stance is too narrow and squats are too shallow!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "8.17-8.17s",
+          "text": "Don't just pull, push to squat!"
+        },
+        {
+          "time": "11.17-11.17s",
+          "text": "Don't just pull, push to squat!"
+        },
+        {
+          "time": "17.42-17.42s",
+          "text": "Let's get those squats going!"
+        },
+        {
+          "time": "20.00-20.00s",
+          "text": "All right, here we go. Push and squat until you squat down to a stand."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.19999999999996,
+        "recall": 0.49999999999975,
+        "f1": 0.2857142857137959
+      },
+      "scores": [
+        {
+          "gt_time": "4.83-4.83s",
+          "gt_text": "Let's get your stance wider!",
+          "pred_text": "You got this!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8576297163963318,
+              "recall": 0.849227786064148,
+              "f1": 0.8534080982208252
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.14925373134328357
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8576297163963318,
+          "recall": 0.849227786064148,
+          "f1": 0.8534080982208252
+        },
+        "rouge": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "meteor": 0.14925373134328357
+      }
+    },
+    "0015-squat": {
+      "overlapping_pairs": 4,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 5,
+      "true_positives": 4,
+      "matched_gt_count": 4,
+      "matched_pred_count": 4,
+      "false_negatives_count": 0,
+      "false_positives_count": 1,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "14.33-14.33s",
+          "text": "I want a deeper squat. Keep your heels on the ground."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.79999999999984,
+        "recall": 0.99999999999975,
+        "f1": 0.8888888888881974
+      },
+      "scores": [
+        {
+          "gt_time": "3.57-3.57s",
+          "gt_text": "Let's increase the gap between your feet and try squat deeper!",
+          "pred_text": "I want to see you squat down low. Let's hit the target.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8978303074836731,
+              "recall": 0.879055380821228,
+              "f1": 0.8883436322212219
+            },
+            "rouge": {
+              "precision": 0.23076923076923078,
+              "recall": 0.25,
+              "f1": 0.24000000000000002
+            },
+            "meteor": 0.23910984848484848
+          }
+        },
+        {
+          "gt_time": "6.73-6.73s",
+          "gt_text": "Your stance is still too narrow! Try and increase the gap between your feet!",
+          "pred_text": "Come on, get lower.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8530153036117554,
+              "recall": 0.8424604535102844,
+              "f1": 0.8477050065994263
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        },
+        {
+          "gt_time": "10.73-10.73s",
+          "gt_text": "Still waiting for you to improve your stance!",
+          "pred_text": "Good but you can go even lower.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8597322702407837,
+              "recall": 0.8372601270675659,
+              "f1": 0.8483474254608154
+            },
+            "rouge": {
+              "precision": 0.14285714285714285,
+              "recall": 0.125,
+              "f1": 0.13333333333333333
+            },
+            "meteor": 0.11235955056179774
+          }
+        },
+        {
+          "gt_time": "17.60-17.60s",
+          "gt_text": "Good effort! But try to improve your stance next time.",
+          "pred_text": "I said I want a deeper squat, not a shallower one.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8611002564430237,
+              "recall": 0.8784683346748352,
+              "f1": 0.8696975708007812
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.04132231404958677
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.867919534444809,
+          "recall": 0.8593110740184784,
+          "f1": 0.8635234087705612
+        },
+        "rouge": {
+          "precision": 0.09340659340659341,
+          "recall": 0.09375,
+          "f1": 0.09333333333333334
+        },
+        "meteor": 0.09819792827405824
+      }
+    },
+    "0016-squat": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 5,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 0,
+      "false_positives_count": 4,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "10.08-10.08s",
+          "text": "Yes! But don't expect me to be impressed by partial squats."
+        },
+        {
+          "time": "13.33-13.33s",
+          "text": "All the way down!"
+        },
+        {
+          "time": "16.33-16.33s",
+          "text": "You are still not going low enough."
+        },
+        {
+          "time": "20.58-20.58s",
+          "text": "I am talking to you! Try to do more reps next time."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.19999999999996,
+        "recall": 0.9999999999989999,
+        "f1": 0.3333333333329444
+      },
+      "scores": [
+        {
+          "gt_time": "3.00-3.00s",
+          "gt_text": "Amazing! Now try to widen your stance a bit!",
+          "pred_text": "I wanna see you squat all the way down! Not just till your knees are parallel!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8524320125579834,
+              "recall": 0.8949651122093201,
+              "f1": 0.8731808662414551
+            },
+            "rouge": {
+              "precision": 0.0625,
+              "recall": 0.1111111111111111,
+              "f1": 0.08
+            },
+            "meteor": 0.1271186440677966
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8524320125579834,
+          "recall": 0.8949651122093201,
+          "f1": 0.8731808662414551
+        },
+        "rouge": {
+          "precision": 0.0625,
+          "recall": 0.1111111111111111,
+          "f1": 0.08
+        },
+        "meteor": 0.1271186440677966
+      }
+    },
+    "0154-squat": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 6,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 0,
+      "false_positives_count": 5,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "5.50-5.50s",
+          "text": "I want to see you stand still for a bit, so I can get a better view."
+        },
+        {
+          "time": "9.92-9.92s",
+          "text": "Good range of motion."
+        },
+        {
+          "time": "12.42-12.42s",
+          "text": "We are at ten reps, keep them going."
+        },
+        {
+          "time": "15.17-15.17s",
+          "text": "You can take a break, but jump back in when you can."
+        },
+        {
+          "time": "17.67-17.67s",
+          "text": "Get back in there, you can still do reps of two."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.16666666666663887,
+        "recall": 0.9999999999989999,
+        "f1": 0.2857142857139591
+      },
+      "scores": [
+        {
+          "gt_time": "2.77-2.77s",
+          "gt_text": "Yes! That's it! Now try to make your squats deeper!",
+          "pred_text": "Nice. Awesome.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9322462677955627,
+              "recall": 0.8240470886230469,
+              "f1": 0.8748137950897217
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.9322462677955627,
+          "recall": 0.8240470886230469,
+          "f1": 0.8748137950897217
+        },
+        "rouge": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "meteor": 0.0
+      }
+    },
+    "0165-squat": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 5,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 3,
+      "false_negatives": [
+        {
+          "time": "11.17-11.17s",
+          "text": "Careful, your feet are too wide apart and you're leaning over."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "3.50-3.50s",
+          "text": "Nice start!"
+        },
+        {
+          "time": "5.83-5.83s",
+          "text": "Get down a little lower."
+        },
+        {
+          "time": "10.08-10.08s",
+          "text": "Now you're not bending at all."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.39999999999992,
+        "recall": 0.6666666666664445,
+        "f1": 0.4999999999994062
+      },
+      "scores": [
+        {
+          "gt_time": "9.60-9.60s",
+          "gt_text": "Ok, now that's a little too wide. Come back to shoulder width.",
+          "pred_text": "Now you're not bending at all.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8469822406768799,
+              "recall": 0.8512648940086365,
+              "f1": 0.849118173122406
+            },
+            "rouge": {
+              "precision": 0.14285714285714285,
+              "recall": 0.07692307692307693,
+              "f1": 0.1
+            },
+            "meteor": 0.06578947368421052
+          }
+        },
+        {
+          "gt_time": "15.37-15.37s",
+          "gt_text": "Feet a little closer together!",
+          "pred_text": "Let's see if you can do a little better in the squat.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8496713638305664,
+              "recall": 0.8571974039077759,
+              "f1": 0.8534178137779236
+            },
+            "rouge": {
+              "precision": 0.15384615384615385,
+              "recall": 0.4,
+              "f1": 0.2222222222222222
+            },
+            "meteor": 0.2757352941176471
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8483268022537231,
+          "recall": 0.8542311489582062,
+          "f1": 0.8512679934501648
+        },
+        "rouge": {
+          "precision": 0.14835164835164835,
+          "recall": 0.23846153846153847,
+          "f1": 0.1611111111111111
+        },
+        "meteor": 0.1707623839009288
+      }
+    }
+  },
+  "exercise_average": {
+    "similarity_average": {
+      "bertscore": {
+        "precision": 0.8691768621404604,
+        "recall": 0.8541205823421123,
+        "f1": 0.8613088503479599
+      },
+      "rouge": {
+        "precision": 0.059124035686533224,
+        "recall": 0.05805120805120564,
+        "f1": 0.05396825396825172
+      },
+      "meteor": 0.07870280812227627
+    },
+    "detection_average": {
+      "precision": 0.4310344827586132,
+      "recall": 0.8571428571428266,
+      "f1": 0.5736137667299427,
+      "total_matched_gt": 24,
+      "total_matched_pred": 25,
+      "total_gt": 28,
+      "total_pred": 58,
+      "num_clips": 11
+    }
+  }
+}

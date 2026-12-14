@@ -1,0 +1,13 @@
+metric,mean,median,std,p95,p99
+latency_frame_preparation_ms,25.009,27.494,10.722,39.354,45.398
+latency_pose_inference_ms,149.799,141.824,28.317,202.921,213.069
+latency_smoothing_ms,0.168,0.149,0.096,0.288,0.430
+latency_geometric_analysis_ms,0.110,0.105,0.052,0.165,0.332
+latency_graph_query_ms,0.274,0.274,0.129,0.496,0.627
+latency_correction_logic_ms,0.002,0.001,0.001,0.003,0.007
+latency_end_to_end_ms,175.363,170.176,31.391,231.191,242.382
+throughput_fps,5.70,,,,
+memory_baseline_mb,307.1,,,,
+memory_peak_mb,801.1,,,,
+memory_delta_mb,494.0,,,,
+memory_mean_frame_peak_mb,627.8,,,,

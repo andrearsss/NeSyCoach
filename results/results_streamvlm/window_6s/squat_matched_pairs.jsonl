@@ -1,0 +1,24 @@
+{"ground-truth": "Your stance is too narrow and your squats are too shallow!", "prediction": "Nice! Let's keep moving. Let's go!"}
+{"ground-truth": "Good! That's a deeper squat! But your stance is too narrow, widen out!", "prediction": "Real fast, but make sure you squat all the way down!"}
+{"ground-truth": "Yes! That's it! Good stance! Now try going even deeper into your squat!", "prediction": "I want to see you squat lower!"}
+{"ground-truth": "Yes! Now try to go deeper with your squats!", "prediction": "Great work! You are at ten reps! Keep going!"}
+{"ground-truth": "That's better! Now widen out the space between your feet!", "prediction": "Wow, you are crushing these squats!"}
+{"ground-truth": "Hmm your stance is still too narrow! Widen out champ!", "prediction": "Now you are at fifteen! Keep going!"}
+{"ground-truth": "I am waiting! Widen out!", "prediction": "That is how you do it!"}
+{"ground-truth": "Good effort! But try to widen your stance next time.", "prediction": "20"}
+{"ground-truth": "Give me a nice wide stance, knees further apart.", "prediction": "You can start with some small step jumps between each one."}
+{"ground-truth": "I like the depth of the squat! But your stance is still too narrow..", "prediction": "Awesome! This speed is just right."}
+{"ground-truth": "Come on! Wider stance! You still have time!", "prediction": "As far down as you can go."}
+{"ground-truth": "Yes! Now give me a nice wide stance, knees further apart.", "prediction": "You can be a pro at squats!"}
+{"ground-truth": "Try to go deeper into the squat with a nice wide stance!", "prediction": "Awesome."}
+{"ground-truth": "Make sure the space between your legs isn't too narrow. Try to go deeper with the squats.", "prediction": "Let's squat!"}
+{"ground-truth": "Your stance is still too narrow! The squats are too shallow.", "prediction": "I can see you, now get into a standing position."}
+{"ground-truth": "Let's get your stance wider!", "prediction": "You got this!"}
+{"ground-truth": "Let's increase the gap between your feet and try squat deeper!", "prediction": "I want to see you squat down low. Let's hit the target."}
+{"ground-truth": "Your stance is still too narrow! Try and increase the gap between your feet!", "prediction": "Come on, get lower."}
+{"ground-truth": "Still waiting for you to improve your stance!", "prediction": "Good but you can go even lower."}
+{"ground-truth": "Good effort! But try to improve your stance next time.", "prediction": "I said I want a deeper squat, not a shallower one."}
+{"ground-truth": "Amazing! Now try to widen your stance a bit!", "prediction": "I wanna see you squat all the way down! Not just till your knees are parallel!"}
+{"ground-truth": "Yes! That's it! Now try to make your squats deeper!", "prediction": "Nice. Awesome."}
+{"ground-truth": "Ok, now that's a little too wide. Come back to shoulder width.", "prediction": "Now you're not bending at all."}
+{"ground-truth": "Feet a little closer together!", "prediction": "Let's see if you can do a little better in the squat."}

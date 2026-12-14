@@ -1,0 +1,12 @@
+1
+00:00:09,200 --> 00:00:11,300
+Hmm can you hold your position? You are moving too much from side to side.
+
+2
+00:00:13,533 --> 00:00:15,567
+Try to jump holding your position as much as possible!
+
+3
+00:00:19,400 --> 00:00:21,500
+Try to focus on your stability next time.
+

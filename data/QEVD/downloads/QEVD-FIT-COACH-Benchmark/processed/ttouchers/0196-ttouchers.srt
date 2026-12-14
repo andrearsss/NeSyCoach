@@ -1,0 +1,8 @@
+1
+00:00:04,500 --> 00:00:06,601
+Try not to bend your knees and try to keep your feet closer together!
+
+2
+00:00:08,334 --> 00:00:10,400
+Don't bend your knees and keep your feet closer together!
+

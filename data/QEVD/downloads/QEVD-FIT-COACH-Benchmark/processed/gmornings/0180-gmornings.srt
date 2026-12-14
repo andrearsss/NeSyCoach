@@ -1,0 +1,11 @@
+1
+00:00:01,533 --> 00:00:03,666
+You need to bend forward more.
+
+2
+00:00:05,500 --> 00:00:07,466
+Come on! Try and bend forward.
+
+3
+00:00:15,067 --> 00:00:17,466
+That's a bit better! Now try to bend forward a little more!

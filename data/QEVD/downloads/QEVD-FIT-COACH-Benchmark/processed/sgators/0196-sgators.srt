@@ -1,0 +1,4 @@
+1
+00:00:12,467 --> 00:00:14,866
+Bring down the speed a bit, you're gonna fly away!
+

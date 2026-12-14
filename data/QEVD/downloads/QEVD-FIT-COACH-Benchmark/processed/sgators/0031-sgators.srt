@@ -1,0 +1,16 @@
+1
+00:00:02,000 --> 00:00:03,967
+Yes, that's it. Now try to slow it down a bit!
+
+2
+00:00:05,834 --> 00:00:08,334
+Bring down the speed a bit!
+
+3
+00:00:09,701 --> 00:00:12,201
+You are still going too fast!
+
+4
+00:00:15,934 --> 00:00:18,500
+Try going a bit slower next time!
+

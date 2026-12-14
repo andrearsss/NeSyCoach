@@ -1,0 +1,39 @@
+{"ground-truth": "Yes! That's it! Try to keep your arms further away from your body.", "prediction": "Maintain this speed"}
+{"ground-truth": "Come on! Arms a bit further away from your body!", "prediction": "Good"}
+{"ground-truth": "You are only moving your arms! Let's get skipping!", "prediction": "Skip that hands exercise!"}
+{"ground-truth": "That's it! But keep moving your hands!", "prediction": "Great but try to move your wrists while you're lifting your feet off the ground."}
+{"ground-truth": "You are still not moving your hands!", "prediction": "Yes! Now let's speed it up!"}
+{"ground-truth": "Hmm now you stopped skipping! It's one fluid motion.", "prediction": "I'm liking this speed"}
+{"ground-truth": "Pretend you're using a real rope and move your arms too.", "prediction": "That's it"}
+{"ground-truth": "Yes but keep on jumping too!", "prediction": "This is looking great! Keep it up!"}
+{"ground-truth": "Make sure you move your arms too.", "prediction": "Yeah, nice jump."}
+{"ground-truth": "Not just your arms though! Bring the jump back in.", "prediction": "Hops! Hops! "}
+{"ground-truth": "Cool! Make sure you hop on the other leg the same amount.", "prediction": "That's a good one!"}
+{"ground-truth": "Get back in! It'll be easier if you hop on both feet.", "prediction": "I did say jump ropes not ropes!"}
+{"ground-truth": "Keep those wrists loose.", "prediction": "I know you can do it. Don't give up so soon!"}
+{"ground-truth": "So just a thought, try jumping! Sounds crazy, I know, but just go with me on this one!", "prediction": "Get to it."}
+{"ground-truth": "The main workout here is in the jumping. Let's put it in action.", "prediction": "This is how you air jump rope heroes are born."}
+{"ground-truth": "This exercise is called jump rope, not stand rope.", "prediction": "Great speed!"}
+{"ground-truth": "Get some more reps in. Think of this as one consistent movement, like jogging, not individual jumps.", "prediction": "You are killing it!"}
+{"ground-truth": "I think we can increase the tempo a bit here.", "prediction": "Keep it up!"}
+{"ground-truth": "Hmm can you hold your position? You are moving too much from side to side.", "prediction": "You are blowing me away!"}
+{"ground-truth": "Try to jump holding your position as much as possible!", "prediction": "What are you stopping for for?"}
+{"ground-truth": "Try to focus on your stability next time.", "prediction": "Let's get back at it."}
+{"ground-truth": "Don't stop! Try to jump and really lift your heels.", "prediction": "Skipping is getting stronger! Keep it up!"}
+{"ground-truth": "Yes! That's it! Keep bouncing.", "prediction": "I can almost see that invisible rope!"}
+{"ground-truth": "Maybe a bit slower", "prediction": "Skipping is hard! Get it!"}
+{"ground-truth": "So just a thought, try jumping! Sounds crazy, I know, but just go with me on this one!", "prediction": "Nice! Let's keep moving. Hops right along."}
+{"ground-truth": "You are still not jumping!", "prediction": "I'm liking this speed. Keep it up."}
+{"ground-truth": "Now, you're not moving at all.", "prediction": "You're really moving. Keep it up."}
+{"ground-truth": "Keep it loose in the wrists and energized at the elbows so your body can flow through the exercise.", "prediction": "Good! Speed is great! Don't forget to switch your hands!"}
+{"ground-truth": "Hmm try to hold your position! Don't love too much from side to side.", "prediction": "Good."}
+{"ground-truth": "You are still moving too much from side to side!", "prediction": "Keep going!"}
+{"ground-truth": "You are not moving your hands!", "prediction": "Speed looks great"}
+{"ground-truth": "Make sure you are really jumping and lifting your heels off the floor!", "prediction": "Good but don't forget to jump!"}
+{"ground-truth": "Remember to jump and always lift your heels off the ground!", "prediction": "Try to get a little more air with each jump."}
+{"ground-truth": "It's not air pom-poms it's air jump rope. Get jumping!", "prediction": "Don't stop! Let's get the whole way through!"}
+{"ground-truth": "It not air stand rope either, JUMP!", "prediction": "Let's try to do more reps next time."}
+{"ground-truth": "Speed and range is good. Just need to focus on that back", "prediction": "Nice!"}
+{"ground-truth": "Keep it loose in the wrists.", "prediction": "Good"}
+{"ground-truth": "Try to jump higher and get your feet off the ground.", "prediction": "Keep that speed up."}
+{"ground-truth": "Try to move your hands like you are skipping with a rope.", "prediction": "Looking good."}

@@ -1,0 +1,1481 @@
+{
+  "clips": {
+    "0029-ajrope.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 2,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "7.00-9.10s",
+          "text": "Come on! Arms a bit further away from your body!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "14.27-19.27s",
+          "text": "Keep your arms further away from your body!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.49999999999975,
+        "recall": 0.49999999999975,
+        "f1": 0.49999999999924993
+      },
+      "scores": [
+        {
+          "gt_time": "4.03-6.20s",
+          "gt_text": "Yes! That's it! Try to keep your arms further away from your body.",
+          "pred_text": "Keep your arms further away from your body!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9540411829948425,
+              "recall": 0.9124699234962463,
+              "f1": 0.932792603969574
+            },
+            "rouge": {
+              "precision": 1.0,
+              "recall": 0.5714285714285714,
+              "f1": 0.7272727272727273
+            },
+            "meteor": 0.5525072397500381
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.9540411829948425,
+          "recall": 0.9124699234962463,
+          "f1": 0.932792603969574
+        },
+        "rouge": {
+          "precision": 1.0,
+          "recall": 0.5714285714285714,
+          "f1": 0.7272727272727273
+        },
+        "meteor": 0.5525072397500381
+      }
+    },
+    "0030-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 0,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 0,
+      "false_negatives": [],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0031-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 0,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 0,
+      "false_negatives": [],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0032-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 0,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 4,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "2.87-5.40s",
+          "text": "You are only moving your arms! Let's get skipping!"
+        },
+        {
+          "time": "6.83-9.37s",
+          "text": "That's it! But keep moving your hands!"
+        },
+        {
+          "time": "10.93-13.40s",
+          "text": "You are still not moving your hands!"
+        },
+        {
+          "time": "14.37-16.93s",
+          "text": "Hmm now you stopped skipping! It's one fluid motion."
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0040-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 0,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 0,
+      "false_negatives": [],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0041-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 0,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 0,
+      "false_negatives": [],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0043-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 0,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 3,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "3.07-5.17s",
+          "text": "Pretend you're using a real rope and move your arms too."
+        },
+        {
+          "time": "6.07-8.20s",
+          "text": "Yes but keep on jumping too!"
+        },
+        {
+          "time": "8.60-10.80s",
+          "text": "Don't just move your wrists now, combine this with jumping!"
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0045-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 0,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 4,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "2.00-3.93s",
+          "text": "Make sure you move your arms too."
+        },
+        {
+          "time": "4.83-6.97s",
+          "text": "Not just your arms though! Bring the jump back in."
+        },
+        {
+          "time": "10.17-12.73s",
+          "text": "Cool! Make sure you hop on the other leg the same amount."
+        },
+        {
+          "time": "18.07-20.60s",
+          "text": "Get back in! It'll be easier if you hop on both feet."
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0048-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 0,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 2,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "12.30-14.43s",
+          "text": "Keep those wrists loose."
+        },
+        {
+          "time": "15.60-17.77s",
+          "text": "Try to stay in one spot."
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0049-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 0,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 0,
+      "false_negatives": [],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0051-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 1,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 1,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "2.27-7.27s",
+          "text": "Keep your arms further away from your body!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0055-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 0,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 0,
+      "false_negatives": [],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0056-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 0,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 0,
+      "false_negatives": [],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0074-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 0,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 0,
+      "false_negatives": [],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0077-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 0,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 0,
+      "false_negatives": [],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0078-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 0,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 0,
+      "false_negatives": [],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0088-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 0,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 0,
+      "false_negatives": [],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0089-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 0,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 0,
+      "false_negatives": [],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0167-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 4,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 4,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "0.00-5.00s",
+          "text": "Keep your arms further away from your body!"
+        },
+        {
+          "time": "5.10-10.10s",
+          "text": "Keep your back straight!"
+        },
+        {
+          "time": "10.30-15.30s",
+          "text": "Keep your arms further away from your body!"
+        },
+        {
+          "time": "15.50-20.50s",
+          "text": "Keep your back straight!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0168-ajrope.srt": {
+      "overlapping_pairs": 4,
+      "total_gt_subtitles": 5,
+      "total_pred_subtitles": 5,
+      "true_positives": 4,
+      "matched_gt_count": 4,
+      "matched_pred_count": 4,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "9.37-11.83s",
+          "text": "This exercise is called jump rope, not stand rope."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "23.07-23.10s",
+          "text": "Keep your back straight!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.79999999999984,
+        "recall": 0.79999999999984,
+        "f1": 0.7999999999993399
+      },
+      "scores": [
+        {
+          "gt_time": "1.30-3.67s",
+          "gt_text": "So just a thought, try jumping! Sounds crazy, I know, but just go with me on this one!",
+          "pred_text": "Keep your back straight!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8514450192451477,
+              "recall": 0.8228872418403625,
+              "f1": 0.8369225859642029
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.023584905660377357
+          }
+        },
+        {
+          "gt_time": "5.90-8.57s",
+          "gt_text": "The main workout here is in the jumping. Let's put it in action.",
+          "pred_text": "Keep your arms further away from your body!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.818249523639679,
+              "recall": 0.8532638549804688,
+              "f1": 0.835390031337738
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        },
+        {
+          "gt_time": "13.17-15.17s",
+          "gt_text": "Get some more reps in. Think of this as one consistent movement, like jogging, not individual jumps.",
+          "pred_text": "Keep your back straight!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.85352623462677,
+              "recall": 0.8396764993667603,
+              "f1": 0.8465446829795837
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        },
+        {
+          "gt_time": "18.57-20.70s",
+          "gt_text": "I think we can increase the tempo a bit here.",
+          "pred_text": "Keep your arms further away from your body!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8305763006210327,
+              "recall": 0.8645395636558533,
+              "f1": 0.8472177386283875
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8384492695331573,
+          "recall": 0.8450917899608612,
+          "f1": 0.841518759727478
+        },
+        "rouge": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "meteor": 0.005896226415094339
+      }
+    },
+    "0169-ajrope.srt": {
+      "overlapping_pairs": 3,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 4,
+      "true_positives": 3,
+      "matched_gt_count": 3,
+      "matched_pred_count": 3,
+      "false_negatives_count": 0,
+      "false_positives_count": 1,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "0.90-5.90s",
+          "text": "Keep your back straight!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.7499999999998125,
+        "recall": 0.9999999999996666,
+        "f1": 0.8571428571421223
+      },
+      "scores": [
+        {
+          "gt_time": "9.20-11.30s",
+          "gt_text": "Hmm can you hold your position? You are moving too much from side to side.",
+          "pred_text": "Keep your arms further away from your body!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8593538999557495,
+              "recall": 0.8667076826095581,
+              "f1": 0.8630151152610779
+            },
+            "rouge": {
+              "precision": 0.25,
+              "recall": 0.13333333333333333,
+              "f1": 0.1739130434782609
+            },
+            "meteor": 0.0925925925925926
+          }
+        },
+        {
+          "gt_time": "13.53-15.57s",
+          "gt_text": "Try to jump holding your position as much as possible!",
+          "pred_text": "Keep your back straight!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8748352527618408,
+              "recall": 0.8359845876693726,
+              "f1": 0.8549688458442688
+            },
+            "rouge": {
+              "precision": 0.25,
+              "recall": 0.1,
+              "f1": 0.14285714285714288
+            },
+            "meteor": 0.24572649572649571
+          }
+        },
+        {
+          "gt_time": "19.40-21.50s",
+          "gt_text": "Try to focus on your stability next time.",
+          "pred_text": "Keep your arms further away from your body!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8419968485832214,
+              "recall": 0.879632294178009,
+              "f1": 0.8604031801223755
+            },
+            "rouge": {
+              "precision": 0.125,
+              "recall": 0.125,
+              "f1": 0.125
+            },
+            "meteor": 0.05555555555555555
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8587286671002706,
+          "recall": 0.8607748548189799,
+          "f1": 0.8594623804092407
+        },
+        "rouge": {
+          "precision": 0.20833333333333334,
+          "recall": 0.11944444444444445,
+          "f1": 0.14725672877846793
+        },
+        "meteor": 0.13129154795821463
+      }
+    },
+    "0170-ajrope.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "4.80-7.20s",
+          "text": "Don't stop! Try to jump and really lift your heels."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.97-5.97s",
+          "text": "Keep your back straight!"
+        },
+        {
+          "time": "16.60-21.60s",
+          "text": "Keep your back straight!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.49999999999975,
+        "f1": 0.39999999999936
+      },
+      "scores": [
+        {
+          "gt_time": "12.77-14.87s",
+          "gt_text": "Yes! That's it! Keep bouncing.",
+          "pred_text": "Keep your arms further away from your body!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8202596306800842,
+              "recall": 0.8557100296020508,
+              "f1": 0.8376099467277527
+            },
+            "rouge": {
+              "precision": 0.125,
+              "recall": 0.16666666666666666,
+              "f1": 0.14285714285714288
+            },
+            "meteor": 0.1111111111111111
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8202596306800842,
+          "recall": 0.8557100296020508,
+          "f1": 0.8376099467277527
+        },
+        "rouge": {
+          "precision": 0.125,
+          "recall": 0.16666666666666666,
+          "f1": 0.14285714285714288
+        },
+        "meteor": 0.1111111111111111
+      }
+    },
+    "0179-ajrope.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 0,
+      "false_positives_count": 2,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "6.40-11.40s",
+          "text": "Keep your back straight!"
+        },
+        {
+          "time": "15.73-19.30s",
+          "text": "Keep your arms further away from your body!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.9999999999989999,
+        "f1": 0.499999999999375
+      },
+      "scores": [
+        {
+          "gt_time": "3.57-4.90s",
+          "gt_text": "Maybe a bit slower",
+          "pred_text": "Keep your arms further away from your body!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8179147839546204,
+              "recall": 0.8439115285873413,
+              "f1": 0.8307098150253296
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8179147839546204,
+          "recall": 0.8439115285873413,
+          "f1": 0.8307098150253296
+        },
+        "rouge": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "meteor": 0.0
+      }
+    },
+    "0180-ajrope.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 2,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 2,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "4.47-6.53s",
+          "text": "So just a thought, try jumping! Sounds crazy, I know, but just go with me on this one!"
+        },
+        {
+          "time": "14.83-17.27s",
+          "text": "Now, you're not moving at all."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "1.47-6.47s",
+          "text": "Keep your back straight!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.49999999999975,
+        "recall": 0.33333333333322224,
+        "f1": 0.39999999999936
+      },
+      "scores": [
+        {
+          "gt_time": "7.63-9.63s",
+          "gt_text": "You are still not jumping!",
+          "pred_text": "Keep your arms further away from your body!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8329225778579712,
+              "recall": 0.8650463223457336,
+              "f1": 0.8486805558204651
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.07936507936507937
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8329225778579712,
+          "recall": 0.8650463223457336,
+          "f1": 0.8486805558204651
+        },
+        "rouge": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "meteor": 0.07936507936507937
+      }
+    },
+    "0181-ajrope.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 5,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 0,
+      "false_positives_count": 4,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "0.70-5.70s",
+          "text": "Keep your back straight!"
+        },
+        {
+          "time": "5.93-10.93s",
+          "text": "Keep your arms further away from your body!"
+        },
+        {
+          "time": "17.77-22.77s",
+          "text": "Keep your arms further away from your body!"
+        },
+        {
+          "time": "22.77-23.03s",
+          "text": "Keep your back straight!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.19999999999996,
+        "recall": 0.9999999999989999,
+        "f1": 0.3333333333329444
+      },
+      "scores": [
+        {
+          "gt_time": "9.20-11.23s",
+          "gt_text": "Keep it loose in the wrists and energized at the elbows so your body can flow through the exercise.",
+          "pred_text": "Keep your back straight!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8575464487075806,
+              "recall": 0.8390423059463501,
+              "f1": 0.8481934666633606
+            },
+            "rouge": {
+              "precision": 0.5,
+              "recall": 0.10526315789473684,
+              "f1": 0.17391304347826086
+            },
+            "meteor": 0.05405405405405406
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8575464487075806,
+          "recall": 0.8390423059463501,
+          "f1": 0.8481934666633606
+        },
+        "rouge": {
+          "precision": 0.5,
+          "recall": 0.10526315789473684,
+          "f1": 0.17391304347826086
+        },
+        "meteor": 0.05405405405405406
+      }
+    },
+    "0185-ajrope.srt": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 4,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 0,
+      "false_positives_count": 2,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "0.40-5.40s",
+          "text": "Keep your back straight!"
+        },
+        {
+          "time": "17.40-18.00s",
+          "text": "Keep your arms further away from your body!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.499999999999875,
+        "recall": 0.9999999999995,
+        "f1": 0.6666666666659999
+      },
+      "scores": [
+        {
+          "gt_time": "8.83-11.20s",
+          "gt_text": "Hmm try to hold your position! Don't love too much from side to side.",
+          "pred_text": "Keep your arms further away from your body!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8610609173774719,
+              "recall": 0.8547256588935852,
+              "f1": 0.8578816056251526
+            },
+            "rouge": {
+              "precision": 0.25,
+              "recall": 0.13333333333333333,
+              "f1": 0.1739130434782609
+            },
+            "meteor": 0.1234567901234568
+          }
+        },
+        {
+          "gt_time": "13.20-15.30s",
+          "gt_text": "You are still moving too much from side to side!",
+          "pred_text": "Keep your back straight!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8572249412536621,
+              "recall": 0.8510361909866333,
+              "f1": 0.8541193604469299
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.04807692307692308
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.859142929315567,
+          "recall": 0.8528809249401093,
+          "f1": 0.8560004830360413
+        },
+        "rouge": {
+          "precision": 0.125,
+          "recall": 0.06666666666666667,
+          "f1": 0.08695652173913045
+        },
+        "meteor": 0.08576685660018994
+      }
+    },
+    "0192-ajrope.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 2,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 0,
+      "false_positives_count": 1,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "23.53-26.60s",
+          "text": "Keep your back straight!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.49999999999975,
+        "recall": 0.9999999999989999,
+        "f1": 0.6666666666657777
+      },
+      "scores": [
+        {
+          "gt_time": "2.67-4.57s",
+          "gt_text": "You are not moving your hands!",
+          "pred_text": "Keep your back straight!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8599200248718262,
+              "recall": 0.8702107667922974,
+              "f1": 0.8650347590446472
+            },
+            "rouge": {
+              "precision": 0.25,
+              "recall": 0.16666666666666666,
+              "f1": 0.2
+            },
+            "meteor": 0.14705882352941174
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8599200248718262,
+          "recall": 0.8702107667922974,
+          "f1": 0.8650347590446472
+        },
+        "rouge": {
+          "precision": 0.25,
+          "recall": 0.16666666666666666,
+          "f1": 0.2
+        },
+        "meteor": 0.14705882352941174
+      }
+    },
+    "0193-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 0,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 0,
+      "false_negatives": [],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0194-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 2,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "5.17-7.33s",
+          "text": "Make sure you are really jumping and lifting your heels off the floor!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "1.27-6.27s",
+          "text": "Keep your back straight!"
+        },
+        {
+          "time": "15.67-19.93s",
+          "text": "Keep your back straight!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0195-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 2,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "6.40-8.53s",
+          "text": "Remember to jump and always lift your heels off the ground!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "2.40-7.40s",
+          "text": "Keep your back straight!"
+        },
+        {
+          "time": "18.70-21.60s",
+          "text": "Keep your back straight!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0196-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 3,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 3,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "0.00-5.00s",
+          "text": "Keep your back straight!"
+        },
+        {
+          "time": "5.63-10.63s",
+          "text": "Keep your arms further away from your body!"
+        },
+        {
+          "time": "11.90-16.90s",
+          "text": "Keep your back straight!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0197-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 4,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 4,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "0.70-5.70s",
+          "text": "Keep your back straight!"
+        },
+        {
+          "time": "7.60-12.60s",
+          "text": "Keep your arms further away from your body!"
+        },
+        {
+          "time": "12.80-17.80s",
+          "text": "Keep your back straight!"
+        },
+        {
+          "time": "18.80-22.63s",
+          "text": "Keep your arms further away from your body!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0204-ajrope.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 4,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 3,
+      "false_negatives": [
+        {
+          "time": "3.43-5.43s",
+          "text": "It's not air pom-poms it's air jump rope. Get jumping!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.43-5.43s",
+          "text": "Keep your back straight!"
+        },
+        {
+          "time": "8.03-13.03s",
+          "text": "Keep your arms further away from your body!"
+        },
+        {
+          "time": "18.97-20.50s",
+          "text": "Keep your arms further away from your body!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.2499999999999375,
+        "recall": 0.49999999999975,
+        "f1": 0.33333333333277776
+      },
+      "scores": [
+        {
+          "gt_time": "15.97-18.33s",
+          "gt_text": "It not air stand rope either, JUMP!",
+          "pred_text": "Keep your back straight!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8515744209289551,
+              "recall": 0.8368236422538757,
+              "f1": 0.8441345691680908
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.05813953488372093
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8515744209289551,
+          "recall": 0.8368236422538757,
+          "f1": 0.8441345691680908
+        },
+        "rouge": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "meteor": 0.05813953488372093
+      }
+    },
+    "0209-ajrope.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 2,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 2,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "10.57-12.57s",
+          "text": "Keep it loose in the wrists."
+        },
+        {
+          "time": "21.40-23.53s",
+          "text": "Keep moving the wrist just like this."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "13.87-18.87s",
+          "text": "Keep your back straight!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.49999999999975,
+        "recall": 0.33333333333322224,
+        "f1": 0.39999999999936
+      },
+      "scores": [
+        {
+          "gt_time": "0.00-2.37s",
+          "gt_text": "Speed and range is good. Just need to focus on that back",
+          "pred_text": "Keep your back straight!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8534230589866638,
+              "recall": 0.8487515449523926,
+              "f1": 0.8510808348655701
+            },
+            "rouge": {
+              "precision": 0.25,
+              "recall": 0.08333333333333333,
+              "f1": 0.125
+            },
+            "meteor": 0.040983606557377046
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8534230589866638,
+          "recall": 0.8487515449523926,
+          "f1": 0.8510808348655701
+        },
+        "rouge": {
+          "precision": 0.25,
+          "recall": 0.08333333333333333,
+          "f1": 0.125
+        },
+        "meteor": 0.040983606557377046
+      }
+    },
+    "0212-ajrope.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "11.30-13.40s",
+          "text": "Try to move your hands like you are skipping with a rope."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.00-5.00s",
+          "text": "Keep your arms further away from your body!"
+        },
+        {
+          "time": "20.17-20.50s",
+          "text": "Keep your back straight!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.49999999999975,
+        "f1": 0.39999999999936
+      },
+      "scores": [
+        {
+          "gt_time": "5.93-8.00s",
+          "gt_text": "Try to jump higher and get your feet off the ground.",
+          "pred_text": "Keep your back straight!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8727395534515381,
+              "recall": 0.8739324808120728,
+              "f1": 0.873335599899292
+            },
+            "rouge": {
+              "precision": 0.25,
+              "recall": 0.09090909090909091,
+              "f1": 0.13333333333333333
+            },
+            "meteor": 0.04424778761061946
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8727395534515381,
+          "recall": 0.8739324808120728,
+          "f1": 0.873335599899292
+        },
+        "rouge": {
+          "precision": 0.25,
+          "recall": 0.09090909090909091,
+          "f1": 0.13333333333333333
+        },
+        "meteor": 0.04424778761061946
+      }
+    },
+    "0214-ajrope.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 3,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 3,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "0.20-5.20s",
+          "text": "Keep your back straight!"
+        },
+        {
+          "time": "11.67-16.67s",
+          "text": "Keep your arms further away from your body!"
+        },
+        {
+          "time": "16.67-21.67s",
+          "text": "Keep your back straight!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    }
+  },
+  "exercise_average": {
+    "similarity_average": {
+      "bertscore": {
+        "precision": 0.8538117011387669,
+        "recall": 0.8563528954982282,
+        "f1": 0.8548908498551636
+      },
+      "rouge": {
+        "precision": 0.18055555555554553,
+        "recall": 0.09310745297586885,
+        "f1": 0.11766997093083396
+      },
+      "meteor": 0.09313669442203999
+    },
+    "detection_average": {
+      "precision": 0.3103448275862015,
+      "recall": 0.42857142857141833,
+      "f1": 0.35999999999950555,
+      "total_matched_gt": 18,
+      "total_matched_pred": 18,
+      "total_gt": 42,
+      "total_pred": 58,
+      "num_clips": 36
+    }
+  }
+}

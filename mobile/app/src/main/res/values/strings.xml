@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Coaching KG Mobile</string>
+    <string name="app_title">Android Research Port</string>
+    <string name="no_videos_selected">No videos selected.</string>
+    <string name="no_output_selected">No output directory selected.</string>
+    <string name="select_videos">Select videos</string>
+    <string name="select_input_folder">Select input folder</string>
+    <string name="no_input_folder_selected">No input folder selected.</string>
+    <string name="select_output_folder">Select output folder</string>
+    <string name="run_feasibility_gate">Run Neo4j feasibility gate</string>
+    <string name="run_batch_processing">Run batch processing</string>
+    <string name="debug_csv_label">Write per-frame debug CSV (parity diff)</string>
+    <string name="profiling_label">Write profiling CSVs (latency + memory)</string>
+    <string name="repetitions_label">Repetitions:</string>
+    <string name="model_variant_label">Model variant:</string>
+    <string name="model_lite">Lite</string>
+    <string name="model_full">Full</string>
+    <string name="model_heavy">Heavy</string>
+</resources>

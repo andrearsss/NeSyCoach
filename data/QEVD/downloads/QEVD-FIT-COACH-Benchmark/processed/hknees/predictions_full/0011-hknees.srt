@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:05,000
+Keep your hands up in front of you!
+
+2
+00:00:05,366 --> 00:00:10,366
+Get those knees higher, up to waist height!
+
+3
+00:00:10,366 --> 00:00:15,366
+Keep your hands up in front of you!
+
+4
+00:00:15,766 --> 00:00:20,766
+Get those knees higher, up to waist height!
+
+5
+00:00:20,766 --> 00:00:22,366
+Keep your hands up in front of you!
+

@@ -1,0 +1,12 @@
+1
+00:00:07,199 --> 00:00:09,400
+You need to bend forward not from side to side!
+
+2
+00:00:11,466 --> 00:00:13,966
+That's very slow! Keep up the pace!
+
+3
+00:00:24,433 --> 00:00:26,533
+Try to keep your motion fluid next time!
+

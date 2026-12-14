@@ -1,0 +1,4 @@
+1
+00:00:03,000 --> 00:00:05,000
+Amazing! Now try to widen your stance a bit!
+

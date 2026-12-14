@@ -1,0 +1,25 @@
+{
+  "similarity_average": {
+    "bertscore": {
+      "precision": 0.8581160303655515,
+      "recall": 0.8690524301031086,
+      "f1": 0.8634169894260317
+    },
+    "rouge": {
+      "precision": 0.19949266240474922,
+      "recall": 0.1826619088883904,
+      "f1": 0.18067663939878623
+    },
+    "meteor": 0.16776730213913832
+  },
+  "detection_average": {
+    "precision": 0.4579207920792068,
+    "recall": 0.5126760563380267,
+    "f1": 0.48375394208408184,
+    "total_matched_gt": 182,
+    "total_matched_pred": 185,
+    "total_gt": 355,
+    "total_pred": 404,
+    "num_clips": 159
+  }
+}

@@ -1,0 +1,16 @@
+1
+00:00:02,867 --> 00:00:05,401
+You are only moving your arms! Let's get skipping!
+
+2
+00:00:06,834 --> 00:00:09,367
+That's it! But keep moving your hands!
+
+3
+00:00:10,934 --> 00:00:13,401
+You are still not moving your hands!
+
+4
+00:00:14,367 --> 00:00:16,934
+Hmm now you stopped skipping! It's one fluid motion.
+

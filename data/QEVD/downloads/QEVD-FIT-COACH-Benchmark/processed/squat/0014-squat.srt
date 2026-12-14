@@ -1,0 +1,8 @@
+1
+00:00:02,134 --> 00:00:04,067
+Hey! Your stance is too narrow and squats are too shallow!
+
+2
+00:00:04,834 --> 00:00:06,767
+Let's get your stance wider!
+

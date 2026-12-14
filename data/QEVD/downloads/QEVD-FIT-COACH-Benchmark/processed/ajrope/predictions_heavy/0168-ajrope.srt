@@ -1,0 +1,12 @@
+1
+00:00:00,333 --> 00:00:05,333
+Keep your back straight!
+
+2
+00:00:11,133 --> 00:00:16,133
+Keep your arms further away from your body!
+
+3
+00:00:16,133 --> 00:00:21,133
+Keep your back straight!
+

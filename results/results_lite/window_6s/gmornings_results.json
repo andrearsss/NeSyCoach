@@ -1,0 +1,2132 @@
+{
+  "clips": {
+    "0029-gmornings.srt": {
+      "overlapping_pairs": 4,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 4,
+      "true_positives": 4,
+      "matched_gt_count": 4,
+      "matched_pred_count": 4,
+      "false_negatives_count": 0,
+      "false_positives_count": 0,
+      "false_negatives": [],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.99999999999975,
+        "recall": 0.99999999999975,
+        "f1": 0.9999999999992499
+      },
+      "scores": [
+        {
+          "gt_time": "3.03-5.60s",
+          "gt_text": "Yeah! Now try to bend down lower while keeping your back straight.",
+          "pred_text": "Pull your elbows back behind your head and keep them wide and straight",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8583693504333496,
+              "recall": 0.8823268413543701,
+              "f1": 0.8701832294464111
+            },
+            "rouge": {
+              "precision": 0.23076923076923078,
+              "recall": 0.25,
+              "f1": 0.24000000000000002
+            },
+            "meteor": 0.14388489208633093
+          }
+        },
+        {
+          "gt_time": "6.73-9.23s",
+          "gt_text": "Widen out our elbows, champ. Keep your back straight!",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8579306602478027,
+              "recall": 0.862796425819397,
+              "f1": 0.8603566884994507
+            },
+            "rouge": {
+              "precision": 0.36363636363636365,
+              "recall": 0.4444444444444444,
+              "f1": 0.39999999999999997
+            },
+            "meteor": 0.4033333333333334
+          }
+        },
+        {
+          "gt_time": "12.17-14.67s",
+          "gt_text": "Come on! Widen out our elbows and keep your back straight!",
+          "pred_text": "Pull your elbows back behind your head and keep them wide and straight",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8689521551132202,
+              "recall": 0.8726024031639099,
+              "f1": 0.8707734942436218
+            },
+            "rouge": {
+              "precision": 0.3076923076923077,
+              "recall": 0.36363636363636365,
+              "f1": 0.33333333333333337
+            },
+            "meteor": 0.23076923076923078
+          }
+        },
+        {
+          "gt_time": "22.47-24.73s",
+          "gt_text": "Good effort! But try to widen out our elbows and keep your back straight next time!",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8577991127967834,
+              "recall": 0.8542864322662354,
+              "f1": 0.8560392260551453
+            },
+            "rouge": {
+              "precision": 0.36363636363636365,
+              "recall": 0.25,
+              "f1": 0.2962962962962963
+            },
+            "meteor": 0.2781609195402299
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.860762819647789,
+          "recall": 0.8680030256509781,
+          "f1": 0.8643381595611572
+        },
+        "rouge": {
+          "precision": 0.31643356643356646,
+          "recall": 0.327020202020202,
+          "f1": 0.3174074074074074
+        },
+        "meteor": 0.26403709393228125
+      }
+    },
+    "0030-gmornings.srt": {
+      "overlapping_pairs": 4,
+      "total_gt_subtitles": 5,
+      "total_pred_subtitles": 5,
+      "true_positives": 4,
+      "matched_gt_count": 4,
+      "matched_pred_count": 4,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "10.50-13.03s",
+          "text": "Remember to also keep your back straight!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "27.57-28.10s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.79999999999984,
+        "recall": 0.79999999999984,
+        "f1": 0.7999999999993399
+      },
+      "scores": [
+        {
+          "gt_time": "2.90-5.40s",
+          "gt_text": "Good! Try to keep those elbows straight!",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8559890389442444,
+              "recall": 0.8754144906997681,
+              "f1": 0.8655927181243896
+            },
+            "rouge": {
+              "precision": 0.18181818181818182,
+              "recall": 0.2857142857142857,
+              "f1": 0.2222222222222222
+            },
+            "meteor": 0.10752688172043011
+          }
+        },
+        {
+          "gt_time": "6.70-9.23s",
+          "gt_text": "Come on! Elbows back like you're about to give me a big elbow we hug",
+          "pred_text": "Pull your elbows back behind your head and keep them wide and straight",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.824337363243103,
+              "recall": 0.8281342387199402,
+              "f1": 0.8262314796447754
+            },
+            "rouge": {
+              "precision": 0.15384615384615385,
+              "recall": 0.125,
+              "f1": 0.13793103448275862
+            },
+            "meteor": 0.11295180722891568
+          }
+        },
+        {
+          "gt_time": "16.27-18.37s",
+          "gt_text": "Your elbows are still not straight!",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8429097533226013,
+              "recall": 0.8678758144378662,
+              "f1": 0.8552106022834778
+            },
+            "rouge": {
+              "precision": 0.18181818181818182,
+              "recall": 0.3333333333333333,
+              "f1": 0.23529411764705885
+            },
+            "meteor": 0.13333333333333333
+          }
+        },
+        {
+          "gt_time": "18.37-20.47s",
+          "gt_text": "Yeah! Those elbows looks straighter now!",
+          "pred_text": "Pull your elbows back behind your head and keep them wide and straight",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.829960286617279,
+              "recall": 0.8495717644691467,
+              "f1": 0.8396515250205994
+            },
+            "rouge": {
+              "precision": 0.07692307692307693,
+              "recall": 0.16666666666666666,
+              "f1": 0.10526315789473684
+            },
+            "meteor": 0.058823529411764705
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.838299110531807,
+          "recall": 0.8552490770816803,
+          "f1": 0.8466715812683105
+        },
+        "rouge": {
+          "precision": 0.1486013986013986,
+          "recall": 0.22767857142857142,
+          "f1": 0.17517763306169412
+        },
+        "meteor": 0.10315888792361097
+      }
+    },
+    "0031-gmornings.srt": {
+      "overlapping_pairs": 3,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 4,
+      "true_positives": 3,
+      "matched_gt_count": 3,
+      "matched_pred_count": 3,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "13.50-15.67s",
+          "text": "Mind your elbows and back!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "18.20-23.20s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.7499999999998125,
+        "recall": 0.7499999999998125,
+        "f1": 0.7499999999993125
+      },
+      "scores": [
+        {
+          "gt_time": "2.67-5.00s",
+          "gt_text": "Yes, that's it. Now try to bend down a bit lower!",
+          "pred_text": "Pull your elbows back behind your head and keep them wide and straight",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8137357234954834,
+              "recall": 0.848218560218811,
+              "f1": 0.8306193947792053
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        },
+        {
+          "gt_time": "6.37-8.53s",
+          "gt_text": "Keep those elbows wide and out!",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8468554019927979,
+              "recall": 0.8666236400604248,
+              "f1": 0.856625497341156
+            },
+            "rouge": {
+              "precision": 0.18181818181818182,
+              "recall": 0.3333333333333333,
+              "f1": 0.23529411764705885
+            },
+            "meteor": 0.13333333333333333
+          }
+        },
+        {
+          "gt_time": "9.90-12.03s",
+          "gt_text": "Hey! Remember to widen out those elbows! Also keep your back straight!",
+          "pred_text": "Pull your elbows back behind your head and keep them wide and straight",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.878001868724823,
+              "recall": 0.8786600828170776,
+              "f1": 0.8783308863639832
+            },
+            "rouge": {
+              "precision": 0.23076923076923078,
+              "recall": 0.25,
+              "f1": 0.24000000000000002
+            },
+            "meteor": 0.1689189189189189
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8461976647377014,
+          "recall": 0.8645007610321045,
+          "f1": 0.8551919261614481
+        },
+        "rouge": {
+          "precision": 0.13752913752913754,
+          "recall": 0.19444444444444442,
+          "f1": 0.15843137254901962
+        },
+        "meteor": 0.10075075075075074
+      }
+    },
+    "0039-gmornings.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 2,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 2,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "8.00-10.10s",
+          "text": "You should try to get down to hip level."
+        },
+        {
+          "time": "16.90-19.07s",
+          "text": "Hey, it's important that you keep your back straight."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.00-5.00s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.49999999999975,
+        "recall": 0.33333333333322224,
+        "f1": 0.39999999999936
+      },
+      "scores": [
+        {
+          "gt_time": "13.47-15.60s",
+          "gt_text": "Also, straighten up that back. Make sure you bend only at the hips.",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9088848829269409,
+              "recall": 0.9107111096382141,
+              "f1": 0.9097970128059387
+            },
+            "rouge": {
+              "precision": 0.45454545454545453,
+              "recall": 0.38461538461538464,
+              "f1": 0.41666666666666663
+            },
+            "meteor": 0.32763532763532766
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.9088848829269409,
+          "recall": 0.9107111096382141,
+          "f1": 0.9097970128059387
+        },
+        "rouge": {
+          "precision": 0.45454545454545453,
+          "recall": 0.38461538461538464,
+          "f1": 0.41666666666666663
+        },
+        "meteor": 0.32763532763532766
+      }
+    },
+    "0040-gmornings.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 2,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "7.23-9.37s",
+          "text": "Keep your back straight."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.97-5.97s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.49999999999975,
+        "recall": 0.49999999999975,
+        "f1": 0.49999999999924993
+      },
+      "scores": [
+        {
+          "gt_time": "11.97-14.03s",
+          "gt_text": "Give me a nice straight back on the way down with your elbows back.",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8676447868347168,
+              "recall": 0.8792814016342163,
+              "f1": 0.8734243512153625
+            },
+            "rouge": {
+              "precision": 0.18181818181818182,
+              "recall": 0.14285714285714285,
+              "f1": 0.16
+            },
+            "meteor": 0.17006802721088438
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8676447868347168,
+          "recall": 0.8792814016342163,
+          "f1": 0.8734243512153625
+        },
+        "rouge": {
+          "precision": 0.18181818181818182,
+          "recall": 0.14285714285714285,
+          "f1": 0.16
+        },
+        "meteor": 0.17006802721088438
+      }
+    },
+    "0041-gmornings.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 2,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 2,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "11.37-13.90s",
+          "text": "Make sure you keep that back straight."
+        },
+        {
+          "time": "17.83-20.33s",
+          "text": "Keep that back straight as you go down."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "1.80-6.80s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        },
+        {
+          "time": "14.60-19.60s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0043-gmornings.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "7.30-9.43s",
+          "text": "Get those elbows up! Pose!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.13-5.13s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        },
+        {
+          "time": "16.73-17.97s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.49999999999975,
+        "f1": 0.39999999999936
+      },
+      "scores": [
+        {
+          "gt_time": "9.80-11.83s",
+          "gt_text": "Nothing says good morning like get your elbows behind your head",
+          "pred_text": "Pull your elbows back behind your head and keep them wide and straight",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8623573780059814,
+              "recall": 0.8629955649375916,
+              "f1": 0.8626763224601746
+            },
+            "rouge": {
+              "precision": 0.38461538461538464,
+              "recall": 0.45454545454545453,
+              "f1": 0.41666666666666663
+            },
+            "meteor": 0.43214285714285705
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8623573780059814,
+          "recall": 0.8629955649375916,
+          "f1": 0.8626763224601746
+        },
+        "rouge": {
+          "precision": 0.38461538461538464,
+          "recall": 0.45454545454545453,
+          "f1": 0.41666666666666663
+        },
+        "meteor": 0.43214285714285705
+      }
+    },
+    "0049-gmornings.srt": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 2,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 2,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "8.53-10.47s",
+          "text": "Good, now focus on keeping that back straight."
+        },
+        {
+          "time": "16.73-19.30s",
+          "text": "Imagine there's a broomstick down your shirt, keeping your back straight."
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.9999999999995,
+        "recall": 0.499999999999875,
+        "f1": 0.6666666666659999
+      },
+      "scores": [
+        {
+          "gt_time": "2.57-4.63s",
+          "gt_text": "Nice! Keep your legs straight though.",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8621285557746887,
+              "recall": 0.8760767579078674,
+              "f1": 0.869046688079834
+            },
+            "rouge": {
+              "precision": 0.2727272727272727,
+              "recall": 0.5,
+              "f1": 0.3529411764705882
+            },
+            "meteor": 0.30423280423280424
+          }
+        },
+        {
+          "gt_time": "13.30-15.33s",
+          "gt_text": "Give me a nice straight back on the way down.",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8410016894340515,
+              "recall": 0.8640667200088501,
+              "f1": 0.852378249168396
+            },
+            "rouge": {
+              "precision": 0.18181818181818182,
+              "recall": 0.2,
+              "f1": 0.1904761904761905
+            },
+            "meteor": 0.18018018018018017
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8515651226043701,
+          "recall": 0.8700717389583588,
+          "f1": 0.860712468624115
+        },
+        "rouge": {
+          "precision": 0.22727272727272727,
+          "recall": 0.35,
+          "f1": 0.27170868347338933
+        },
+        "meteor": 0.2422064922064922
+      }
+    },
+    "0050-gmornings.srt": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 3,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "10.57-12.67s",
+          "text": "You need to use both those arms."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.17-5.17s",
+          "text": "Pull your elbows back behind your head and keep them wide and straight"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.6666666666664445,
+        "recall": 0.6666666666664445,
+        "f1": 0.6666666666659444
+      },
+      "scores": [
+        {
+          "gt_time": "5.67-7.83s",
+          "gt_text": "Straighten up that back. Lift with your chest a little to help with this.",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8772404193878174,
+              "recall": 0.8811822533607483,
+              "f1": 0.8792069554328918
+            },
+            "rouge": {
+              "precision": 0.09090909090909091,
+              "recall": 0.07142857142857142,
+              "f1": 0.08
+            },
+            "meteor": 0.06410256410256411
+          }
+        },
+        {
+          "gt_time": "19.27-21.43s",
+          "gt_text": "Get your elbows behind your head.",
+          "pred_text": "Pull your elbows back behind your head and keep them wide and straight",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.894171416759491,
+              "recall": 0.973827600479126,
+              "f1": 0.9323011040687561
+            },
+            "rouge": {
+              "precision": 0.38461538461538464,
+              "recall": 0.8333333333333334,
+              "f1": 0.5263157894736842
+            },
+            "meteor": 0.6368421052631579
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8857059180736542,
+          "recall": 0.9275049269199371,
+          "f1": 0.905754029750824
+        },
+        "rouge": {
+          "precision": 0.23776223776223776,
+          "recall": 0.4523809523809524,
+          "f1": 0.30315789473684207
+        },
+        "meteor": 0.350472334682861
+      }
+    },
+    "0053-gmornings.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 4,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 0,
+      "false_positives_count": 3,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "0.57-5.57s",
+          "text": "Pull your elbows back behind your head and keep them wide and straight"
+        },
+        {
+          "time": "6.37-11.37s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        },
+        {
+          "time": "18.37-22.47s",
+          "text": "Bring your feet closer together, about hip-width apart!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.2499999999999375,
+        "recall": 0.9999999999989999,
+        "f1": 0.39999999999952
+      },
+      "scores": [
+        {
+          "gt_time": "10.20-12.67s",
+          "gt_text": "Take your time but jump back in once you're done stretching.",
+          "pred_text": "Keep a slight bend in the knees, but do not squat down!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8599897623062134,
+              "recall": 0.8637866973876953,
+              "f1": 0.8618840575218201
+            },
+            "rouge": {
+              "precision": 0.08333333333333333,
+              "recall": 0.08333333333333333,
+              "f1": 0.08333333333333333
+            },
+            "meteor": 0.07633587786259544
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8599897623062134,
+          "recall": 0.8637866973876953,
+          "f1": 0.8618840575218201
+        },
+        "rouge": {
+          "precision": 0.08333333333333333,
+          "recall": 0.08333333333333333,
+          "f1": 0.08333333333333333
+        },
+        "meteor": 0.07633587786259544
+      }
+    },
+    "0054-gmornings.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 0,
+      "false_positives_count": 2,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "0.27-5.27s",
+          "text": "Pull your elbows back behind your head and keep them wide and straight"
+        },
+        {
+          "time": "5.27-10.27s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.9999999999989999,
+        "f1": 0.499999999999375
+      },
+      "scores": [
+        {
+          "gt_time": "13.43-15.47s",
+          "gt_text": "Keep your legs still and bend down from the waist.",
+          "pred_text": "Pull your elbows back behind your head and keep them wide and straight",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8598229885101318,
+              "recall": 0.8818638324737549,
+              "f1": 0.870703935623169
+            },
+            "rouge": {
+              "precision": 0.15384615384615385,
+              "recall": 0.2,
+              "f1": 0.17391304347826086
+            },
+            "meteor": 0.13392857142857142
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8598229885101318,
+          "recall": 0.8818638324737549,
+          "f1": 0.870703935623169
+        },
+        "rouge": {
+          "precision": 0.15384615384615385,
+          "recall": 0.2,
+          "f1": 0.17391304347826086
+        },
+        "meteor": 0.13392857142857142
+      }
+    },
+    "0056-gmornings.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 2,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "7.30-9.83s",
+          "text": "Be sure to keep your back straight as you go down."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.00-5.00s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.49999999999975,
+        "recall": 0.49999999999975,
+        "f1": 0.49999999999924993
+      },
+      "scores": [
+        {
+          "gt_time": "16.23-18.77s",
+          "gt_text": "Try to get your back straighter and stick your elbows straight out to the side.",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.888655424118042,
+              "recall": 0.8980967402458191,
+              "f1": 0.893351137638092
+            },
+            "rouge": {
+              "precision": 0.36363636363636365,
+              "recall": 0.26666666666666666,
+              "f1": 0.30769230769230765
+            },
+            "meteor": 0.16025641025641027
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.888655424118042,
+          "recall": 0.8980967402458191,
+          "f1": 0.893351137638092
+        },
+        "rouge": {
+          "precision": 0.36363636363636365,
+          "recall": 0.26666666666666666,
+          "f1": 0.30769230769230765
+        },
+        "meteor": 0.16025641025641027
+      }
+    },
+    "0079-gmornings.srt": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 5,
+      "total_pred_subtitles": 2,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 3,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "6.30-8.43s",
+          "text": "Make sure you keep your back straight as you go down."
+        },
+        {
+          "time": "10.93-13.03s",
+          "text": "Think about popping your chest out and pulling your head back."
+        },
+        {
+          "time": "17.93-20.10s",
+          "text": "Focus on hinging only at the hips."
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.9999999999995,
+        "recall": 0.39999999999992,
+        "f1": 0.571428571428
+      },
+      "scores": [
+        {
+          "gt_time": "3.77-5.93s",
+          "gt_text": "Yup, keep going down to the same level.",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8314213156700134,
+              "recall": 0.8626512289047241,
+              "f1": 0.8467484712600708
+            },
+            "rouge": {
+              "precision": 0.18181818181818182,
+              "recall": 0.25,
+              "f1": 0.2105263157894737
+            },
+            "meteor": 0.19607843137254904
+          }
+        },
+        {
+          "gt_time": "15.23-17.33s",
+          "gt_text": "You'll feel less strain on your neck if you keep your back straight.",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8802526593208313,
+              "recall": 0.8820874691009521,
+              "f1": 0.8811690807342529
+            },
+            "rouge": {
+              "precision": 0.36363636363636365,
+              "recall": 0.2857142857142857,
+              "f1": 0.32
+            },
+            "meteor": 0.26998299319727886
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8558369874954224,
+          "recall": 0.8723693490028381,
+          "f1": 0.8639587759971619
+        },
+        "rouge": {
+          "precision": 0.2727272727272727,
+          "recall": 0.26785714285714285,
+          "f1": 0.26526315789473687
+        },
+        "meteor": 0.23303071228491395
+      }
+    },
+    "0088-gmornings.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "18.80-20.90s",
+          "text": "Straighten up that back, partner. You can lift from your chest a little to help with this."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.23-5.23s",
+          "text": "Pull your elbows back behind your head and keep them wide and straight"
+        },
+        {
+          "time": "5.60-10.60s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.49999999999975,
+        "f1": 0.39999999999936
+      },
+      "scores": [
+        {
+          "gt_time": "15.33-17.47s",
+          "gt_text": "Give me a nice straight back on the way down.",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8410016894340515,
+              "recall": 0.8640667200088501,
+              "f1": 0.852378249168396
+            },
+            "rouge": {
+              "precision": 0.18181818181818182,
+              "recall": 0.2,
+              "f1": 0.1904761904761905
+            },
+            "meteor": 0.18018018018018017
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8410016894340515,
+          "recall": 0.8640667200088501,
+          "f1": 0.852378249168396
+        },
+        "rouge": {
+          "precision": 0.18181818181818182,
+          "recall": 0.2,
+          "f1": 0.1904761904761905
+        },
+        "meteor": 0.18018018018018017
+      }
+    },
+    "0167-gmornings.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 2,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "3.93-6.40s",
+          "text": "Good! Now try to bend down a bit lower."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.27-5.27s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        },
+        {
+          "time": "12.77-17.77s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0168-gmornings.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 2,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 2,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "7.03-9.60s",
+          "text": "Too slow! Pick up the pace!"
+        },
+        {
+          "time": "19.83-21.83s",
+          "text": "Let's pick up the pace next time!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.00-5.00s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.49999999999975,
+        "recall": 0.33333333333322224,
+        "f1": 0.39999999999936
+      },
+      "scores": [
+        {
+          "gt_time": "10.97-13.53s",
+          "gt_text": "Let's speed it up and get some reps in!",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8290452361106873,
+              "recall": 0.8523221015930176,
+              "f1": 0.8405225276947021
+            },
+            "rouge": {
+              "precision": 0.09090909090909091,
+              "recall": 0.1,
+              "f1": 0.09523809523809525
+            },
+            "meteor": 0.04504504504504504
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8290452361106873,
+          "recall": 0.8523221015930176,
+          "f1": 0.8405225276947021
+        },
+        "rouge": {
+          "precision": 0.09090909090909091,
+          "recall": 0.1,
+          "f1": 0.09523809523809525
+        },
+        "meteor": 0.04504504504504504
+      }
+    },
+    "0169-gmornings.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 2,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "11.47-13.97s",
+          "text": "That's very slow! Keep up the pace!"
+        },
+        {
+          "time": "24.43-26.53s",
+          "text": "Try to keep your motion fluid next time!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.00-5.00s",
+          "text": "Pull your elbows back behind your head and keep them wide and straight"
+        },
+        {
+          "time": "17.90-22.90s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.33333333333322224,
+        "f1": 0.33333333333272225
+      },
+      "scores": [
+        {
+          "gt_time": "7.20-9.40s",
+          "gt_text": "You need to bend forward not from side to side!",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8533978462219238,
+              "recall": 0.8529089689254761,
+              "f1": 0.8531533479690552
+            },
+            "rouge": {
+              "precision": 0.09090909090909091,
+              "recall": 0.1,
+              "f1": 0.09523809523809525
+            },
+            "meteor": 0.04504504504504504
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8533978462219238,
+          "recall": 0.8529089689254761,
+          "f1": 0.8531533479690552
+        },
+        "rouge": {
+          "precision": 0.09090909090909091,
+          "recall": 0.1,
+          "f1": 0.09523809523809525
+        },
+        "meteor": 0.04504504504504504
+      }
+    },
+    "0170-gmornings.srt": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 3,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 2,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "3.87-6.03s",
+          "text": "Bend down lower for a full range of motion."
+        },
+        {
+          "time": "7.93-10.13s",
+          "text": "Come on! Try and bend down a bit lower."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "12.23-17.23s",
+          "text": "Pull your elbows back behind your head and keep them wide and straight"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.6666666666664445,
+        "recall": 0.499999999999875,
+        "f1": 0.5714285714279184
+      },
+      "scores": [
+        {
+          "gt_time": "2.20-3.87s",
+          "gt_text": "Try to bend down a bit lower!",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8479447960853577,
+              "recall": 0.8883363604545593,
+              "f1": 0.8676707744598389
+            },
+            "rouge": {
+              "precision": 0.18181818181818182,
+              "recall": 0.2857142857142857,
+              "f1": 0.2222222222222222
+            },
+            "meteor": 0.11904761904761905
+          }
+        },
+        {
+          "gt_time": "18.43-20.57s",
+          "gt_text": "Don't stop! Keep on moving!",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8240747451782227,
+              "recall": 0.8570372462272644,
+              "f1": 0.8402328491210938
+            },
+            "rouge": {
+              "precision": 0.09090909090909091,
+              "recall": 0.16666666666666666,
+              "f1": 0.11764705882352942
+            },
+            "meteor": 0.05952380952380953
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8360097706317902,
+          "recall": 0.8726868033409119,
+          "f1": 0.8539518117904663
+        },
+        "rouge": {
+          "precision": 0.13636363636363635,
+          "recall": 0.22619047619047616,
+          "f1": 0.16993464052287582
+        },
+        "meteor": 0.08928571428571429
+      }
+    },
+    "0171-gmornings.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 2,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "7.97-10.17s",
+          "text": "Keep on moving! Don't stop!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.07-5.07s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.49999999999975,
+        "recall": 0.49999999999975,
+        "f1": 0.49999999999924993
+      },
+      "scores": [
+        {
+          "gt_time": "12.87-14.60s",
+          "gt_text": "Yes! Now bend down towards me again.",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8359291553497314,
+              "recall": 0.8562091588973999,
+              "f1": 0.8459476232528687
+            },
+            "rouge": {
+              "precision": 0.09090909090909091,
+              "recall": 0.14285714285714285,
+              "f1": 0.1111111111111111
+            },
+            "meteor": 0.20161290322580647
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8359291553497314,
+          "recall": 0.8562091588973999,
+          "f1": 0.8459476232528687
+        },
+        "rouge": {
+          "precision": 0.09090909090909091,
+          "recall": 0.14285714285714285,
+          "f1": 0.1111111111111111
+        },
+        "meteor": 0.20161290322580647
+      }
+    },
+    "0179-gmornings.srt": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 2,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "10.50-12.70s",
+          "text": "Keep your elbows straight!"
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.9999999999995,
+        "recall": 0.6666666666664445,
+        "f1": 0.7999999999991999
+      },
+      "scores": [
+        {
+          "gt_time": "2.30-4.67s",
+          "gt_text": "Nice! Try to bend down a tiny bit more!",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8540255427360535,
+              "recall": 0.8748257160186768,
+              "f1": 0.8643004298210144
+            },
+            "rouge": {
+              "precision": 0.09090909090909091,
+              "recall": 0.1111111111111111,
+              "f1": 0.09999999999999999
+            },
+            "meteor": 0.16891891891891891
+          }
+        },
+        {
+          "gt_time": "13.37-15.47s",
+          "gt_text": "Hey! Try to keep your elbows straight and in line with your ears.",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8720998764038086,
+              "recall": 0.8907096982002258,
+              "f1": 0.8813065886497498
+            },
+            "rouge": {
+              "precision": 0.36363636363636365,
+              "recall": 0.3076923076923077,
+              "f1": 0.33333333333333337
+            },
+            "meteor": 0.21471088435374147
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.863062709569931,
+          "recall": 0.8827677071094513,
+          "f1": 0.8728035092353821
+        },
+        "rouge": {
+          "precision": 0.2272727272727273,
+          "recall": 0.2094017094017094,
+          "f1": 0.21666666666666667
+        },
+        "meteor": 0.1918149016363302
+      }
+    },
+    "0180-gmornings.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 2,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 2,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "1.53-3.67s",
+          "text": "You need to bend forward more."
+        },
+        {
+          "time": "15.07-17.47s",
+          "text": "That's a bit better! Now try to bend forward a little more!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "18.43-23.43s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.49999999999975,
+        "recall": 0.33333333333322224,
+        "f1": 0.39999999999936
+      },
+      "scores": [
+        {
+          "gt_time": "5.50-7.47s",
+          "gt_text": "Come on! Try and bend forward.",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8550713062286377,
+              "recall": 0.8771477937698364,
+              "f1": 0.8659688830375671
+            },
+            "rouge": {
+              "precision": 0.18181818181818182,
+              "recall": 0.3333333333333333,
+              "f1": 0.23529411764705885
+            },
+            "meteor": 0.22321428571428573
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8550713062286377,
+          "recall": 0.8771477937698364,
+          "f1": 0.8659688830375671
+        },
+        "rouge": {
+          "precision": 0.18181818181818182,
+          "recall": 0.3333333333333333,
+          "f1": 0.23529411764705885
+        },
+        "meteor": 0.22321428571428573
+      }
+    },
+    "0192-gmornings.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "7.03-9.17s",
+          "text": "Hey! Straighten up that back, partner.  Keep your elbows back!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.00-5.00s",
+          "text": "Pull your elbows back behind your head and keep them wide and straight"
+        },
+        {
+          "time": "17.77-19.73s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.49999999999975,
+        "f1": 0.39999999999936
+      },
+      "scores": [
+        {
+          "gt_time": "3.47-5.60s",
+          "gt_text": "Keep your elbows back and your back straight!",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8840811252593994,
+              "recall": 0.9240134358406067,
+              "f1": 0.9036063551902771
+            },
+            "rouge": {
+              "precision": 0.36363636363636365,
+              "recall": 0.5,
+              "f1": 0.4210526315789474
+            },
+            "meteor": 0.4795698924731184
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8840811252593994,
+          "recall": 0.9240134358406067,
+          "f1": 0.9036063551902771
+        },
+        "rouge": {
+          "precision": 0.36363636363636365,
+          "recall": 0.5,
+          "f1": 0.4210526315789474
+        },
+        "meteor": 0.4795698924731184
+      }
+    },
+    "0193-gmornings.srt": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 3,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "10.73-12.73s",
+          "text": "Waiting for you to straighten your back and elbows!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "16.30-16.53s",
+          "text": "Pull your elbows back behind your head and keep them wide and straight"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.6666666666664445,
+        "recall": 0.6666666666664445,
+        "f1": 0.6666666666659444
+      },
+      "scores": [
+        {
+          "gt_time": "2.60-4.73s",
+          "gt_text": "Nice! Try to keep your back straight and elbows straight out!",
+          "pred_text": "Pull your elbows back behind your head and keep them wide and straight",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8762313723564148,
+              "recall": 0.897204577922821,
+              "f1": 0.8865939378738403
+            },
+            "rouge": {
+              "precision": 0.3076923076923077,
+              "recall": 0.36363636363636365,
+              "f1": 0.33333333333333337
+            },
+            "meteor": 0.23076923076923078
+          }
+        },
+        {
+          "gt_time": "6.27-8.47s",
+          "gt_text": "Elbows back like you're about to give me a big elbow we hug",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8340966701507568,
+              "recall": 0.821243405342102,
+              "f1": 0.8276200890541077
+            },
+            "rouge": {
+              "precision": 0.09090909090909091,
+              "recall": 0.07142857142857142,
+              "f1": 0.08
+            },
+            "meteor": 0.036231884057971016
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8551640212535858,
+          "recall": 0.8592239916324615,
+          "f1": 0.857107013463974
+        },
+        "rouge": {
+          "precision": 0.19930069930069932,
+          "recall": 0.21753246753246752,
+          "f1": 0.2066666666666667
+        },
+        "meteor": 0.1335005574136009
+      }
+    },
+    "0194-gmornings.srt": {
+      "overlapping_pairs": 3,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 5,
+      "true_positives": 3,
+      "matched_gt_count": 3,
+      "matched_pred_count": 3,
+      "false_negatives_count": 0,
+      "false_positives_count": 2,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "10.00-15.00s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        },
+        {
+          "time": "20.33-21.43s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.59999999999988,
+        "recall": 0.9999999999996666,
+        "f1": 0.7499999999993436
+      },
+      "scores": [
+        {
+          "gt_time": "2.47-4.47s",
+          "gt_text": "Don't arch your back! Keep it straight.",
+          "pred_text": "Pull your elbows back behind your head and keep them wide and straight",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.859771728515625,
+              "recall": 0.9052302241325378,
+              "f1": 0.8819155097007751
+            },
+            "rouge": {
+              "precision": 0.3076923076923077,
+              "recall": 0.5,
+              "f1": 0.380952380952381
+            },
+            "meteor": 0.19417475728155342
+          }
+        },
+        {
+          "gt_time": "5.60-7.70s",
+          "gt_text": "Come on! Keeping your back straight!",
+          "pred_text": "Bring your feet closer together, about hip-width apart!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8411866426467896,
+              "recall": 0.8579915761947632,
+              "f1": 0.8495060205459595
+            },
+            "rouge": {
+              "precision": 0.1111111111111111,
+              "recall": 0.16666666666666666,
+              "f1": 0.13333333333333333
+            },
+            "meteor": 0.12195121951219512
+          }
+        },
+        {
+          "gt_time": "15.20-17.53s",
+          "gt_text": "No! You are arching your back again!",
+          "pred_text": "Bring your feet closer together, about hip-width apart!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8431432247161865,
+              "recall": 0.8630293011665344,
+              "f1": 0.8529704213142395
+            },
+            "rouge": {
+              "precision": 0.1111111111111111,
+              "recall": 0.14285714285714285,
+              "f1": 0.125
+            },
+            "meteor": 0.10989010989010987
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8480338652928671,
+          "recall": 0.8754170338312784,
+          "f1": 0.8614639838536581
+        },
+        "rouge": {
+          "precision": 0.17663817663817663,
+          "recall": 0.2698412698412698,
+          "f1": 0.21309523809523812
+        },
+        "meteor": 0.14200536222795282
+      }
+    },
+    "0195-gmornings.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 0,
+      "false_positives_count": 2,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "0.20-5.20s",
+          "text": "Pull your elbows back behind your head and keep them wide and straight"
+        },
+        {
+          "time": "5.43-10.43s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.9999999999989999,
+        "f1": 0.499999999999375
+      },
+      "scores": [
+        {
+          "gt_time": "17.33-19.33s",
+          "gt_text": "Remember to always keep the back straight!",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.833720862865448,
+              "recall": 0.8671647310256958,
+              "f1": 0.8501140475273132
+            },
+            "rouge": {
+              "precision": 0.2727272727272727,
+              "recall": 0.42857142857142855,
+              "f1": 0.33333333333333326
+            },
+            "meteor": 0.3757440476190476
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.833720862865448,
+          "recall": 0.8671647310256958,
+          "f1": 0.8501140475273132
+        },
+        "rouge": {
+          "precision": 0.2727272727272727,
+          "recall": 0.42857142857142855,
+          "f1": 0.33333333333333326
+        },
+        "meteor": 0.3757440476190476
+      }
+    },
+    "0196-gmornings.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "5.00-5.73s",
+          "text": "A bit more forward towards me!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.00-5.00s",
+          "text": "Pull your elbows back behind your head and keep them wide and straight"
+        },
+        {
+          "time": "18.30-21.50s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.49999999999975,
+        "f1": 0.39999999999936
+      },
+      "scores": [
+        {
+          "gt_time": "3.07-5.00s",
+          "gt_text": "Good! Now try to bend forward a bit more!",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8600305318832397,
+              "recall": 0.8771398067474365,
+              "f1": 0.8685008883476257
+            },
+            "rouge": {
+              "precision": 0.09090909090909091,
+              "recall": 0.1111111111111111,
+              "f1": 0.09999999999999999
+            },
+            "meteor": 0.04504504504504504
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8600305318832397,
+          "recall": 0.8771398067474365,
+          "f1": 0.8685008883476257
+        },
+        "rouge": {
+          "precision": 0.09090909090909091,
+          "recall": 0.1111111111111111,
+          "f1": 0.09999999999999999
+        },
+        "meteor": 0.04504504504504504
+      }
+    },
+    "0204-gmornings.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 2,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "9.60-12.03s",
+          "text": "Keep those elbows back though. Shoot 'em straight out."
+        },
+        {
+          "time": "12.97-14.97s",
+          "text": "Don't hunch over either. Straight back and elbows out."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "5.37-10.37s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        },
+        {
+          "time": "17.90-22.90s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.33333333333322224,
+        "f1": 0.33333333333272225
+      },
+      "scores": [
+        {
+          "gt_time": "1.63-4.00s",
+          "gt_text": "Nice, but go lower.",
+          "pred_text": "Pull your elbows back behind your head and keep them wide and straight",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.7913291454315186,
+              "recall": 0.8714439868927002,
+              "f1": 0.8294565677642822
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.7913291454315186,
+          "recall": 0.8714439868927002,
+          "f1": 0.8294565677642822
+        },
+        "rouge": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "meteor": 0.0
+      }
+    },
+    "0205-gmornings.srt": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 2,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "5.53-7.63s",
+          "text": "Get low enough to think, oh no, I'm gonna fall over, but don't actually do that."
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.9999999999995,
+        "recall": 0.6666666666664445,
+        "f1": 0.7999999999991999
+      },
+      "scores": [
+        {
+          "gt_time": "2.47-4.53s",
+          "gt_text": "Get down there! I'm sure your feet smell fine.",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8277401328086853,
+              "recall": 0.8375903367996216,
+              "f1": 0.8326361775398254
+            },
+            "rouge": {
+              "precision": 0.09090909090909091,
+              "recall": 0.1,
+              "f1": 0.09523809523809525
+            },
+            "meteor": 0.08333333333333333
+          }
+        },
+        {
+          "gt_time": "14.53-16.63s",
+          "gt_text": "Elbows back and back straight",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8547828793525696,
+              "recall": 0.8624188303947449,
+              "f1": 0.8585838675498962
+            },
+            "rouge": {
+              "precision": 0.18181818181818182,
+              "recall": 0.4,
+              "f1": 0.25000000000000006
+            },
+            "meteor": 0.44834307992202727
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8412615060806274,
+          "recall": 0.8500045835971832,
+          "f1": 0.8456100225448608
+        },
+        "rouge": {
+          "precision": 0.13636363636363635,
+          "recall": 0.25,
+          "f1": 0.17261904761904764
+        },
+        "meteor": 0.2658382066276803
+      }
+    },
+    "0209-gmornings.srt": {
+      "overlapping_pairs": 3,
+      "total_gt_subtitles": 5,
+      "total_pred_subtitles": 4,
+      "true_positives": 3,
+      "matched_gt_count": 3,
+      "matched_pred_count": 3,
+      "false_negatives_count": 2,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "7.37-9.37s",
+          "text": "Give me a nice straight back on the way down."
+        },
+        {
+          "time": "14.03-16.70s",
+          "text": "Still a little bent. We'll keep working on it."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.00-5.00s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.7499999999998125,
+        "recall": 0.59999999999988,
+        "f1": 0.6666666666660247
+      },
+      "scores": [
+        {
+          "gt_time": "4.10-6.20s",
+          "gt_text": "Straighten up that back, partner. You can lift with your chest a little to help with this.",
+          "pred_text": "Keep a slight bend in the knees, but do not squat down!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8661929965019226,
+              "recall": 0.8685421943664551,
+              "f1": 0.8673660159111023
+            },
+            "rouge": {
+              "precision": 0.08333333333333333,
+              "recall": 0.058823529411764705,
+              "f1": 0.06896551724137931
+            },
+            "meteor": 0.05154639175257732
+          }
+        },
+        {
+          "gt_time": "10.77-12.77s",
+          "gt_text": "Imagine there's a broomstick down your shirt, keeping your back straight.",
+          "pred_text": "Keep your back straight and bend lower, hinging at the hips",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8668879270553589,
+              "recall": 0.8637722134590149,
+              "f1": 0.8653272390365601
+            },
+            "rouge": {
+              "precision": 0.2727272727272727,
+              "recall": 0.25,
+              "f1": 0.2608695652173913
+            },
+            "meteor": 0.40760869565217384
+          }
+        },
+        {
+          "gt_time": "18.97-21.33s",
+          "gt_text": "Speed and range is good. Just need to focus on that back",
+          "pred_text": "Pull your elbows back behind your head and keep them wide and straight",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.7989980578422546,
+              "recall": 0.8477741479873657,
+              "f1": 0.8226637840270996
+            },
+            "rouge": {
+              "precision": 0.07692307692307693,
+              "recall": 0.08333333333333333,
+              "f1": 0.08
+            },
+            "meteor": 0.07692307692307693
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8440263271331787,
+          "recall": 0.8600295186042786,
+          "f1": 0.851785679658254
+        },
+        "rouge": {
+          "precision": 0.1443278943278943,
+          "recall": 0.13071895424836602,
+          "f1": 0.13661169415292354
+        },
+        "meteor": 0.17869272144260936
+      }
+    },
+    "0212-gmornings.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 3,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 1,
+      "false_positives_count": 3,
+      "false_negatives": [
+        {
+          "time": "15.97-17.97s",
+          "text": "Keeping your back straight, part of a complete breakfast."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.47-5.47s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        },
+        {
+          "time": "12.97-17.97s",
+          "text": "Keep your back straight and bend lower, hinging at the hips"
+        },
+        {
+          "time": "22.77-23.03s",
+          "text": "Pull your elbows back behind your head and keep them wide and straight"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    }
+  },
+  "exercise_average": {
+    "similarity_average": {
+      "bertscore": {
+        "precision": 0.8525912061981347,
+        "recall": 0.8717665348363769,
+        "f1": 0.8619705283123327
+      },
+      "rouge": {
+        "precision": 0.19772136076483474,
+        "recall": 0.2477918607394257,
+        "f1": 0.21406096051930984
+      },
+      "meteor": 0.18785329967058098
+    },
+    "detection_average": {
+      "precision": 0.5348837209302264,
+      "recall": 0.5609756097560907,
+      "f1": 0.5476190476185414,
+      "total_matched_gt": 46,
+      "total_matched_pred": 46,
+      "total_gt": 82,
+      "total_pred": 86,
+      "num_clips": 30
+    }
+  }
+}

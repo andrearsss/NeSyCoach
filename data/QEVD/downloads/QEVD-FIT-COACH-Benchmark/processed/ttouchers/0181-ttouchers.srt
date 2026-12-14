@@ -1,0 +1,12 @@
+1
+00:00:07,100 --> 00:00:09,533
+Yes, that's it. Now try to bring your feet closer together.
+
+2
+00:00:11,266 --> 00:00:13,533
+Your feet are still too far apart!
+
+3
+00:00:15,766 --> 00:00:17,900
+For an effective stretch try to keep your feet closer together!
+

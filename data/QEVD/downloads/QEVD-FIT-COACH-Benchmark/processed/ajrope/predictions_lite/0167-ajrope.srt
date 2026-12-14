@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:05,000
+Keep your arms further away from your body!
+
+2
+00:00:05,100 --> 00:00:10,100
+Keep your back straight!
+
+3
+00:00:10,300 --> 00:00:15,300
+Keep your arms further away from your body!
+
+4
+00:00:15,500 --> 00:00:20,500
+Keep your back straight!
+

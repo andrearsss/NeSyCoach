@@ -1,0 +1,107 @@
+{"ground-truth": "Widen out our elbows, champ. Keep your back straight!", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "Good effort! But try to widen out our elbows and keep your back straight next time!", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "Good! Try to keep those elbows straight!", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "Your elbows are still not straight!", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "Keep those elbows wide and out!", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "Mind your elbows and back!", "prediction": "Pull your elbows back behind your head and keep them wide and straight"}
+{"ground-truth": "Also, straighten up that back. Make sure you bend only at the hips.", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "Give me a nice straight back on the way down with your elbows back.", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "Nice! Keep your legs straight though.", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "Straighten up that back. Lift with your chest a little to help with this.", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "Get your elbows behind your head.", "prediction": "Pull your elbows back behind your head and keep them wide and straight"}
+{"ground-truth": "Keep your legs still and bend down from the waist.", "prediction": "Pull your elbows back behind your head and keep them wide and straight"}
+{"ground-truth": "You'll feel less strain on your neck if you keep your back straight.", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "Straighten up that back, partner. You can lift from your chest a little to help with this.", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "Don't stop! Keep on moving!", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "Yes! Now bend down towards me again.", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "Hey! Try to keep your elbows straight and in line with your ears.", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "Come on! Try and bend forward.", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "Elbows back like you're about to give me a big elbow we hug", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "Come on! Keeping your back straight!", "prediction": "Bring your feet closer together, about hip-width apart!"}
+{"ground-truth": "No! You are arching your back again!", "prediction": "Bring your feet closer together, about hip-width apart!"}
+{"ground-truth": "Remember to always keep the back straight!", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "A bit more forward towards me!", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "Straighten up that back, partner. You can lift with your chest a little to help with this.", "prediction": "Keep a slight bend in the knees, but do not squat down!"}
+{"ground-truth": "Imagine there's a broomstick down your shirt, keeping your back straight.", "prediction": "Keep your back straight and bend lower, hinging at the hips"}
+{"ground-truth": "Speed and range is good. Just need to focus on that back", "prediction": "Pull your elbows back behind your head and keep them wide and straight"}
+{"ground-truth": "Always try to keep your neck relaxed!", "prediction": "Stretch further and try to touch your toes!"}
+{"ground-truth": "That's it! Now really try to touch those toes!", "prediction": "Stretch further and try to touch your toes!"}
+{"ground-truth": "Come on! Really try to touch those toes now.", "prediction": "Stretch further and try to touch your toes!"}
+{"ground-truth": "Go on, get down there and hang out. Say hi to your toes.", "prediction": "Stretch further and try to touch your toes!"}
+{"ground-truth": "Stretch even further if you can.", "prediction": "Stretch further and try to touch your toes!"}
+{"ground-truth": "Ok! Now try to get your feet closer together.", "prediction": "Stretch further and try to touch your toes!"}
+{"ground-truth": "If you can hear me, your feet are too close together!", "prediction": "Keep your knees and feet closer together"}
+{"ground-truth": "That's it, now let's bend over from the waist to reach the floor.", "prediction": "Stretch further and try to touch your toes!"}
+{"ground-truth": "Come on! Try and bring those feet closer together!", "prediction": "Stretch further and try to touch your toes!"}
+{"ground-truth": "Legs as straight as you can. You got this.", "prediction": "Keep your legs straight!"}
+{"ground-truth": "Much better! Now try to keep your feet closer.", "prediction": "Stretch further and try to touch your toes!"}
+{"ground-truth": "Yes, that's it. Now try to bring your feet closer together.", "prediction": "Stretch further and try to touch your toes!"}
+{"ground-truth": "Your feet are still too far apart!", "prediction": "Keep your knees and feet closer together"}
+{"ground-truth": "Don't bend your legs and keep them closer together!", "prediction": "Keep your legs straight!"}
+{"ground-truth": "Try not to bend your knees and try to keep your feet closer together!", "prediction": "Keep your knees and feet closer together"}
+{"ground-truth": "Give your toes a little pat. Let them know you appreciate them.", "prediction": "Keep your legs straight!"}
+{"ground-truth": "Legs as straight as you can.", "prediction": "Keep your knees and feet closer together"}
+{"ground-truth": "Keep your feet closer together.", "prediction": "Keep your legs straight!"}
+{"ground-truth": "Now we're set. Let your head hang loose when you bend over.", "prediction": "Stretch further and try to touch your toes!"}
+{"ground-truth": "Yes! That's it! Good stance! Now try going even deeper into your squat!", "prediction": "Your squats are too shallow, try to squat deeper!"}
+{"ground-truth": "I am waiting! Widen out!", "prediction": "Your feet are too narrow, widen your stance!"}
+{"ground-truth": "Come on! Wider stance! You still have time!", "prediction": "Your feet are too narrow, widen your stance!"}
+{"ground-truth": "Ok! Try to keep your hands out in front or to your sides!", "prediction": "Your feet are too narrow, widen your stance!"}
+{"ground-truth": "Your stance is still too narrow! Try and increase the gap between your feet!", "prediction": "Your squats are too shallow, try to squat deeper!"}
+{"ground-truth": "Still waiting for you to improve your stance!", "prediction": "Your feet are too narrow, widen your stance!"}
+{"ground-truth": "So just a thought, try jumping! Sounds crazy, I know, but just go with me on this one!", "prediction": "Keep your back straight!"}
+{"ground-truth": "The main workout here is in the jumping. Let's put it in action.", "prediction": "Keep your arms further away from your body!"}
+{"ground-truth": "Get some more reps in. Think of this as one consistent movement, like jogging, not individual jumps.", "prediction": "Keep your back straight!"}
+{"ground-truth": "I think we can increase the tempo a bit here.", "prediction": "Keep your arms further away from your body!"}
+{"ground-truth": "Try to jump holding your position as much as possible!", "prediction": "Keep your back straight!"}
+{"ground-truth": "Yes! That's it! Keep bouncing.", "prediction": "Keep your arms further away from your body!"}
+{"ground-truth": "You are not moving your hands!", "prediction": "Keep your back straight!"}
+{"ground-truth": "Speed and range is good. Just need to focus on that back", "prediction": "Keep your back straight!"}
+{"ground-truth": "Try to jump higher and get your feet off the ground.", "prediction": "Keep your back straight!"}
+{"ground-truth": "Come on! I'm not seeing any punches at the top of your squat!", "prediction": "Punch it out at the top of the squat!"}
+{"ground-truth": "That's a squat, but where is the kick?", "prediction": "Punch it out at the top of the squat!"}
+{"ground-truth": "Nice. Make that transition from squats to punches nice and smooth.", "prediction": "No need to go that low, keep it a controlled squat."}
+{"ground-truth": "Careful not to squat too deep now.", "prediction": "Punch it out at the top of the squat!"}
+{"ground-truth": "Squat down until your thighs are parallel to the floor.", "prediction": "No need to go that low, keep it a controlled squat."}
+{"ground-truth": "That's a start! Remember to punch it out at the top of the squat.", "prediction": "Punch it out at the top of the squat!"}
+{"ground-truth": "Good start! But don't stay too long in the squatting position.", "prediction": "Punch it out at the top of the squat!"}
+{"ground-truth": "Deeper!", "prediction": "Squat deeper, thighs parallel to the floor!"}
+{"ground-truth": "Follow up the punches with a squat!", "prediction": "Punch it out at the top of the squat!"}
+{"ground-truth": "Follow each squat with two punches! Right punch, left punch!", "prediction": "Squat deeper, thighs parallel to the floor!"}
+{"ground-truth": "Yes! Now two punches, right punch, left punch!", "prediction": "Squat deeper, thighs parallel to the floor!"}
+{"ground-truth": "Good! But there is no need to touch the floor!", "prediction": "Squat deeper, thighs parallel to the floor!"}
+{"ground-truth": "More power!", "prediction": "Squat deeper, thighs parallel to the floor!"}
+{"ground-truth": "Your knees are still too low!", "prediction": "Get those knees higher, up to waist height!"}
+{"ground-truth": "Let's try to get the knees up higher!", "prediction": "Get those knees higher, up to waist height!"}
+{"ground-truth": "Your knees are still too low! Aim for waist height!", "prediction": "Keep your hands up in front of you!"}
+{"ground-truth": "Come on! Higher knees!", "prediction": "Get those knees higher, up to waist height!"}
+{"ground-truth": "Still waiting for higher knees!", "prediction": "Keep your hands up in front of you!"}
+{"ground-truth": "Pump it up now, more bounce!", "prediction": "Get those knees higher, up to waist height!"}
+{"ground-truth": "There is still time! Pick up the pace!", "prediction": "Get those knees higher, up to waist height!"}
+{"ground-truth": "Keep your knees straight as you pull them up!", "prediction": "Get those knees higher, up to waist height!"}
+{"ground-truth": "Great, now let's add some bounce.", "prediction": "Get those knees higher, up to waist height!"}
+{"ground-truth": "Good. Now pump those knees!", "prediction": "Get those knees higher, up to waist height!"}
+{"ground-truth": "Knees up way higher, let's go.", "prediction": "Keep your hands up in front of you!"}
+{"ground-truth": "Let's see if you can pick up the pace a bit.", "prediction": "Get those knees higher, up to waist height!"}
+{"ground-truth": "Come on, faster! Jump! Jump! Jump!", "prediction": "Get those knees higher, up to waist height!"}
+{"ground-truth": "There's more in there. Come on, knees up, up, up!", "prediction": "Get those knees higher, up to waist height!"}
+{"ground-truth": "Add some zip to these, let's bounce!", "prediction": "Keep your hands up in front of you!"}
+{"ground-truth": "Let's add some bounce!", "prediction": "Get those knees higher, up to waist height!"}
+{"ground-truth": "That height is good but lets start hopping!", "prediction": "Keep your hands up in front of you!"}
+{"ground-truth": "That's it! But try to slow down a bit!", "prediction": "Keep your hands behind your head!"}
+{"ground-truth": "Squeeze those shoulder blades together at the back.", "prediction": "Keep your hands behind your head!"}
+{"ground-truth": "Keep your chest up.", "prediction": "Keep your hands behind your head!"}
+{"ground-truth": "Move smoothly forward and backward. Don't snap to either position.", "prediction": "Keep your hands behind your head!"}
+{"ground-truth": "That looks better. Try to slow it down a bit more.", "prediction": "Keep your hands behind your head!"}
+{"ground-truth": "Bring down the speed a bit, you're gonna fly away!", "prediction": "Keep your hands behind your head!"}
+{"ground-truth": "Go a little slower with these.", "prediction": "Keep your hands behind your head!"}
+{"ground-truth": "Ok! That's really too fast!", "prediction": "Keep your hands behind your head!"}
+{"ground-truth": "Come on, it's one steady fluid motion!", "prediction": "Keep your hands behind your head!"}
+{"ground-truth": "Hmm you are now going a bit too fast! Slow down a tiny bit.", "prediction": "Keep your hands behind your head!"}
+{"ground-truth": "Now you are getting a bit too fast! Slow down a bit.", "prediction": "Keep your hands behind your head!"}
+{"ground-truth": "Try to slow down a little bit!", "prediction": "Keep your chest up!"}
+{"ground-truth": "Slow it down, champ! Feel the burn!", "prediction": "Keep your chest up!"}
+{"ground-truth": "Try to slow down a bit!", "prediction": "Keep your chest up!"}
+{"ground-truth": "You are still going too fast! Slow down!", "prediction": "Keep your hands behind your head!"}
+{"ground-truth": "Next time try to do the exercise a bit slower.", "prediction": "Keep your chest up!"}
+{"ground-truth": "Bring down the speed a bit, you're gonna fly away!", "prediction": "Keep your hands behind your head!"}

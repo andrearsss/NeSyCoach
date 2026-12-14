@@ -1,0 +1,12 @@
+1
+00:00:02,467 --> 00:00:04,467
+Don't arch your back! Keep it straight.
+
+2
+00:00:05,600 --> 00:00:07,700
+Come on! Keeping your back straight!
+
+3
+00:00:15,200 --> 00:00:17,534
+No! You are arching your back again!
+

@@ -1,0 +1,20 @@
+1
+00:00:02,433 --> 00:00:04,534
+Ok! That's really too fast!
+
+2
+00:00:05,400 --> 00:00:07,467
+Slow it down! Keep your motion nice and fluid!
+
+3
+00:00:09,167 --> 00:00:11,234
+That's a bit too slow! Speed it up a bit!
+
+4
+00:00:11,833 --> 00:00:13,833
+Come on, it's one steady fluid motion!
+
+5
+00:00:20,100 --> 00:00:22,200
+That's better! But a bit too slow!
+

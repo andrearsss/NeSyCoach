@@ -1,0 +1,4 @@
+1
+00:00:12,833 --> 00:00:14,767
+Move smoothly forward and backward. Don't snap to either position.
+

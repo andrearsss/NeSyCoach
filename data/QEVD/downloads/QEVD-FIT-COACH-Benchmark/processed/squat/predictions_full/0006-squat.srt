@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:05,000
+Your feet are too narrow, widen your stance!
+
+2
+00:00:05,266 --> 00:00:10,266
+Your squats are too shallow, try to squat deeper!
+
+3
+00:00:10,466 --> 00:00:15,466
+Your feet are too narrow, widen your stance!
+
+4
+00:00:17,033 --> 00:00:20,033
+Your squats are too shallow, try to squat deeper!
+

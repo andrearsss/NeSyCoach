@@ -1,0 +1,8 @@
+1
+00:00:08,833 --> 00:00:11,200
+Hmm try to hold your position! Don't love too much from side to side.
+
+2
+00:00:13,200 --> 00:00:15,300
+You are still moving too much from side to side!
+

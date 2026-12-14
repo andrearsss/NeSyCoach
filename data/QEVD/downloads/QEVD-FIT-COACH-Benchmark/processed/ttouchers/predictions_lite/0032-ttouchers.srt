@@ -1,0 +1,12 @@
+1
+00:00:01,500 --> 00:00:06,500
+Stretch further and try to touch your toes!
+
+2
+00:00:14,000 --> 00:00:19,000
+Stretch further and try to touch your toes!
+
+3
+00:00:21,500 --> 00:00:22,466
+Keep your legs straight!
+

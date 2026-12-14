@@ -1,0 +1,8 @@
+1
+00:00:03,434 --> 00:00:05,867
+Ok! Keep your knees straight and your feet closer.
+
+2
+00:00:07,634 --> 00:00:10,167
+Your knees are bent and the gap between your feet is too much!
+

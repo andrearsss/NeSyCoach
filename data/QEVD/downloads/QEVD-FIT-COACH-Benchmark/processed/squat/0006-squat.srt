@@ -1,0 +1,13 @@
+1
+00:00:02,800 --> 00:00:05,267
+Your stance is too narrow and your squats are too shallow!
+
+2
+00:00:07,467 --> 00:00:10,033
+Good! That's a deeper squat! But your stance is too narrow, widen out!
+
+3
+00:00:10,233 --> 00:00:12,700
+Yes! That's it! Good stance! Now try going even deeper into your squat!
+
+

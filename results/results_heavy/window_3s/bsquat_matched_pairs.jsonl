@@ -1,0 +1,14 @@
+{"ground-truth": "Come on! I'm not seeing any punches at the top of your squat!", "prediction": "Punch it out at the top of the squat!"}
+{"ground-truth": "Squat down until your thighs are parallel to the floor.", "prediction": "No need to go that low, keep it a controlled squat."}
+{"ground-truth": "That's a start! Remember to punch it out at the top of the squat.", "prediction": "Punch it out at the top of the squat!"}
+{"ground-truth": "Come on, two punches after every squat!", "prediction": "Punch it out at the top of the squat!"}
+{"ground-truth": "Good start! But don't stay too long in the squatting position.", "prediction": "Punch it out at the top of the squat!"}
+{"ground-truth": "Deeper!", "prediction": "Punch it out at the top of the squat!"}
+{"ground-truth": "Follow each squat with two punches! Right punch, left punch!", "prediction": "Punch it out at the top of the squat!"}
+{"ground-truth": "Follow every squat with a kick!", "prediction": "Punch it out at the top of the squat!"}
+{"ground-truth": "Yes! Now two punches, right punch, left punch!", "prediction": "Punch it out at the top of the squat!"}
+{"ground-truth": "Good! But there is no need to touch the floor!", "prediction": "Squat deeper, thighs parallel to the floor!"}
+{"ground-truth": "Good! Now try to go deeper with the squats!", "prediction": "Squat deeper, thighs parallel to the floor!"}
+{"ground-truth": "Punches are looking a little shallow though.", "prediction": "Punch it out at the top of the squat!"}
+{"ground-truth": "Squats are getting shallow too. Go deeper.", "prediction": "Squat deeper, thighs parallel to the floor!"}
+{"ground-truth": "Let's get some more pow in those punches.", "prediction": "Punch it out at the top of the squat!"}

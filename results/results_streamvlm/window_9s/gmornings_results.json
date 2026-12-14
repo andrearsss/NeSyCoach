@@ -1,0 +1,2376 @@
+{
+  "clips": {
+    "0029-gmornings": {
+      "overlapping_pairs": 3,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 3,
+      "true_positives": 3,
+      "matched_gt_count": 3,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "22.47-22.47s",
+          "text": "Good effort! But try to widen out our elbows and keep your back straight next time!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "4.75-4.75s",
+          "text": "Try to keep your elbows straight and your back straight."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.6666666666664445,
+        "recall": 0.7499999999998125,
+        "f1": 0.7058823529404705
+      },
+      "scores": [
+        {
+          "gt_time": "3.03-3.03s",
+          "gt_text": "Yeah! Now try to bend down lower while keeping your back straight.",
+          "pred_text": "Yes, that's it. Keep it coming.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8540663123130798,
+              "recall": 0.8399250507354736,
+              "f1": 0.8469365835189819
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.07352941176470587
+          }
+        },
+        {
+          "gt_time": "6.73-6.73s",
+          "gt_text": "Widen out our elbows, champ. Keep your back straight!",
+          "pred_text": "Try to keep your elbows straight and your back straight.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9088626503944397,
+              "recall": 0.8730378150939941,
+              "f1": 0.8905901312828064
+            },
+            "rouge": {
+              "precision": 0.4,
+              "recall": 0.4444444444444444,
+              "f1": 0.4210526315789474
+            },
+            "meteor": 0.4295051353874883
+          }
+        },
+        {
+          "gt_time": "12.17-12.17s",
+          "gt_text": "Come on! Widen out our elbows and keep your back straight!",
+          "pred_text": "Good. Keep up the pace now.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8918539881706238,
+              "recall": 0.8346437215805054,
+              "f1": 0.8623010516166687
+            },
+            "rouge": {
+              "precision": 0.16666666666666666,
+              "recall": 0.09090909090909091,
+              "f1": 0.11764705882352942
+            },
+            "meteor": 0.04
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8849276502927145,
+          "recall": 0.8492021958033243,
+          "f1": 0.866609255472819
+        },
+        "rouge": {
+          "precision": 0.18888888888888888,
+          "recall": 0.17845117845117844,
+          "f1": 0.17956656346749225
+        },
+        "meteor": 0.18101151571739807
+      }
+    },
+    "0030-gmornings": {
+      "overlapping_pairs": 4,
+      "total_gt_subtitles": 5,
+      "total_pred_subtitles": 4,
+      "true_positives": 4,
+      "matched_gt_count": 4,
+      "matched_pred_count": 4,
+      "false_negatives_count": 1,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "18.37-18.37s",
+          "text": "Yeah! Those elbows looks straighter now!"
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.99999999999975,
+        "recall": 0.79999999999984,
+        "f1": 0.8888888888881974
+      },
+      "scores": [
+        {
+          "gt_time": "2.90-2.90s",
+          "gt_text": "Good! Try to keep those elbows straight!",
+          "pred_text": "Yes, that's it. Keep it coming.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8640270233154297,
+              "recall": 0.8514547348022461,
+              "f1": 0.8576948642730713
+            },
+            "rouge": {
+              "precision": 0.14285714285714285,
+              "recall": 0.14285714285714285,
+              "f1": 0.14285714285714285
+            },
+            "meteor": 0.05494505494505494
+          }
+        },
+        {
+          "gt_time": "6.70-6.70s",
+          "gt_text": "Come on! Elbows back like you're about to give me a big elbow we hug",
+          "pred_text": "Try to keep your elbows back and your back straight.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8712922930717468,
+              "recall": 0.8311060070991516,
+              "f1": 0.8507248163223267
+            },
+            "rouge": {
+              "precision": 0.2,
+              "recall": 0.125,
+              "f1": 0.15384615384615385
+            },
+            "meteor": 0.09146341463414633
+          }
+        },
+        {
+          "gt_time": "10.50-10.50s",
+          "gt_text": "Remember to also keep your back straight!",
+          "pred_text": "Your elbows are still too far forward.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8644052147865295,
+              "recall": 0.8472484946250916,
+              "f1": 0.8557409048080444
+            },
+            "rouge": {
+              "precision": 0.14285714285714285,
+              "recall": 0.14285714285714285,
+              "f1": 0.14285714285714285
+            },
+            "meteor": 0.125
+          }
+        },
+        {
+          "gt_time": "16.27-16.27s",
+          "gt_text": "Your elbows are still not straight!",
+          "pred_text": "Let's try to do better next time.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8606864213943481,
+              "recall": 0.8419793844223022,
+              "f1": 0.8512301445007324
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8651027381420135,
+          "recall": 0.8429471552371979,
+          "f1": 0.8538476824760437
+        },
+        "rouge": {
+          "precision": 0.12142857142857143,
+          "recall": 0.10267857142857142,
+          "f1": 0.10989010989010989
+        },
+        "meteor": 0.06785211739480032
+      }
+    },
+    "0031-gmornings": {
+      "overlapping_pairs": 4,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 4,
+      "true_positives": 4,
+      "matched_gt_count": 4,
+      "matched_pred_count": 4,
+      "false_negatives_count": 0,
+      "false_positives_count": 0,
+      "false_negatives": [],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.99999999999975,
+        "recall": 0.99999999999975,
+        "f1": 0.9999999999992499
+      },
+      "scores": [
+        {
+          "gt_time": "2.67-2.67s",
+          "gt_text": "Yes, that's it. Now try to bend down a bit lower!",
+          "pred_text": "Yes, that's it. Keep it coming.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9326902031898499,
+              "recall": 0.8978227972984314,
+              "f1": 0.9149244427680969
+            },
+            "rouge": {
+              "precision": 0.5714285714285714,
+              "recall": 0.3333333333333333,
+              "f1": 0.4210526315789474
+            },
+            "meteor": 0.38793103448275856
+          }
+        },
+        {
+          "gt_time": "6.37-6.37s",
+          "gt_text": "Keep those elbows wide and out!",
+          "pred_text": "Try to keep your back straight.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8843218088150024,
+              "recall": 0.8508681058883667,
+              "f1": 0.8672724962234497
+            },
+            "rouge": {
+              "precision": 0.16666666666666666,
+              "recall": 0.16666666666666666,
+              "f1": 0.16666666666666666
+            },
+            "meteor": 0.07142857142857142
+          }
+        },
+        {
+          "gt_time": "9.90-9.90s",
+          "gt_text": "Hey! Remember to widen out those elbows! Also keep your back straight!",
+          "pred_text": "Good, keep going.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8958893418312073,
+              "recall": 0.8290767073631287,
+              "f1": 0.861189067363739
+            },
+            "rouge": {
+              "precision": 0.3333333333333333,
+              "recall": 0.08333333333333333,
+              "f1": 0.13333333333333333
+            },
+            "meteor": 0.03571428571428571
+          }
+        },
+        {
+          "gt_time": "13.50-13.50s",
+          "gt_text": "Mind your elbows and back!",
+          "pred_text": "Give your elbows a little pat. ",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8804860711097717,
+              "recall": 0.8767826557159424,
+              "f1": 0.8786304593086243
+            },
+            "rouge": {
+              "precision": 0.3333333333333333,
+              "recall": 0.4,
+              "f1": 0.3636363636363636
+            },
+            "meteor": 0.3073770491803279
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8983468562364578,
+          "recall": 0.8636375665664673,
+          "f1": 0.8805041164159775
+        },
+        "rouge": {
+          "precision": 0.35119047619047616,
+          "recall": 0.24583333333333335,
+          "f1": 0.27117224880382773
+        },
+        "meteor": 0.20061273520148587
+      }
+    },
+    "0039-gmornings": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 2,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "13.47-13.47s",
+          "text": "Also, straighten up that back. Make sure you bend only at the hips."
+        },
+        {
+          "time": "16.90-16.90s",
+          "text": "Hey, it's important that you keep your back straight."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "1.50-1.50s",
+          "text": "Yes, that's it. Keep it coming."
+        },
+        {
+          "time": "9.33-9.33s",
+          "text": "Elbows back, champ. Let's do it."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.33333333333322224,
+        "f1": 0.33333333333272225
+      },
+      "scores": [
+        {
+          "gt_time": "8.00-8.00s",
+          "gt_text": "You should try to get down to hip level.",
+          "pred_text": "Elbows back, champ. Let's do it.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8568524122238159,
+              "recall": 0.8585770130157471,
+              "f1": 0.8577138185501099
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.10000000000000002
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8568524122238159,
+          "recall": 0.8585770130157471,
+          "f1": 0.8577138185501099
+        },
+        "rouge": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "meteor": 0.10000000000000002
+      }
+    },
+    "0040-gmornings": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "11.97-11.97s",
+          "text": "Give me a nice straight back on the way down with your elbows back."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "1.50-1.50s",
+          "text": "Nice start!"
+        },
+        {
+          "time": "9.50-9.50s",
+          "text": "Keep your elbows back like you're saying, I can't see you!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.49999999999975,
+        "f1": 0.39999999999936
+      },
+      "scores": [
+        {
+          "gt_time": "7.23-7.23s",
+          "gt_text": "Keep your back straight.",
+          "pred_text": "Keep your elbows back like you're saying, I can't see you!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8308009505271912,
+              "recall": 0.8832763433456421,
+              "f1": 0.8562354445457458
+            },
+            "rouge": {
+              "precision": 0.23076923076923078,
+              "recall": 0.75,
+              "f1": 0.3529411764705882
+            },
+            "meteor": 0.42592592592592593
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8308009505271912,
+          "recall": 0.8832763433456421,
+          "f1": 0.8562354445457458
+        },
+        "rouge": {
+          "precision": 0.23076923076923078,
+          "recall": 0.75,
+          "f1": 0.3529411764705882
+        },
+        "meteor": 0.42592592592592593
+      }
+    },
+    "0041-gmornings": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "17.83-17.83s",
+          "text": "Keep that back straight as you go down."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "2.50-2.50s",
+          "text": "Nice"
+        },
+        {
+          "time": "6.17-6.17s",
+          "text": "Keep your back straight and go down low."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.49999999999975,
+        "f1": 0.39999999999936
+      },
+      "scores": [
+        {
+          "gt_time": "11.37-11.37s",
+          "gt_text": "Make sure you keep that back straight.",
+          "pred_text": "Good, but you should keep your back straight.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9085610508918762,
+              "recall": 0.8999524712562561,
+              "f1": 0.9042362570762634
+            },
+            "rouge": {
+              "precision": 0.5,
+              "recall": 0.5714285714285714,
+              "f1": 0.5333333333333333
+            },
+            "meteor": 0.5439024390243904
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.9085610508918762,
+          "recall": 0.8999524712562561,
+          "f1": 0.9042362570762634
+        },
+        "rouge": {
+          "precision": 0.5,
+          "recall": 0.5714285714285714,
+          "f1": 0.5333333333333333
+        },
+        "meteor": 0.5439024390243904
+      }
+    },
+    "0043-gmornings": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "9.80-9.80s",
+          "text": "Nothing says good morning like get your elbows behind your head"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "7.83-7.83s",
+          "text": "Elbows back and keep the wrists straight."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.6666666666664445,
+        "recall": 0.49999999999975,
+        "f1": 0.5714285714278367
+      },
+      "scores": [
+        {
+          "gt_time": "7.30-7.30s",
+          "gt_text": "Get those elbows up! Pose!",
+          "pred_text": "Elbows back and keep the wrists straight.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8731650114059448,
+              "recall": 0.8628158569335938,
+              "f1": 0.8679595589637756
+            },
+            "rouge": {
+              "precision": 0.14285714285714285,
+              "recall": 0.2,
+              "f1": 0.16666666666666666
+            },
+            "meteor": 0.07042253521126761
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8731650114059448,
+          "recall": 0.8628158569335938,
+          "f1": 0.8679595589637756
+        },
+        "rouge": {
+          "precision": 0.14285714285714285,
+          "recall": 0.2,
+          "f1": 0.16666666666666666
+        },
+        "meteor": 0.07042253521126761
+      }
+    },
+    "0049-gmornings": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 3,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 2,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "13.30-13.30s",
+          "text": "Give me a nice straight back on the way down."
+        },
+        {
+          "time": "16.73-16.73s",
+          "text": "Imagine there's a broomstick down your shirt, keeping your back straight."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "5.25-5.25s",
+          "text": "Try to keep your elbows straight and your back straight."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.6666666666664445,
+        "recall": 0.499999999999875,
+        "f1": 0.5714285714279184
+      },
+      "scores": [
+        {
+          "gt_time": "2.57-2.57s",
+          "gt_text": "Nice! Keep your legs straight though.",
+          "pred_text": "Yes, that's it. Keep it coming.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8533797860145569,
+              "recall": 0.8541072607040405,
+              "f1": 0.853743314743042
+            },
+            "rouge": {
+              "precision": 0.14285714285714285,
+              "recall": 0.16666666666666666,
+              "f1": 0.15384615384615383
+            },
+            "meteor": 0.12195121951219512
+          }
+        },
+        {
+          "gt_time": "8.53-8.53s",
+          "gt_text": "Good, now focus on keeping that back straight.",
+          "pred_text": "Elbows straight! Your back should be straight as well.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8415676355361938,
+              "recall": 0.859110414981842,
+              "f1": 0.8502485156059265
+            },
+            "rouge": {
+              "precision": 0.2222222222222222,
+              "recall": 0.25,
+              "f1": 0.23529411764705882
+            },
+            "meteor": 0.19801980198019806
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8474737107753754,
+          "recall": 0.8566088378429413,
+          "f1": 0.8519959151744843
+        },
+        "rouge": {
+          "precision": 0.18253968253968253,
+          "recall": 0.20833333333333331,
+          "f1": 0.1945701357466063
+        },
+        "meteor": 0.1599855107461966
+      }
+    },
+    "0050-gmornings": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 2,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "19.27-19.27s",
+          "text": "Get your elbows behind your head."
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.9999999999995,
+        "recall": 0.6666666666664445,
+        "f1": 0.7999999999991999
+      },
+      "scores": [
+        {
+          "gt_time": "5.67-5.67s",
+          "gt_text": "Straighten up that back. Lift with your chest a little to help with this.",
+          "pred_text": "Keep your elbows back and your wrists straight.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8963063359260559,
+              "recall": 0.8738936185836792,
+              "f1": 0.884958028793335
+            },
+            "rouge": {
+              "precision": 0.25,
+              "recall": 0.14285714285714285,
+              "f1": 0.18181818181818182
+            },
+            "meteor": 0.09803921568627452
+          }
+        },
+        {
+          "gt_time": "10.57-10.57s",
+          "gt_text": "You need to use both those arms.",
+          "pred_text": "Good. But keep your elbows back.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8994751572608948,
+              "recall": 0.8835447430610657,
+              "f1": 0.8914387822151184
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0625
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8978907465934753,
+          "recall": 0.8787191808223724,
+          "f1": 0.8881984055042267
+        },
+        "rouge": {
+          "precision": 0.125,
+          "recall": 0.07142857142857142,
+          "f1": 0.09090909090909091
+        },
+        "meteor": 0.08026960784313726
+      }
+    },
+    "0053-gmornings": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 5,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 0,
+      "false_positives_count": 4,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "4.75-4.75s",
+          "text": "It's good morning time!"
+        },
+        {
+          "time": "10.00-10.00s",
+          "text": "Keep it going!"
+        },
+        {
+          "time": "13.42-13.42s",
+          "text": "Don't forget to keep your back straight!"
+        },
+        {
+          "time": "17.33-17.33s",
+          "text": "Try to keep your back straight next time."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.19999999999996,
+        "recall": 0.9999999999989999,
+        "f1": 0.3333333333329444
+      },
+      "scores": [
+        {
+          "gt_time": "10.20-10.20s",
+          "gt_text": "Take your time but jump back in once you're done stretching.",
+          "pred_text": "Keep it going!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8614538908004761,
+              "recall": 0.8401980996131897,
+              "f1": 0.8506931662559509
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8614538908004761,
+          "recall": 0.8401980996131897,
+          "f1": 0.8506931662559509
+        },
+        "rouge": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "meteor": 0.0
+      }
+    },
+    "0054-gmornings": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 5,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 0,
+      "false_positives_count": 4,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "2.00-2.00s",
+          "text": "That's it"
+        },
+        {
+          "time": "4.17-4.17s",
+          "text": "Good. Keep your elbows back."
+        },
+        {
+          "time": "6.75-6.75s",
+          "text": "Elbows back"
+        },
+        {
+          "time": "8.92-8.92s",
+          "text": "Good, keep this up to the end."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.19999999999996,
+        "recall": 0.9999999999989999,
+        "f1": 0.3333333333329444
+      },
+      "scores": [
+        {
+          "gt_time": "13.43-13.43s",
+          "gt_text": "Keep your legs still and bend down from the waist.",
+          "pred_text": "Give me a nice straight back on the way down.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8590556979179382,
+              "recall": 0.8556002974510193,
+              "f1": 0.857324481010437
+            },
+            "rouge": {
+              "precision": 0.1,
+              "recall": 0.1,
+              "f1": 0.10000000000000002
+            },
+            "meteor": 0.13636363636363635
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8590556979179382,
+          "recall": 0.8556002974510193,
+          "f1": 0.857324481010437
+        },
+        "rouge": {
+          "precision": 0.1,
+          "recall": 0.1,
+          "f1": 0.10000000000000002
+        },
+        "meteor": 0.13636363636363635
+      }
+    },
+    "0056-gmornings": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 4,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 0,
+      "false_positives_count": 2,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "2.00-2.00s",
+          "text": "Yes, that's it. Keep it coming."
+        },
+        {
+          "time": "9.67-9.67s",
+          "text": "Good. Keep up the pace now."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.499999999999875,
+        "recall": 0.9999999999995,
+        "f1": 0.6666666666659999
+      },
+      "scores": [
+        {
+          "gt_time": "7.30-7.30s",
+          "gt_text": "Be sure to keep your back straight as you go down.",
+          "pred_text": "Good. Keep up the pace now.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8914265632629395,
+              "recall": 0.8567682504653931,
+              "f1": 0.8737538456916809
+            },
+            "rouge": {
+              "precision": 0.16666666666666666,
+              "recall": 0.09090909090909091,
+              "f1": 0.11764705882352942
+            },
+            "meteor": 0.08620689655172413
+          }
+        },
+        {
+          "gt_time": "16.23-16.23s",
+          "gt_text": "Try to get your back straighter and stick your elbows straight out to the side.",
+          "pred_text": "Give your elbows a little pat. Say, Hi!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.876848042011261,
+              "recall": 0.8450412750244141,
+              "f1": 0.8606509566307068
+            },
+            "rouge": {
+              "precision": 0.25,
+              "recall": 0.13333333333333333,
+              "f1": 0.1739130434782609
+            },
+            "meteor": 0.16487455197132614
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8841373026371002,
+          "recall": 0.8509047627449036,
+          "f1": 0.8672024011611938
+        },
+        "rouge": {
+          "precision": 0.20833333333333331,
+          "recall": 0.11212121212121212,
+          "f1": 0.14578005115089515
+        },
+        "meteor": 0.12554072426152513
+      }
+    },
+    "0079-gmornings": {
+      "overlapping_pairs": 4,
+      "total_gt_subtitles": 5,
+      "total_pred_subtitles": 4,
+      "true_positives": 4,
+      "matched_gt_count": 4,
+      "matched_pred_count": 4,
+      "false_negatives_count": 1,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "15.23-15.23s",
+          "text": "You'll feel less strain on your neck if you keep your back straight."
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.99999999999975,
+        "recall": 0.79999999999984,
+        "f1": 0.8888888888881974
+      },
+      "scores": [
+        {
+          "gt_time": "3.77-3.77s",
+          "gt_text": "Yup, keep going down to the same level.",
+          "pred_text": "Yes, that's it. Keep it coming.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8763781189918518,
+              "recall": 0.8724740743637085,
+              "f1": 0.8744217157363892
+            },
+            "rouge": {
+              "precision": 0.14285714285714285,
+              "recall": 0.125,
+              "f1": 0.13333333333333333
+            },
+            "meteor": 0.15
+          }
+        },
+        {
+          "gt_time": "6.30-6.30s",
+          "gt_text": "Make sure you keep your back straight as you go down.",
+          "pred_text": "Try to keep your back straight.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9518303275108337,
+              "recall": 0.9201428294181824,
+              "f1": 0.9357184171676636
+            },
+            "rouge": {
+              "precision": 0.6666666666666666,
+              "recall": 0.36363636363636365,
+              "f1": 0.4705882352941177
+            },
+            "meteor": 0.4208695652173913
+          }
+        },
+        {
+          "gt_time": "10.93-10.93s",
+          "gt_text": "Think about popping your chest out and pulling your head back.",
+          "pred_text": "Good, keep going.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8678374886512756,
+              "recall": 0.8299044966697693,
+              "f1": 0.8484472036361694
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.04424778761061946
+          }
+        },
+        {
+          "gt_time": "17.93-17.93s",
+          "gt_text": "Focus on hinging only at the hips.",
+          "pred_text": "Imagine there's a broomstick down your shirt, keeping your back straight.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8455346822738647,
+              "recall": 0.8691613674163818,
+              "f1": 0.8571852445602417
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.058139534883720936
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8853951543569565,
+          "recall": 0.8729206919670105,
+          "f1": 0.878943145275116
+        },
+        "rouge": {
+          "precision": 0.20238095238095238,
+          "recall": 0.12215909090909091,
+          "f1": 0.15098039215686276
+        },
+        "meteor": 0.1683142219279329
+      }
+    },
+    "0088-gmornings": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "18.80-18.80s",
+          "text": "Straighten up that back, partner. You can lift from your chest a little to help with this."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "2.00-2.00s",
+          "text": "Yes, that's it. Keep it coming."
+        },
+        {
+          "time": "6.75-6.75s",
+          "text": "Keep your back straight and elbows back"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.49999999999975,
+        "f1": 0.39999999999936
+      },
+      "scores": [
+        {
+          "gt_time": "15.33-15.33s",
+          "gt_text": "Give me a nice straight back on the way down.",
+          "pred_text": "Good, but don't forget to switch your elbows back.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8544618487358093,
+              "recall": 0.8665562868118286,
+              "f1": 0.8604665994644165
+            },
+            "rouge": {
+              "precision": 0.1,
+              "recall": 0.1,
+              "f1": 0.10000000000000002
+            },
+            "meteor": 0.09009009009009009
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8544618487358093,
+          "recall": 0.8665562868118286,
+          "f1": 0.8604665994644165
+        },
+        "rouge": {
+          "precision": 0.1,
+          "recall": 0.1,
+          "f1": 0.10000000000000002
+        },
+        "meteor": 0.09009009009009009
+      }
+    },
+    "0167-gmornings": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 0,
+      "false_positives_count": 2,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "4.83-4.83s",
+          "text": "Try to keep your hands straight and elbows back!"
+        },
+        {
+          "time": "10.67-10.67s",
+          "text": "Keep your elbows back!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.9999999999989999,
+        "f1": 0.499999999999375
+      },
+      "scores": [
+        {
+          "gt_time": "3.93-3.93s",
+          "gt_text": "Good! Now try to bend down a bit lower.",
+          "pred_text": "Try to keep your hands straight and elbows back!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8523650765419006,
+              "recall": 0.8787928819656372,
+              "f1": 0.8653771877288818
+            },
+            "rouge": {
+              "precision": 0.2222222222222222,
+              "recall": 0.2222222222222222,
+              "f1": 0.2222222222222222
+            },
+            "meteor": 0.23445463812436282
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8523650765419006,
+          "recall": 0.8787928819656372,
+          "f1": 0.8653771877288818
+        },
+        "rouge": {
+          "precision": 0.2222222222222222,
+          "recall": 0.2222222222222222,
+          "f1": 0.2222222222222222
+        },
+        "meteor": 0.23445463812436282
+      }
+    },
+    "0168-gmornings": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 4,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "19.83-19.83s",
+          "text": "Let's pick up the pace next time!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "5.17-5.17s",
+          "text": "Awesome keep this up!"
+        },
+        {
+          "time": "15.08-15.08s",
+          "text": "You're crushing it!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.499999999999875,
+        "recall": 0.6666666666664445,
+        "f1": 0.5714285714279184
+      },
+      "scores": [
+        {
+          "gt_time": "7.03-7.03s",
+          "gt_text": "Too slow! Pick up the pace!",
+          "pred_text": "Awesome keep this up!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8668039441108704,
+              "recall": 0.8745849132537842,
+              "f1": 0.8706770539283752
+            },
+            "rouge": {
+              "precision": 0.25,
+              "recall": 0.16666666666666666,
+              "f1": 0.2
+            },
+            "meteor": 0.12987012987012989
+          }
+        },
+        {
+          "gt_time": "10.97-10.97s",
+          "gt_text": "Let's speed it up and get some reps in!",
+          "pred_text": "Love your form and speed!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8669131398200989,
+              "recall": 0.8483971357345581,
+              "f1": 0.8575551509857178
+            },
+            "rouge": {
+              "precision": 0.2,
+              "recall": 0.1,
+              "f1": 0.13333333333333333
+            },
+            "meteor": 0.14285714285714285
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8668585419654846,
+          "recall": 0.8614910244941711,
+          "f1": 0.8641161024570465
+        },
+        "rouge": {
+          "precision": 0.225,
+          "recall": 0.13333333333333333,
+          "f1": 0.16666666666666669
+        },
+        "meteor": 0.13636363636363635
+      }
+    },
+    "0169-gmornings": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 3,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "24.43-24.43s",
+          "text": "Try to keep your motion fluid next time!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "8.08-8.08s",
+          "text": "Try to keep your back straight!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.6666666666664445,
+        "recall": 0.6666666666664445,
+        "f1": 0.6666666666659444
+      },
+      "scores": [
+        {
+          "gt_time": "7.20-7.20s",
+          "gt_text": "You need to bend forward not from side to side!",
+          "pred_text": "Try to keep your back straight!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.877723217010498,
+              "recall": 0.8434394001960754,
+              "f1": 0.8602398633956909
+            },
+            "rouge": {
+              "precision": 0.16666666666666666,
+              "recall": 0.1,
+              "f1": 0.125
+            },
+            "meteor": 0.09433962264150944
+          }
+        },
+        {
+          "gt_time": "11.47-11.47s",
+          "gt_text": "That's very slow! Keep up the pace!",
+          "pred_text": "Try to keep your hands behind your head!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8389049172401428,
+              "recall": 0.8625690937042236,
+              "f1": 0.8505724668502808
+            },
+            "rouge": {
+              "precision": 0.125,
+              "recall": 0.125,
+              "f1": 0.125
+            },
+            "meteor": 0.15151515151515152
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8583140671253204,
+          "recall": 0.8530042469501495,
+          "f1": 0.8554061651229858
+        },
+        "rouge": {
+          "precision": 0.14583333333333331,
+          "recall": 0.1125,
+          "f1": 0.125
+        },
+        "meteor": 0.12292738707833048
+      }
+    },
+    "0170-gmornings": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 2,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 2,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "3.87-3.87s",
+          "text": "Bend down lower for a full range of motion."
+        },
+        {
+          "time": "18.43-18.43s",
+          "text": "Don't stop! Keep on moving!"
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.9999999999995,
+        "recall": 0.499999999999875,
+        "f1": 0.6666666666659999
+      },
+      "scores": [
+        {
+          "gt_time": "2.20-2.20s",
+          "gt_text": "Try to bend down a bit lower!",
+          "pred_text": "Yes, that's it. Try to go a little deeper.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8683757185935974,
+              "recall": 0.8808302283287048,
+              "f1": 0.8745586276054382
+            },
+            "rouge": {
+              "precision": 0.3,
+              "recall": 0.42857142857142855,
+              "f1": 0.3529411764705882
+            },
+            "meteor": 0.3006535947712418
+          }
+        },
+        {
+          "gt_time": "7.93-7.93s",
+          "gt_text": "Come on! Try and bend down a bit lower.",
+          "pred_text": "Try to go a little lower.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9114733338356018,
+              "recall": 0.8796001672744751,
+              "f1": 0.8952531218528748
+            },
+            "rouge": {
+              "precision": 0.5,
+              "recall": 0.3333333333333333,
+              "f1": 0.4
+            },
+            "meteor": 0.2977594339622642
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8899245262145996,
+          "recall": 0.88021519780159,
+          "f1": 0.8849058747291565
+        },
+        "rouge": {
+          "precision": 0.4,
+          "recall": 0.38095238095238093,
+          "f1": 0.3764705882352941
+        },
+        "meteor": 0.299206514366753
+      }
+    },
+    "0171-gmornings": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 4,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 1,
+      "false_negatives_count": 0,
+      "false_positives_count": 3,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "2.00-2.00s",
+          "text": "Yes, that's it. Keep it coming."
+        },
+        {
+          "time": "6.92-6.92s",
+          "text": "Good. Keep up the good pace."
+        },
+        {
+          "time": "9.42-9.42s",
+          "text": "Give your neck a little pat on the way down. "
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.2499999999999375,
+        "recall": 0.9999999999995,
+        "f1": 0.39999999999956
+      },
+      "scores": [
+        {
+          "gt_time": "7.97-7.97s",
+          "gt_text": "Keep on moving! Don't stop!",
+          "pred_text": "Good. Keep up the good pace.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8906310796737671,
+              "recall": 0.8436021208763123,
+              "f1": 0.8664789199829102
+            },
+            "rouge": {
+              "precision": 0.16666666666666666,
+              "recall": 0.16666666666666666,
+              "f1": 0.16666666666666666
+            },
+            "meteor": 0.0625
+          }
+        },
+        {
+          "gt_time": "12.87-12.87s",
+          "gt_text": "Yes! Now bend down towards me again.",
+          "pred_text": "Give your neck a little pat on the way down. ",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8493086695671082,
+              "recall": 0.8583191633224487,
+              "f1": 0.8537901639938354
+            },
+            "rouge": {
+              "precision": 0.1,
+              "recall": 0.14285714285714285,
+              "f1": 0.11764705882352941
+            },
+            "meteor": 0.10869565217391303
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8699698746204376,
+          "recall": 0.8509606420993805,
+          "f1": 0.8601345419883728
+        },
+        "rouge": {
+          "precision": 0.13333333333333333,
+          "recall": 0.15476190476190477,
+          "f1": 0.14215686274509803
+        },
+        "meteor": 0.08559782608695651
+      }
+    },
+    "0179-gmornings": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 3,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "13.37-13.37s",
+          "text": "Hey! Try to keep your elbows straight and in line with your ears."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "4.00-4.00s",
+          "text": "This is looking great. Keep it up."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.6666666666664445,
+        "recall": 0.6666666666664445,
+        "f1": 0.6666666666659444
+      },
+      "scores": [
+        {
+          "gt_time": "2.30-2.30s",
+          "gt_text": "Nice! Try to bend down a tiny bit more!",
+          "pred_text": "Yes, that's it. Keep it coming.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8566036224365234,
+              "recall": 0.8504864573478699,
+              "f1": 0.8535340428352356
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        },
+        {
+          "gt_time": "10.50-10.50s",
+          "gt_text": "Keep your elbows straight!",
+          "pred_text": "Love the smooth transition at the end.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.862118661403656,
+              "recall": 0.8615200519561768,
+              "f1": 0.8618192076683044
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8593611419200897,
+          "recall": 0.8560032546520233,
+          "f1": 0.85767662525177
+        },
+        "rouge": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "meteor": 0.0
+      }
+    },
+    "0180-gmornings": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 2,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "5.50-5.50s",
+          "text": "Come on! Try and bend forward."
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.9999999999995,
+        "recall": 0.6666666666664445,
+        "f1": 0.7999999999991999
+      },
+      "scores": [
+        {
+          "gt_time": "1.53-1.53s",
+          "gt_text": "You need to bend forward more.",
+          "pred_text": "Nice start!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8590573668479919,
+              "recall": 0.864097535610199,
+              "f1": 0.8615700602531433
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        },
+        {
+          "gt_time": "15.07-15.07s",
+          "gt_text": "That's a bit better! Now try to bend forward a little more!",
+          "pred_text": "Go a little lower with your elbows.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8760101199150085,
+              "recall": 0.8687485456466675,
+              "f1": 0.8723642826080322
+            },
+            "rouge": {
+              "precision": 0.2857142857142857,
+              "recall": 0.15384615384615385,
+              "f1": 0.2
+            },
+            "meteor": 0.1311188811188811
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8675337433815002,
+          "recall": 0.8664230406284332,
+          "f1": 0.8669671714305878
+        },
+        "rouge": {
+          "precision": 0.14285714285714285,
+          "recall": 0.07692307692307693,
+          "f1": 0.1
+        },
+        "meteor": 0.06555944055944055
+      }
+    },
+    "0192-gmornings": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 4,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 0,
+      "false_positives_count": 2,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "8.17-8.17s",
+          "text": "Nice and steady, you can do this."
+        },
+        {
+          "time": "12.75-12.75s",
+          "text": "5 reps! Focus on keeping your back straight."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.499999999999875,
+        "recall": 0.9999999999995,
+        "f1": 0.6666666666659999
+      },
+      "scores": [
+        {
+          "gt_time": "3.47-3.47s",
+          "gt_text": "Keep your elbows back and your back straight!",
+          "pred_text": "Yes, that's it. Keep it coming.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8450186252593994,
+              "recall": 0.8262465000152588,
+              "f1": 0.8355271220207214
+            },
+            "rouge": {
+              "precision": 0.14285714285714285,
+              "recall": 0.125,
+              "f1": 0.13333333333333333
+            },
+            "meteor": 0.05494505494505494
+          }
+        },
+        {
+          "gt_time": "7.03-7.03s",
+          "gt_text": "Hey! Straighten up that back, partner.  Keep your elbows back!",
+          "pred_text": "Nice and steady, you can do this.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8521894216537476,
+              "recall": 0.8336361050605774,
+              "f1": 0.8428106904029846
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.07407407407407407
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8486040234565735,
+          "recall": 0.8299413025379181,
+          "f1": 0.839168906211853
+        },
+        "rouge": {
+          "precision": 0.07142857142857142,
+          "recall": 0.0625,
+          "f1": 0.06666666666666667
+        },
+        "meteor": 0.06450956450956451
+      }
+    },
+    "0193-gmornings": {
+      "overlapping_pairs": 3,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 3,
+      "true_positives": 3,
+      "matched_gt_count": 3,
+      "matched_pred_count": 2,
+      "false_negatives_count": 0,
+      "false_positives_count": 1,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "8.17-8.17s",
+          "text": "Good. Keep your back straight like you're about to take a big spill."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.6666666666664445,
+        "recall": 0.9999999999996666,
+        "f1": 0.7999999999992533
+      },
+      "scores": [
+        {
+          "gt_time": "2.60-2.60s",
+          "gt_text": "Nice! Try to keep your back straight and elbows straight out!",
+          "pred_text": "Yes, that's it. Keep it coming.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.85305255651474,
+              "recall": 0.8209632635116577,
+              "f1": 0.8367003798484802
+            },
+            "rouge": {
+              "precision": 0.14285714285714285,
+              "recall": 0.09090909090909091,
+              "f1": 0.1111111111111111
+            },
+            "meteor": 0.03937007874015748
+          }
+        },
+        {
+          "gt_time": "6.27-6.27s",
+          "gt_text": "Elbows back like you're about to give me a big elbow we hug",
+          "pred_text": "Try to keep your back straight.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8620710372924805,
+              "recall": 0.8161199688911438,
+              "f1": 0.8384664058685303
+            },
+            "rouge": {
+              "precision": 0.16666666666666666,
+              "recall": 0.07142857142857142,
+              "f1": 0.1
+            },
+            "meteor": 0.07518796992481203
+          }
+        },
+        {
+          "gt_time": "10.73-10.73s",
+          "gt_text": "Waiting for you to straighten your back and elbows!",
+          "pred_text": "Good. Keep your back straight like you're about to take a big spill.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8815398216247559,
+              "recall": 0.8753028512001038,
+              "f1": 0.878410279750824
+            },
+            "rouge": {
+              "precision": 0.14285714285714285,
+              "recall": 0.2222222222222222,
+              "f1": 0.17391304347826086
+            },
+            "meteor": 0.2977594339622642
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8655544718106588,
+          "recall": 0.8374620278676351,
+          "f1": 0.8511923551559448
+        },
+        "rouge": {
+          "precision": 0.15079365079365079,
+          "recall": 0.12818662818662818,
+          "f1": 0.128341384863124
+        },
+        "meteor": 0.13743916087574456
+      }
+    },
+    "0194-gmornings": {
+      "overlapping_pairs": 3,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 5,
+      "true_positives": 3,
+      "matched_gt_count": 3,
+      "matched_pred_count": 3,
+      "false_negatives_count": 0,
+      "false_positives_count": 2,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "7.33-7.33s",
+          "text": "Nice."
+        },
+        {
+          "time": "10.33-10.33s",
+          "text": "You've got this, keep going."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.59999999999988,
+        "recall": 0.9999999999996666,
+        "f1": 0.7499999999993436
+      },
+      "scores": [
+        {
+          "gt_time": "2.47-2.47s",
+          "gt_text": "Don't arch your back! Keep it straight.",
+          "pred_text": "Yes, that's it. Keep it coming.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8480672836303711,
+              "recall": 0.8623321652412415,
+              "f1": 0.8551402688026428
+            },
+            "rouge": {
+              "precision": 0.2857142857142857,
+              "recall": 0.25,
+              "f1": 0.26666666666666666
+            },
+            "meteor": 0.31562500000000004
+          }
+        },
+        {
+          "gt_time": "5.60-5.60s",
+          "gt_text": "Come on! Keeping your back straight!",
+          "pred_text": "Try to keep your hands straight and elbows back.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8890000581741333,
+              "recall": 0.8747165203094482,
+              "f1": 0.8818004727363586
+            },
+            "rouge": {
+              "precision": 0.2222222222222222,
+              "recall": 0.3333333333333333,
+              "f1": 0.26666666666666666
+            },
+            "meteor": 0.38490853658536583
+          }
+        },
+        {
+          "gt_time": "15.20-15.20s",
+          "gt_text": "No! You are arching your back again!",
+          "pred_text": "You've got time to add some extra reps in there.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8561636209487915,
+              "recall": 0.8478283882141113,
+              "f1": 0.8519756197929382
+            },
+            "rouge": {
+              "precision": 0.09090909090909091,
+              "recall": 0.14285714285714285,
+              "f1": 0.1111111111111111
+            },
+            "meteor": 0.053763440860215055
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8644103209177653,
+          "recall": 0.8616256912549337,
+          "f1": 0.8629721204439799
+        },
+        "rouge": {
+          "precision": 0.1996151996151996,
+          "recall": 0.242063492063492,
+          "f1": 0.2148148148148148
+        },
+        "meteor": 0.25143232581519365
+      }
+    },
+    "0195-gmornings": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 4,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 1,
+      "false_positives_count": 4,
+      "false_negatives": [
+        {
+          "time": "17.33-17.33s",
+          "text": "Remember to always keep the back straight!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "1.50-1.50s",
+          "text": "That's it! Keep it coming!"
+        },
+        {
+          "time": "3.83-3.83s",
+          "text": "Get your elbows back, partner. Let's keep your head up."
+        },
+        {
+          "time": "6.58-6.58s",
+          "text": "Nice"
+        },
+        {
+          "time": "10.25-10.25s",
+          "text": "Keep your elbows back like you're saying, I can't hear you."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0196-gmornings": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 3,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 0,
+      "false_positives_count": 1,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "7.67-7.67s",
+          "text": "Straighten up that back, partner. Let's do it."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.6666666666664445,
+        "recall": 0.9999999999995,
+        "f1": 0.7999999999991999
+      },
+      "scores": [
+        {
+          "gt_time": "3.07-3.07s",
+          "gt_text": "Good! Now try to bend forward a bit more!",
+          "pred_text": "Yes, that's it. Keep it coming.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8600365519523621,
+              "recall": 0.8536847233772278,
+              "f1": 0.8568488359451294
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        },
+        {
+          "gt_time": "5.00-5.00s",
+          "gt_text": "A bit more forward towards me!",
+          "pred_text": "Try to keep your elbows straight and your back straight.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8481351733207703,
+              "recall": 0.8388621807098389,
+              "f1": 0.8434731364250183
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8540858626365662,
+          "recall": 0.8462734520435333,
+          "f1": 0.8501609861850739
+        },
+        "rouge": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "meteor": 0.0
+      }
+    },
+    "0204-gmornings": {
+      "overlapping_pairs": 3,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 5,
+      "true_positives": 3,
+      "matched_gt_count": 3,
+      "matched_pred_count": 3,
+      "false_negatives_count": 0,
+      "false_positives_count": 2,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "4.08-4.08s",
+          "text": "Try to keep your hands straight and elbows back not forward."
+        },
+        {
+          "time": "16.17-16.17s",
+          "text": "Awesome!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.59999999999988,
+        "recall": 0.9999999999996666,
+        "f1": 0.7499999999993436
+      },
+      "scores": [
+        {
+          "gt_time": "1.63-1.63s",
+          "gt_text": "Nice, but go lower.",
+          "pred_text": "Nice start!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8596688508987427,
+              "recall": 0.870054304599762,
+              "f1": 0.8648303747177124
+            },
+            "rouge": {
+              "precision": 0.5,
+              "recall": 0.25,
+              "f1": 0.3333333333333333
+            },
+            "meteor": 0.17543859649122806
+          }
+        },
+        {
+          "gt_time": "9.60-9.60s",
+          "gt_text": "Keep those elbows back though. Shoot 'em straight out.",
+          "pred_text": "5",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8191524147987366,
+              "recall": 0.8036648631095886,
+              "f1": 0.8113347291946411
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        },
+        {
+          "gt_time": "12.97-12.97s",
+          "gt_text": "Don't hunch over either. Straight back and elbows out.",
+          "pred_text": "10",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8233506083488464,
+              "recall": 0.7953565120697021,
+              "f1": 0.809111475944519
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8340572913487753,
+          "recall": 0.8230252265930176,
+          "f1": 0.8284255266189575
+        },
+        "rouge": {
+          "precision": 0.16666666666666666,
+          "recall": 0.08333333333333333,
+          "f1": 0.1111111111111111
+        },
+        "meteor": 0.05847953216374269
+      }
+    },
+    "0205-gmornings": {
+      "overlapping_pairs": 3,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 5,
+      "true_positives": 3,
+      "matched_gt_count": 3,
+      "matched_pred_count": 3,
+      "false_negatives_count": 0,
+      "false_positives_count": 2,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "7.17-7.17s",
+          "text": "Try to keep your back straight!"
+        },
+        {
+          "time": "13.58-13.58s",
+          "text": "Don't forget to keep your back straight next time."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.59999999999988,
+        "recall": 0.9999999999996666,
+        "f1": 0.7499999999993436
+      },
+      "scores": [
+        {
+          "gt_time": "2.47-2.47s",
+          "gt_text": "Get down there! I'm sure your feet smell fine.",
+          "pred_text": "Yes, that's it. Keep it coming.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8534082770347595,
+              "recall": 0.8383700847625732,
+              "f1": 0.8458223342895508
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0847457627118644
+          }
+        },
+        {
+          "gt_time": "5.53-5.53s",
+          "gt_text": "Get low enough to think, oh no, I'm gonna fall over, but don't actually do that.",
+          "pred_text": "Try to keep your back straight!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8527352213859558,
+              "recall": 0.8250643610954285,
+              "f1": 0.8386715650558472
+            },
+            "rouge": {
+              "precision": 0.16666666666666666,
+              "recall": 0.05555555555555555,
+              "f1": 0.08333333333333333
+            },
+            "meteor": 0.02336448598130841
+          }
+        },
+        {
+          "gt_time": "14.53-14.53s",
+          "gt_text": "Elbows back and back straight",
+          "pred_text": "Don't forget to keep your back straight next time.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8568404912948608,
+              "recall": 0.8433510661125183,
+              "f1": 0.8500422835350037
+            },
+            "rouge": {
+              "precision": 0.2,
+              "recall": 0.4,
+              "f1": 0.26666666666666666
+            },
+            "meteor": 0.3348214285714286
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8543279965718588,
+          "recall": 0.83559517065684,
+          "f1": 0.8448453942934672
+        },
+        "rouge": {
+          "precision": 0.12222222222222223,
+          "recall": 0.15185185185185188,
+          "f1": 0.11666666666666665
+        },
+        "meteor": 0.1476438924215338
+      }
+    },
+    "0209-gmornings": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 5,
+      "total_pred_subtitles": 3,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 3,
+      "false_negatives_count": 3,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "7.37-7.37s",
+          "text": "Give me a nice straight back on the way down."
+        },
+        {
+          "time": "14.03-14.03s",
+          "text": "Still a little bent. We'll keep working on it."
+        },
+        {
+          "time": "18.97-18.97s",
+          "text": "Speed and range is good. Just need to focus on that back"
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.9999999999996666,
+        "recall": 0.39999999999992,
+        "f1": 0.5714285714280272
+      },
+      "scores": [
+        {
+          "gt_time": "4.10-4.10s",
+          "gt_text": "Straighten up that back, partner. You can lift with your chest a little to help with this.",
+          "pred_text": "Try to keep your elbows straight and your back straight.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8891565203666687,
+              "recall": 0.8768733739852905,
+              "f1": 0.8829723000526428
+            },
+            "rouge": {
+              "precision": 0.1,
+              "recall": 0.058823529411764705,
+              "f1": 0.07407407407407408
+            },
+            "meteor": 0.10471204188481677
+          }
+        },
+        {
+          "gt_time": "10.77-10.77s",
+          "gt_text": "Imagine there's a broomstick down your shirt, keeping your back straight.",
+          "pred_text": "Good, but try to straighten your elbows.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8946800231933594,
+              "recall": 0.8652337193489075,
+              "f1": 0.8797105550765991
+            },
+            "rouge": {
+              "precision": 0.14285714285714285,
+              "recall": 0.08333333333333333,
+              "f1": 0.10526315789473685
+            },
+            "meteor": 0.11111111111111112
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.891918271780014,
+          "recall": 0.871053546667099,
+          "f1": 0.881341427564621
+        },
+        "rouge": {
+          "precision": 0.12142857142857143,
+          "recall": 0.07107843137254902,
+          "f1": 0.08966861598440547
+        },
+        "meteor": 0.10791157649796394
+      }
+    },
+    "0212-gmornings": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 5,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 0,
+      "false_positives_count": 4,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "1.75-1.75s",
+          "text": "Yes, that's it. Keep it coming."
+        },
+        {
+          "time": "4.25-4.25s",
+          "text": "Try to keep your back straight!"
+        },
+        {
+          "time": "6.42-6.42s",
+          "text": "Keep your back straight like you're about to get hit by a brick."
+        },
+        {
+          "time": "9.08-9.08s",
+          "text": "Nice, keep it up."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.19999999999996,
+        "recall": 0.9999999999989999,
+        "f1": 0.3333333333329444
+      },
+      "scores": [
+        {
+          "gt_time": "15.97-15.97s",
+          "gt_text": "Keeping your back straight, part of a complete breakfast.",
+          "pred_text": "Give the wrists a little break, but make sure they don't lose their bend.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8610692620277405,
+              "recall": 0.8546863794326782,
+              "f1": 0.8578658699989319
+            },
+            "rouge": {
+              "precision": 0.06666666666666667,
+              "recall": 0.1111111111111111,
+              "f1": 0.08333333333333334
+            },
+            "meteor": 0.1724137931034483
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8610692620277405,
+          "recall": 0.8546863794326782,
+          "f1": 0.8578658699989319
+        },
+        "rouge": {
+          "precision": 0.06666666666666667,
+          "recall": 0.1111111111111111,
+          "f1": 0.08333333333333334
+        },
+        "meteor": 0.1724137931034483
+      }
+    }
+  },
+  "exercise_average": {
+    "similarity_average": {
+      "bertscore": {
+        "precision": 0.868919016917532,
+        "recall": 0.8557067533333953,
+        "f1": 0.8621289193630075
+      },
+      "rouge": {
+        "precision": 0.1676430513930486,
+        "recall": 0.1509494971259652,
+        "f1": 0.1488991119068045
+      },
+      "meteor": 0.13907420355912842
+    },
+    "detection_average": {
+      "precision": 0.5514018691588733,
+      "recall": 0.7317073170731618,
+      "f1": 0.6288861254214254,
+      "total_matched_gt": 60,
+      "total_matched_pred": 59,
+      "total_gt": 82,
+      "total_pred": 107,
+      "num_clips": 30
+    }
+  }
+}

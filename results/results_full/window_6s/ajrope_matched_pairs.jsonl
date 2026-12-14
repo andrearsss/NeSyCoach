@@ -1,0 +1,16 @@
+{"ground-truth": "Come on! Arms a bit further away from your body!", "prediction": "Keep your back straight!"}
+{"ground-truth": "You are only moving your arms! Let's get skipping!", "prediction": "Keep your arms further away from your body!"}
+{"ground-truth": "Make sure you move your arms too.", "prediction": "Keep your arms further away from your body!"}
+{"ground-truth": "So just a thought, try jumping! Sounds crazy, I know, but just go with me on this one!", "prediction": "Keep your back straight!"}
+{"ground-truth": "This exercise is called jump rope, not stand rope.", "prediction": "Keep your arms further away from your body!"}
+{"ground-truth": "I think we can increase the tempo a bit here.", "prediction": "Keep your back straight!"}
+{"ground-truth": "Hmm can you hold your position? You are moving too much from side to side.", "prediction": "Keep your arms further away from your body!"}
+{"ground-truth": "Try to jump holding your position as much as possible!", "prediction": "Keep your back straight!"}
+{"ground-truth": "Yes! That's it! Keep bouncing.", "prediction": "Keep your back straight!"}
+{"ground-truth": "You are still not jumping!", "prediction": "Keep your back straight!"}
+{"ground-truth": "Hmm try to hold your position! Don't love too much from side to side.", "prediction": "Keep your back straight!"}
+{"ground-truth": "Make sure you are really jumping and lifting your heels off the floor!", "prediction": "Keep your back straight!"}
+{"ground-truth": "It's not air pom-poms it's air jump rope. Get jumping!", "prediction": "Keep your back straight!"}
+{"ground-truth": "It not air stand rope either, JUMP!", "prediction": "Keep your back straight!"}
+{"ground-truth": "Speed and range is good. Just need to focus on that back", "prediction": "Keep your back straight!"}
+{"ground-truth": "Try to move your hands like you are skipping with a rope.", "prediction": "Keep your back straight!"}

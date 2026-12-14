@@ -1,0 +1,34 @@
+{"ground-truth": "That's it! But try to slow down a bit!", "prediction": "Good!"}
+{"ground-truth": "Yes, that's it. Now try to slow it down a bit!", "prediction": "That's it!"}
+{"ground-truth": "Bring down the speed a bit!", "prediction": "Good"}
+{"ground-truth": "You are still going too fast!", "prediction": "Try to keep your hands straight and back. You'll thank me later."}
+{"ground-truth": "Let's get that upper body in motion. I'm waiting.", "prediction": "Oops, slow it down just a bit."}
+{"ground-truth": "Really get the elbows moving back and forth. Let's get it.", "prediction": "Yes, just like that."}
+{"ground-truth": "Squeeze those shoulder blades together at the back.", "prediction": "7"}
+{"ground-truth": "Keep your chest up.", "prediction": "Yes! That's it!"}
+{"ground-truth": "Slow it down just a bit.", "prediction": "5 reps! Love your form and speed!"}
+{"ground-truth": "Nice and smooth forward and backward.", "prediction": "Solid job. Keep it up for the next exercise."}
+{"ground-truth": "Move smoothly forward and backward. Don't snap to either position.", "prediction": "Yes! That's better!"}
+{"ground-truth": "Don't snap your arms forward. You should move smoothly forward and back.", "prediction": "Slow it down a bit."}
+{"ground-truth": "That looks better. Try to slow it down a bit more.", "prediction": "Better"}
+{"ground-truth": "Go a little slower.", "prediction": "Not too slow now."}
+{"ground-truth": "Let's get that upper body in motion. I'm waiting.", "prediction": "Good job! Keep up the pace!"}
+{"ground-truth": "Go a little slower with these.", "prediction": "Good"}
+{"ground-truth": "A bit more.", "prediction": "Try to keep your hands straight too!"}
+{"ground-truth": "Ok! That's really too fast!", "prediction": "Good start!"}
+{"ground-truth": "Slow it down! Keep your motion nice and fluid!", "prediction": "Try to keep your hands straight!"}
+{"ground-truth": "That's a bit too slow! Speed it up a bit!", "prediction": "Good job!"}
+{"ground-truth": "Come on, it's one steady fluid motion!", "prediction": "Try to get those elbows back!"}
+{"ground-truth": "That's better! But a bit too slow!", "prediction": "Better, keep it up!"}
+{"ground-truth": "Hmm that's a bit too slow! Pick up the pace!", "prediction": "That's a bit too slow."}
+{"ground-truth": "Hmm you are now going a bit too fast! Slow down a tiny bit.", "prediction": "Good job!"}
+{"ground-truth": "Now you are getting a bit too fast! Slow down a bit.", "prediction": "That's it! Good work!"}
+{"ground-truth": "Try to slow down a little bit!", "prediction": "Slow it down a bit."}
+{"ground-truth": "A little bit slower please!", "prediction": "That's better."}
+{"ground-truth": "Slow it down, champ! Feel the burn!", "prediction": "Try to keep your core tight and your back straight while you're at it."}
+{"ground-truth": "Try to slow down a bit!", "prediction": "Nice and slow, you've got this."}
+{"ground-truth": "You are still going too fast! Slow down!", "prediction": "Bring your elbows all the way forward at the end. "}
+{"ground-truth": "Bring down the speed a bit, you're gonna fly away!", "prediction": "Good"}
+{"ground-truth": "Good speed! But try to bring your elbows forward.", "prediction": "Good. Keep this up."}
+{"ground-truth": "Keep your hands fixed behind your head.", "prediction": "Bring your elbows forward."}
+{"ground-truth": "Try to always keep your hands behind your head.", "prediction": "This looks great."}

@@ -1,0 +1,12 @@
+1
+00:00:06,467 --> 00:00:08,600
+Try to slow down a bit!
+
+2
+00:00:10,334 --> 00:00:12,334
+You are still going too fast! Slow down!
+
+3
+00:00:17,134 --> 00:00:19,567
+Next time try to do the exercise a bit slower.
+

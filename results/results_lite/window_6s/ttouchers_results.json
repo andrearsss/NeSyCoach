@@ -1,0 +1,1390 @@
+{
+  "clips": {
+    "0029-ttouchers.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 2,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "5.83-8.13s",
+          "text": "Keep your neck relaxed and really try to touch those toes."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "2.03-7.03s",
+          "text": "Stretch further and try to touch your toes!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.49999999999975,
+        "recall": 0.49999999999975,
+        "f1": 0.49999999999924993
+      },
+      "scores": [
+        {
+          "gt_time": "15.07-17.20s",
+          "gt_text": "Always try to keep your neck relaxed!",
+          "pred_text": "Stretch further and try to touch your toes!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8795153498649597,
+              "recall": 0.8887375593185425,
+              "f1": 0.884102463722229
+            },
+            "rouge": {
+              "precision": 0.375,
+              "recall": 0.42857142857142855,
+              "f1": 0.39999999999999997
+            },
+            "meteor": 0.3896604938271605
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8795153498649597,
+          "recall": 0.8887375593185425,
+          "f1": 0.884102463722229
+        },
+        "rouge": {
+          "precision": 0.375,
+          "recall": 0.42857142857142855,
+          "f1": 0.39999999999999997
+        },
+        "meteor": 0.3896604938271605
+      }
+    },
+    "0031-ttouchers.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 3,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 1,
+      "false_positives_count": 3,
+      "false_negatives": [
+        {
+          "time": "8.60-10.77s",
+          "text": "Always try to keep your neck relaxed! Try to look down towards your feet."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "3.87-8.87s",
+          "text": "Stretch further and try to touch your toes!"
+        },
+        {
+          "time": "17.07-22.07s",
+          "text": "Stretch further and try to touch your toes!"
+        },
+        {
+          "time": "25.13-25.60s",
+          "text": "Keep your legs straight!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0032-ttouchers.srt": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 3,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 2,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "4.53-7.07s",
+          "text": "Let your head hang loose when you bend over."
+        },
+        {
+          "time": "8.83-11.20s",
+          "text": "Let your head hang loose and really try to touch those toes now!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "21.50-22.47s",
+          "text": "Keep your legs straight!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.6666666666664445,
+        "recall": 0.499999999999875,
+        "f1": 0.5714285714279184
+      },
+      "scores": [
+        {
+          "gt_time": "2.07-4.53s",
+          "gt_text": "That's it! Now really try to touch those toes!",
+          "pred_text": "Stretch further and try to touch your toes!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9126322865486145,
+              "recall": 0.8932204246520996,
+              "f1": 0.9028220176696777
+            },
+            "rouge": {
+              "precision": 0.5,
+              "recall": 0.4,
+              "f1": 0.4444444444444445
+            },
+            "meteor": 0.41367521367521376
+          }
+        },
+        {
+          "gt_time": "12.93-15.33s",
+          "gt_text": "Come on! Really try to touch those toes now.",
+          "pred_text": "Stretch further and try to touch your toes!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9106917381286621,
+              "recall": 0.899954080581665,
+              "f1": 0.9052910804748535
+            },
+            "rouge": {
+              "precision": 0.5,
+              "recall": 0.4444444444444444,
+              "f1": 0.47058823529411764
+            },
+            "meteor": 0.41296296296296303
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.9116620123386383,
+          "recall": 0.8965872526168823,
+          "f1": 0.9040565490722656
+        },
+        "rouge": {
+          "precision": 0.5,
+          "recall": 0.4222222222222222,
+          "f1": 0.4575163398692811
+        },
+        "meteor": 0.41331908831908837
+      }
+    },
+    "0039-ttouchers.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 2,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 3,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "9.47-11.43s",
+          "text": "Really try to touch those toes now."
+        },
+        {
+          "time": "11.43-13.53s",
+          "text": "That's it, just a little further."
+        },
+        {
+          "time": "13.83-15.97s",
+          "text": "Awesome, you're almost touching your toes!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "1.80-6.80s",
+          "text": "Stretch further and try to touch your toes!"
+        },
+        {
+          "time": "19.07-22.60s",
+          "text": "Stretch further and try to touch your toes!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0040-ttouchers.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 2,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "8.67-11.17s",
+          "text": "You should be getting closer to your toes not further!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "1.57-6.57s",
+          "text": "Stretch further and try to touch your toes!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.49999999999975,
+        "recall": 0.49999999999975,
+        "f1": 0.49999999999924993
+      },
+      "scores": [
+        {
+          "gt_time": "13.43-15.93s",
+          "gt_text": "Go on, get down there and hang out. Say hi to your toes.",
+          "pred_text": "Stretch further and try to touch your toes!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8774238228797913,
+              "recall": 0.8793562054634094,
+              "f1": 0.8783889412879944
+            },
+            "rouge": {
+              "precision": 0.5,
+              "recall": 0.3076923076923077,
+              "f1": 0.380952380952381
+            },
+            "meteor": 0.20629084967320263
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8774238228797913,
+          "recall": 0.8793562054634094,
+          "f1": 0.8783889412879944
+        },
+        "rouge": {
+          "precision": 0.5,
+          "recall": 0.3076923076923077,
+          "f1": 0.380952380952381
+        },
+        "meteor": 0.20629084967320263
+      }
+    },
+    "0041-ttouchers.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 2,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 2,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "5.87-8.10s",
+          "text": "Get on down there and touch your toes."
+        },
+        {
+          "time": "16.40-18.53s",
+          "text": "It's ok to add a slight bend to your knees if you need to."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "1.23-6.23s",
+          "text": "Stretch further and try to touch your toes!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.49999999999975,
+        "recall": 0.33333333333322224,
+        "f1": 0.39999999999936
+      },
+      "scores": [
+        {
+          "gt_time": "13.70-15.83s",
+          "gt_text": "Stretch even further if you can.",
+          "pred_text": "Stretch further and try to touch your toes!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8715011477470398,
+              "recall": 0.887029767036438,
+              "f1": 0.8791968822479248
+            },
+            "rouge": {
+              "precision": 0.25,
+              "recall": 0.3333333333333333,
+              "f1": 0.28571428571428575
+            },
+            "meteor": 0.1388888888888889
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8715011477470398,
+          "recall": 0.887029767036438,
+          "f1": 0.8791968822479248
+        },
+        "rouge": {
+          "precision": 0.25,
+          "recall": 0.3333333333333333,
+          "f1": 0.28571428571428575
+        },
+        "meteor": 0.1388888888888889
+      }
+    },
+    "0055-ttouchers.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 2,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "5.53-8.03s",
+          "text": "It's okay to bend your knees a bit, but make sure you still feel a stretch in the back of your legs."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "1.10-6.10s",
+          "text": "Stretch further and try to touch your toes!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.49999999999975,
+        "recall": 0.49999999999975,
+        "f1": 0.49999999999924993
+      },
+      "scores": [
+        {
+          "gt_time": "13.37-15.93s",
+          "gt_text": "So close to your toes! Hold this position now.",
+          "pred_text": "Stretch further and try to touch your toes!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8798409104347229,
+              "recall": 0.889887809753418,
+              "f1": 0.8848358988761902
+            },
+            "rouge": {
+              "precision": 0.375,
+              "recall": 0.3333333333333333,
+              "f1": 0.35294117647058826
+            },
+            "meteor": 0.3472222222222222
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8798409104347229,
+          "recall": 0.889887809753418,
+          "f1": 0.8848358988761902
+        },
+        "rouge": {
+          "precision": 0.375,
+          "recall": 0.3333333333333333,
+          "f1": 0.35294117647058826
+        },
+        "meteor": 0.3472222222222222
+      }
+    },
+    "0056-ttouchers.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 2,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "5.27-7.60s",
+          "text": "Okay, now try to reach further down."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "2.03-7.03s",
+          "text": "Stretch further and try to touch your toes!"
+        },
+        {
+          "time": "21.57-23.57s",
+          "text": "Stretch further and try to touch your toes!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0077-ttouchers.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 3,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 2,
+      "false_positives_count": 3,
+      "false_negatives": [
+        {
+          "time": "3.80-5.90s",
+          "text": "Okay, now let's get closer to those toes."
+        },
+        {
+          "time": "17.67-19.27s",
+          "text": "Keep it up. Try to reach even further if you can."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.80-5.80s",
+          "text": "Stretch further and try to touch your toes!"
+        },
+        {
+          "time": "8.83-13.83s",
+          "text": "Keep your legs straight!"
+        },
+        {
+          "time": "14.23-19.23s",
+          "text": "Stretch further and try to touch your toes!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0167-ttouchers.srt": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 3,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "6.37-8.37s",
+          "text": "Your feet are still too close together!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "21.57-22.93s",
+          "text": "Stretch further and try to touch your toes!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.6666666666664445,
+        "recall": 0.6666666666664445,
+        "f1": 0.6666666666659444
+      },
+      "scores": [
+        {
+          "gt_time": "2.87-4.87s",
+          "gt_text": "Ok! Now try to get your feet closer together.",
+          "pred_text": "Stretch further and try to touch your toes!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9011844396591187,
+              "recall": 0.9036728143692017,
+              "f1": 0.9024268984794617
+            },
+            "rouge": {
+              "precision": 0.375,
+              "recall": 0.3333333333333333,
+              "f1": 0.35294117647058826
+            },
+            "meteor": 0.29224537037037035
+          }
+        },
+        {
+          "gt_time": "10.47-12.47s",
+          "gt_text": "If you can hear me, your feet are too close together!",
+          "pred_text": "Keep your knees and feet closer together",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8714160919189453,
+              "recall": 0.8474552035331726,
+              "f1": 0.8592686057090759
+            },
+            "rouge": {
+              "precision": 0.42857142857142855,
+              "recall": 0.2727272727272727,
+              "f1": 0.33333333333333326
+            },
+            "meteor": 0.2545362903225807
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.886300265789032,
+          "recall": 0.8755640089511871,
+          "f1": 0.8808477520942688
+        },
+        "rouge": {
+          "precision": 0.4017857142857143,
+          "recall": 0.303030303030303,
+          "f1": 0.3431372549019608
+        },
+        "meteor": 0.2733908303464755
+      }
+    },
+    "0169-ttouchers.srt": {
+      "overlapping_pairs": 3,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 4,
+      "true_positives": 3,
+      "matched_gt_count": 3,
+      "matched_pred_count": 3,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "8.30-10.37s",
+          "text": "Yes! Now try to bring your feet closer together!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "18.50-21.27s",
+          "text": "Keep your knees and feet closer together"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.7499999999998125,
+        "recall": 0.7499999999998125,
+        "f1": 0.7499999999993125
+      },
+      "scores": [
+        {
+          "gt_time": "2.47-4.47s",
+          "gt_text": "That's it, now let's bend over from the waist to reach the floor.",
+          "pred_text": "Stretch further and try to touch your toes!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.860092043876648,
+              "recall": 0.856946587562561,
+              "f1": 0.8585163950920105
+            },
+            "rouge": {
+              "precision": 0.125,
+              "recall": 0.06666666666666667,
+              "f1": 0.08695652173913045
+            },
+            "meteor": 0.11574074074074074
+          }
+        },
+        {
+          "gt_time": "4.87-6.97s",
+          "gt_text": "Really try to touch those toes now.",
+          "pred_text": "Keep your knees and feet closer together",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8464294075965881,
+              "recall": 0.8629348874092102,
+              "f1": 0.8546023964881897
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        },
+        {
+          "gt_time": "12.10-14.40s",
+          "gt_text": "Come on! Try and bring those feet closer together!",
+          "pred_text": "Stretch further and try to touch your toes!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8990497589111328,
+              "recall": 0.8874588012695312,
+              "f1": 0.8932166695594788
+            },
+            "rouge": {
+              "precision": 0.125,
+              "recall": 0.1111111111111111,
+              "f1": 0.11764705882352941
+            },
+            "meteor": 0.13888888888888887
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8685237367947897,
+          "recall": 0.8691134254137675,
+          "f1": 0.8687784870465597
+        },
+        "rouge": {
+          "precision": 0.08333333333333333,
+          "recall": 0.059259259259259255,
+          "f1": 0.06820119352088662
+        },
+        "meteor": 0.08487654320987653
+      }
+    },
+    "0170-ttouchers.srt": {
+      "overlapping_pairs": 3,
+      "total_gt_subtitles": 5,
+      "total_pred_subtitles": 4,
+      "true_positives": 3,
+      "matched_gt_count": 3,
+      "matched_pred_count": 3,
+      "false_negatives_count": 2,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "5.27-7.37s",
+          "text": "Keep your legs straight!"
+        },
+        {
+          "time": "16.10-18.23s",
+          "text": "Good effort! But try to keep a smaller gap between your feet next time."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "23.43-23.87s",
+          "text": "Stretch further and try to touch your toes!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.7499999999998125,
+        "recall": 0.59999999999988,
+        "f1": 0.6666666666660247
+      },
+      "scores": [
+        {
+          "gt_time": "2.10-4.40s",
+          "gt_text": "Legs as straight as you can. You got this.",
+          "pred_text": "Keep your legs straight!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8886456489562988,
+              "recall": 0.8626096844673157,
+              "f1": 0.875434160232544
+            },
+            "rouge": {
+              "precision": 0.5,
+              "recall": 0.2222222222222222,
+              "f1": 0.30769230769230765
+            },
+            "meteor": 0.09615384615384616
+          }
+        },
+        {
+          "gt_time": "8.30-10.43s",
+          "gt_text": "Much better! Now try to keep your feet closer.",
+          "pred_text": "Stretch further and try to touch your toes!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8946311473846436,
+              "recall": 0.8929553627967834,
+              "f1": 0.8937925100326538
+            },
+            "rouge": {
+              "precision": 0.375,
+              "recall": 0.3333333333333333,
+              "f1": 0.35294117647058826
+            },
+            "meteor": 0.29224537037037035
+          }
+        },
+        {
+          "gt_time": "11.90-13.97s",
+          "gt_text": "Feet a little bit closer.",
+          "pred_text": "Keep your knees and feet closer together",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8231972455978394,
+              "recall": 0.8584470152854919,
+              "f1": 0.8404527306556702
+            },
+            "rouge": {
+              "precision": 0.2857142857142857,
+              "recall": 0.4,
+              "f1": 0.3333333333333333
+            },
+            "meteor": 0.1639344262295082
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8688246806462606,
+          "recall": 0.871337354183197,
+          "f1": 0.8698931336402893
+        },
+        "rouge": {
+          "precision": 0.38690476190476186,
+          "recall": 0.31851851851851853,
+          "f1": 0.3313222724987431
+        },
+        "meteor": 0.18411121425124155
+      }
+    },
+    "0179-ttouchers.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 3,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 3,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "1.40-6.40s",
+          "text": "Stretch further and try to touch your toes!"
+        },
+        {
+          "time": "9.97-14.97s",
+          "text": "Keep your legs straight!"
+        },
+        {
+          "time": "20.40-21.40s",
+          "text": "Stretch further and try to touch your toes!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0181-ttouchers.srt": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 4,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "15.77-17.90s",
+          "text": "For an effective stretch try to keep your feet closer together!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.87-5.87s",
+          "text": "Keep your knees and feet closer together"
+        },
+        {
+          "time": "20.27-22.27s",
+          "text": "Stretch further and try to touch your toes!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.499999999999875,
+        "recall": 0.6666666666664445,
+        "f1": 0.5714285714279184
+      },
+      "scores": [
+        {
+          "gt_time": "7.10-9.53s",
+          "gt_text": "Yes, that's it. Now try to bring your feet closer together.",
+          "pred_text": "Stretch further and try to touch your toes!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8964900374412537,
+              "recall": 0.879664957523346,
+              "f1": 0.8879978060722351
+            },
+            "rouge": {
+              "precision": 0.375,
+              "recall": 0.25,
+              "f1": 0.3
+            },
+            "meteor": 0.17746913580246912
+          }
+        },
+        {
+          "gt_time": "11.27-13.53s",
+          "gt_text": "Your feet are still too far apart!",
+          "pred_text": "Keep your knees and feet closer together",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8770069479942322,
+              "recall": 0.8737300038337708,
+              "f1": 0.8753654360771179
+            },
+            "rouge": {
+              "precision": 0.2857142857142857,
+              "recall": 0.2857142857142857,
+              "f1": 0.2857142857142857
+            },
+            "meteor": 0.12658227848101264
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8867484927177429,
+          "recall": 0.8766974806785583,
+          "f1": 0.8816816210746765
+        },
+        "rouge": {
+          "precision": 0.33035714285714285,
+          "recall": 0.26785714285714285,
+          "f1": 0.2928571428571428
+        },
+        "meteor": 0.15202570714174088
+      }
+    },
+    "0192-ttouchers.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 4,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "7.63-10.17s",
+          "text": "Your knees are bent and the gap between your feet is too much!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "11.80-16.80s",
+          "text": "Keep your knees and feet closer together"
+        },
+        {
+          "time": "16.80-21.80s",
+          "text": "Stretch further and try to touch your toes!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.499999999999875,
+        "recall": 0.49999999999975,
+        "f1": 0.49999999999931244
+      },
+      "scores": [
+        {
+          "gt_time": "3.43-5.87s",
+          "gt_text": "Ok! Keep your knees straight and your feet closer.",
+          "pred_text": "Stretch further and try to touch your toes!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8651655912399292,
+              "recall": 0.8755460977554321,
+              "f1": 0.8703249096870422
+            },
+            "rouge": {
+              "precision": 0.25,
+              "recall": 0.2222222222222222,
+              "f1": 0.23529411764705882
+            },
+            "meteor": 0.13888888888888887
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8651655912399292,
+          "recall": 0.8755460977554321,
+          "f1": 0.8703249096870422
+        },
+        "rouge": {
+          "precision": 0.25,
+          "recall": 0.2222222222222222,
+          "f1": 0.23529411764705882
+        },
+        "meteor": 0.13888888888888887
+      }
+    },
+    "0193-ttouchers.srt": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 3,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 2,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "10.40-12.43s",
+          "text": "Waiting for you to straighten your legs!"
+        },
+        {
+          "time": "18.80-21.20s",
+          "text": "Try to keep your legs wider apart next time!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "13.93-18.93s",
+          "text": "Stretch further and try to touch your toes!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.6666666666664445,
+        "recall": 0.499999999999875,
+        "f1": 0.5714285714279184
+      },
+      "scores": [
+        {
+          "gt_time": "3.40-5.53s",
+          "gt_text": "Legs as straight as you can. You got this.",
+          "pred_text": "Stretch further and try to touch your toes!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8483077883720398,
+              "recall": 0.842474102973938,
+              "f1": 0.8453809022903442
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        },
+        {
+          "gt_time": "6.53-8.60s",
+          "gt_text": "Don't bend your legs and keep them closer together!",
+          "pred_text": "Keep your legs straight!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9439020752906799,
+              "recall": 0.9007761478424072,
+              "f1": 0.9218350052833557
+            },
+            "rouge": {
+              "precision": 0.5,
+              "recall": 0.2,
+              "f1": 0.28571428571428575
+            },
+            "meteor": 0.3034855769230769
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8961049318313599,
+          "recall": 0.8716251254081726,
+          "f1": 0.88360795378685
+        },
+        "rouge": {
+          "precision": 0.25,
+          "recall": 0.1,
+          "f1": 0.14285714285714288
+        },
+        "meteor": 0.15174278846153846
+      }
+    },
+    "0195-ttouchers.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 4,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 4,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "0.00-5.00s",
+          "text": "Keep your knees and feet closer together"
+        },
+        {
+          "time": "5.73-10.73s",
+          "text": "Stretch further and try to touch your toes!"
+        },
+        {
+          "time": "10.73-15.73s",
+          "text": "Keep your knees and feet closer together"
+        },
+        {
+          "time": "17.10-22.10s",
+          "text": "Stretch further and try to touch your toes!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0196-ttouchers.srt": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 5,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 0,
+      "false_positives_count": 3,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "0.50-5.50s",
+          "text": "Stretch further and try to touch your toes!"
+        },
+        {
+          "time": "15.53-20.53s",
+          "text": "Keep your knees and feet closer together"
+        },
+        {
+          "time": "20.53-25.00s",
+          "text": "Keep your legs straight!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.39999999999992,
+        "recall": 0.9999999999995,
+        "f1": 0.571428571428
+      },
+      "scores": [
+        {
+          "gt_time": "4.50-6.60s",
+          "gt_text": "Try not to bend your knees and try to keep your feet closer together!",
+          "pred_text": "Keep your knees and feet closer together",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9276819229125977,
+              "recall": 0.8919515609741211,
+              "f1": 0.9094659686088562
+            },
+            "rouge": {
+              "precision": 0.8571428571428571,
+              "recall": 0.42857142857142855,
+              "f1": 0.5714285714285714
+            },
+            "meteor": 0.47355561943087093
+          }
+        },
+        {
+          "gt_time": "8.33-10.40s",
+          "gt_text": "Don't bend your knees and keep your feet closer together!",
+          "pred_text": "Keep your legs straight!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9319421052932739,
+              "recall": 0.9028663635253906,
+              "f1": 0.9171738624572754
+            },
+            "rouge": {
+              "precision": 0.5,
+              "recall": 0.18181818181818182,
+              "f1": 0.26666666666666666
+            },
+            "meteor": 0.2261553588987217
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.9298120141029358,
+          "recall": 0.8974089622497559,
+          "f1": 0.9133199155330658
+        },
+        "rouge": {
+          "precision": 0.6785714285714286,
+          "recall": 0.3051948051948052,
+          "f1": 0.419047619047619
+        },
+        "meteor": 0.3498554891647963
+      }
+    },
+    "0204-ttouchers.srt": {
+      "overlapping_pairs": 3,
+      "total_gt_subtitles": 5,
+      "total_pred_subtitles": 3,
+      "true_positives": 3,
+      "matched_gt_count": 3,
+      "matched_pred_count": 3,
+      "false_negatives_count": 2,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "8.17-10.70s",
+          "text": "Get on down there and hang out! Say hi to your toes!"
+        },
+        {
+          "time": "16.87-19.00s",
+          "text": "Don't bend your legs! Keep your legs and back straight."
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.9999999999996666,
+        "recall": 0.59999999999988,
+        "f1": 0.7499999999993436
+      },
+      "scores": [
+        {
+          "gt_time": "6.13-8.17s",
+          "gt_text": "Really try to touch those toes now!",
+          "pred_text": "Stretch further and try to touch your toes!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9012355208396912,
+              "recall": 0.9031029939651489,
+              "f1": 0.902168333530426
+            },
+            "rouge": {
+              "precision": 0.5,
+              "recall": 0.5714285714285714,
+              "f1": 0.5333333333333333
+            },
+            "meteor": 0.5506172839506173
+          }
+        },
+        {
+          "gt_time": "13.50-15.60s",
+          "gt_text": "Give your toes a little pat. Let them know you appreciate them.",
+          "pred_text": "Keep your legs straight!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8605959415435791,
+              "recall": 0.8564232587814331,
+              "f1": 0.8585045337677002
+            },
+            "rouge": {
+              "precision": 0.25,
+              "recall": 0.08333333333333333,
+              "f1": 0.125
+            },
+            "meteor": 0.038167938931297704
+          }
+        },
+        {
+          "gt_time": "20.93-22.43s",
+          "gt_text": "Legs as straight as you can.",
+          "pred_text": "Keep your knees and feet closer together",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8277722597122192,
+              "recall": 0.8420175313949585,
+              "f1": 0.8348341584205627
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8632012406984965,
+          "recall": 0.8671812613805135,
+          "f1": 0.8651690085728964
+        },
+        "rouge": {
+          "precision": 0.25,
+          "recall": 0.21825396825396826,
+          "f1": 0.21944444444444444
+        },
+        "meteor": 0.1962617409606383
+      }
+    },
+    "0209-ttouchers.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 0,
+      "false_positives_count": 2,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "0.17-5.17s",
+          "text": "Keep your knees and feet closer together"
+        },
+        {
+          "time": "16.60-21.23s",
+          "text": "Keep your knees and feet closer together"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.9999999999989999,
+        "f1": 0.499999999999375
+      },
+      "scores": [
+        {
+          "gt_time": "6.27-8.70s",
+          "gt_text": "Keep your feet closer together.",
+          "pred_text": "Keep your legs straight!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9213518500328064,
+              "recall": 0.9258324503898621,
+              "f1": 0.9235867261886597
+            },
+            "rouge": {
+              "precision": 0.5,
+              "recall": 0.4,
+              "f1": 0.4444444444444445
+            },
+            "meteor": 0.3177966101694915
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.9213518500328064,
+          "recall": 0.9258324503898621,
+          "f1": 0.9235867261886597
+        },
+        "rouge": {
+          "precision": 0.5,
+          "recall": 0.4,
+          "f1": 0.4444444444444445
+        },
+        "meteor": 0.3177966101694915
+      }
+    },
+    "0214-ttouchers.srt": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 3,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "16.07-18.20s",
+          "text": "Awesome! Always try to keep your feet as close together as possible."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "23.40-23.97s",
+          "text": "Stretch further and try to touch your toes!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.6666666666664445,
+        "recall": 0.6666666666664445,
+        "f1": 0.6666666666659444
+      },
+      "scores": [
+        {
+          "gt_time": "1.70-4.00s",
+          "gt_text": "Now we're set. Let your head hang loose when you bend over.",
+          "pred_text": "Stretch further and try to touch your toes!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8640584945678711,
+              "recall": 0.8629831075668335,
+              "f1": 0.8635204434394836
+            },
+            "rouge": {
+              "precision": 0.125,
+              "recall": 0.07692307692307693,
+              "f1": 0.09523809523809525
+            },
+            "meteor": 0.034722222222222224
+          }
+        },
+        {
+          "gt_time": "4.00-6.27s",
+          "gt_text": "Really try to touch those toes!",
+          "pred_text": "Keep your legs straight!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.873303234577179,
+              "recall": 0.8590396642684937,
+              "f1": 0.8661127090454102
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.07352941176470587
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.868680864572525,
+          "recall": 0.8610113859176636,
+          "f1": 0.8648165762424469
+        },
+        "rouge": {
+          "precision": 0.0625,
+          "recall": 0.038461538461538464,
+          "f1": 0.04761904761904762
+        },
+        "meteor": 0.05412581699346405
+      }
+    }
+  },
+  "exercise_average": {
+    "similarity_average": {
+      "bertscore": {
+        "precision": 0.8835209188637584,
+        "recall": 0.8787805349738185,
+        "f1": 0.8810599424220572
+      },
+      "rouge": {
+        "precision": 0.3280423280423159,
+        "recall": 0.24765851432517183,
+        "f1": 0.27267849003426287
+      },
+      "meteor": 0.2119783662884859
+    },
+    "detection_average": {
+      "precision": 0.4374999999999932,
+      "recall": 0.5192307692307593,
+      "f1": 0.474874371858792,
+      "total_matched_gt": 27,
+      "total_matched_pred": 28,
+      "total_gt": 52,
+      "total_pred": 64,
+      "num_clips": 21
+    }
+  }
+}

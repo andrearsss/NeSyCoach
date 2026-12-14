@@ -1,0 +1,1455 @@
+{
+  "clips": {
+    "0006-hknees": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 2,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 2,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "1.50-1.50s",
+          "text": "Nice! Let's see you get those knees higher!"
+        },
+        {
+          "time": "8.92-8.92s",
+          "text": "I know you can get those knees higher! Let's do it."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0009-hknees": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 2,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 3,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "3.73-3.73s",
+          "text": "Try to keep your hands straight in front or at your sides!"
+        },
+        {
+          "time": "7.00-7.00s",
+          "text": "Try to get those knees higher! Mind your hands!"
+        },
+        {
+          "time": "14.43-14.43s",
+          "text": "Your knees are still too low!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "1.75-1.75s",
+          "text": "Nice work!"
+        },
+        {
+          "time": "5.33-5.33s",
+          "text": "Good job! Love how high your knees are!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0010-hknees": {
+      "overlapping_pairs": 3,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 5,
+      "true_positives": 3,
+      "matched_gt_count": 3,
+      "matched_pred_count": 3,
+      "false_negatives_count": 0,
+      "false_positives_count": 2,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "14.92-14.92s",
+          "text": "I know you can do it, push harder!"
+        },
+        {
+          "time": "18.58-18.58s",
+          "text": "I know you can do it, push harder!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.59999999999988,
+        "recall": 0.9999999999996666,
+        "f1": 0.7499999999993436
+      },
+      "scores": [
+        {
+          "gt_time": "2.50-2.50s",
+          "gt_text": "Nice! Try to get those knees to waist height!",
+          "pred_text": "Nice work!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.877446711063385,
+              "recall": 0.8441678881645203,
+              "f1": 0.8604856729507446
+            },
+            "rouge": {
+              "precision": 0.5,
+              "recall": 0.1111111111111111,
+              "f1": 0.1818181818181818
+            },
+            "meteor": 0.09803921568627451
+          }
+        },
+        {
+          "gt_time": "6.57-6.57s",
+          "gt_text": "Let's try to get the knees up higher!",
+          "pred_text": "Try to pick up the pace a bit. You'll get there.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8792805671691895,
+              "recall": 0.8801050782203674,
+              "f1": 0.8796926736831665
+            },
+            "rouge": {
+              "precision": 0.25,
+              "recall": 0.3333333333333333,
+              "f1": 0.28571428571428575
+            },
+            "meteor": 0.3576923076923077
+          }
+        },
+        {
+          "gt_time": "10.73-10.73s",
+          "gt_text": "Your knees are still too low! Aim for waist height!",
+          "pred_text": "Come on, you've got this! Faster, faster!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8418359756469727,
+              "recall": 0.8412453532218933,
+              "f1": 0.8415405750274658
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.125
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8661877512931824,
+          "recall": 0.8551727732022604,
+          "f1": 0.8605729738871256
+        },
+        "rouge": {
+          "precision": 0.25,
+          "recall": 0.14814814814814814,
+          "f1": 0.15584415584415587
+        },
+        "meteor": 0.19357717445952738
+      }
+    },
+    "0011-hknees": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 5,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 2,
+      "false_positives_count": 4,
+      "false_negatives": [
+        {
+          "time": "9.10-9.10s",
+          "text": "Come on! Higher knees!"
+        },
+        {
+          "time": "13.03-13.03s",
+          "text": "Still waiting for higher knees!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "1.00-1.00s",
+          "text": "Nice!"
+        },
+        {
+          "time": "11.08-11.08s",
+          "text": "Keep on kicking that back legs and picking up those knees!"
+        },
+        {
+          "time": "15.17-15.17s",
+          "text": "Don't forget to bring those knees all the way up to your chest!"
+        },
+        {
+          "time": "18.25-18.25s",
+          "text": "15 reps, keep it up!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.19999999999996,
+        "recall": 0.33333333333322224,
+        "f1": 0.24999999999946876
+      },
+      "scores": [
+        {
+          "gt_time": "6.10-6.10s",
+          "gt_text": "Try to get those knees up to waist height!",
+          "pred_text": "You are killing it! ",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8787843585014343,
+              "recall": 0.8323314189910889,
+              "f1": 0.8549273014068604
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.052631578947368425
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8787843585014343,
+          "recall": 0.8323314189910889,
+          "f1": 0.8549273014068604
+        },
+        "rouge": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "meteor": 0.052631578947368425
+      }
+    },
+    "0012-hknees": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 4,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 3,
+      "false_positives_count": 3,
+      "false_negatives": [
+        {
+          "time": "7.03-7.03s",
+          "text": "Come on, let's get some juice in those legs. Pick it up!"
+        },
+        {
+          "time": "11.17-11.17s",
+          "text": "I am still waiting! Let's get the heart and knees pumping!"
+        },
+        {
+          "time": "15.23-15.23s",
+          "text": "There is still time! Pick up the pace!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "5.50-5.50s",
+          "text": "Let's see if you can pick up the pace a bit. There's a fire burning inside of you, let's fan it!"
+        },
+        {
+          "time": "9.08-9.08s",
+          "text": "Come on, let's pick up the pace! There's a fire burning inside of you, let's fan it!"
+        },
+        {
+          "time": "12.67-12.67s",
+          "text": "Yes! Yes! That's the speed I wanted!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.2499999999999375,
+        "recall": 0.2499999999999375,
+        "f1": 0.2499999999994375
+      },
+      "scores": [
+        {
+          "gt_time": "2.00-2.00s",
+          "gt_text": "Pump it up now, more bounce!",
+          "pred_text": "Right, now pick up the pace!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8995116353034973,
+              "recall": 0.8761999607086182,
+              "f1": 0.8877027630805969
+            },
+            "rouge": {
+              "precision": 0.16666666666666666,
+              "recall": 0.16666666666666666,
+              "f1": 0.16666666666666666
+            },
+            "meteor": 0.25
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8995116353034973,
+          "recall": 0.8761999607086182,
+          "f1": 0.8877027630805969
+        },
+        "rouge": {
+          "precision": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "f1": 0.16666666666666666
+        },
+        "meteor": 0.25
+      }
+    },
+    "0013-hknees": {
+      "overlapping_pairs": 4,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 5,
+      "true_positives": 4,
+      "matched_gt_count": 4,
+      "matched_pred_count": 4,
+      "false_negatives_count": 0,
+      "false_positives_count": 1,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "11.08-11.08s",
+          "text": "Coming! "
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.79999999999984,
+        "recall": 0.99999999999975,
+        "f1": 0.8888888888881974
+      },
+      "scores": [
+        {
+          "gt_time": "3.97-3.97s",
+          "gt_text": "Alright, champ, let's move it! Chop chop!",
+          "pred_text": "Slow it down! I want to see you do high knees!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8608580231666565,
+              "recall": 0.8484564423561096,
+              "f1": 0.8546122908592224
+            },
+            "rouge": {
+              "precision": 0.09090909090909091,
+              "recall": 0.125,
+              "f1": 0.10526315789473685
+            },
+            "meteor": 0.12396694214876033
+          }
+        },
+        {
+          "gt_time": "8.33-8.33s",
+          "gt_text": "Hey now,  speed it up!",
+          "pred_text": "Yes! That's better! Now try to make the knee bounce more elastic!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8598532676696777,
+              "recall": 0.8714446425437927,
+              "f1": 0.8656101226806641
+            },
+            "rouge": {
+              "precision": 0.07692307692307693,
+              "recall": 0.2,
+              "f1": 0.1111111111111111
+            },
+            "meteor": 0.12658227848101264
+          }
+        },
+        {
+          "gt_time": "12.87-12.87s",
+          "gt_text": "Pick up the speed! Will you?",
+          "pred_text": "I want to see you do high knees!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8555974364280701,
+              "recall": 0.8461095094680786,
+              "f1": 0.8508270382881165
+            },
+            "rouge": {
+              "precision": 0.125,
+              "recall": 0.16666666666666666,
+              "f1": 0.14285714285714288
+            },
+            "meteor": 0.1234567901234568
+          }
+        },
+        {
+          "gt_time": "15.07-15.07s",
+          "gt_text": "There is still time! Pick up the speed!",
+          "pred_text": "That's better! Try to make your knees bounce!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8767854571342468,
+              "recall": 0.8817918300628662,
+              "f1": 0.8792815208435059
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.09900990099009903
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8632735460996628,
+          "recall": 0.8619506061077118,
+          "f1": 0.8625827431678772
+        },
+        "rouge": {
+          "precision": 0.07320804195804195,
+          "recall": 0.12291666666666667,
+          "f1": 0.0898078529657477
+        },
+        "meteor": 0.1182539779358322
+      }
+    },
+    "0014-hknees": {
+      "overlapping_pairs": 3,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 7,
+      "true_positives": 3,
+      "matched_gt_count": 3,
+      "matched_pred_count": 3,
+      "false_negatives_count": 1,
+      "false_positives_count": 4,
+      "false_negatives": [
+        {
+          "time": "1.37-1.37s",
+          "text": "Keep your knees straight as you pull them up!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "5.75-5.75s",
+          "text": "Yes that's it. Keep it coming."
+        },
+        {
+          "time": "7.92-7.92s",
+          "text": "Try to take a little higher knee bounce to the ground."
+        },
+        {
+          "time": "13.00-13.00s",
+          "text": "You are still not lifting those knees high."
+        },
+        {
+          "time": "17.25-17.25s",
+          "text": "Good, now let's see some higher knee bounces."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.4285714285713673,
+        "recall": 0.7499999999998125,
+        "f1": 0.5454545454539834
+      },
+      "scores": [
+        {
+          "gt_time": "5.23-5.23s",
+          "gt_text": "Keep your knees straight and pick up the pace!",
+          "pred_text": "Yes that's it. Keep it coming.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8519106507301331,
+              "recall": 0.853087306022644,
+              "f1": 0.8524985909461975
+            },
+            "rouge": {
+              "precision": 0.14285714285714285,
+              "recall": 0.1111111111111111,
+              "f1": 0.125
+            },
+            "meteor": 0.05050505050505051
+          }
+        },
+        {
+          "gt_time": "10.13-10.13s",
+          "gt_text": "Ok! Now speed it up! Let's bounce!",
+          "pred_text": "I want to see you jumping higher! Come on!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8681045770645142,
+              "recall": 0.8696025609970093,
+              "f1": 0.8688529133796692
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.09090909090909091
+          }
+        },
+        {
+          "gt_time": "15.27-15.27s",
+          "gt_text": "Don't stop! You are too slow as it is.",
+          "pred_text": "Higher, higher!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8572928309440613,
+              "recall": 0.8341034650802612,
+              "f1": 0.8455392122268677
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.04464285714285714
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8591026862462362,
+          "recall": 0.8522644440333048,
+          "f1": 0.8556302388509115
+        },
+        "rouge": {
+          "precision": 0.047619047619047616,
+          "recall": 0.037037037037037035,
+          "f1": 0.041666666666666664
+        },
+        "meteor": 0.06201899951899953
+      }
+    },
+    "0015-hknees": {
+      "overlapping_pairs": 3,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 5,
+      "true_positives": 3,
+      "matched_gt_count": 3,
+      "matched_pred_count": 3,
+      "false_negatives_count": 0,
+      "false_positives_count": 2,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "17.00-17.00s",
+          "text": "Let's go, pick up the pace!"
+        },
+        {
+          "time": "19.67-19.67s",
+          "text": "I know you can do better. Let's try harder next time."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.59999999999988,
+        "recall": 0.9999999999996666,
+        "f1": 0.7499999999993436
+      },
+      "scores": [
+        {
+          "gt_time": "4.13-4.13s",
+          "gt_text": "There's more in there! Come on, knees! Up, up, up!",
+          "pred_text": "We're on high knees now.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8621655106544495,
+              "recall": 0.8254223465919495,
+              "f1": 0.8433939218521118
+            },
+            "rouge": {
+              "precision": 0.3333333333333333,
+              "recall": 0.18181818181818182,
+              "f1": 0.23529411764705885
+            },
+            "meteor": 0.0625
+          }
+        },
+        {
+          "gt_time": "8.70-8.70s",
+          "gt_text": "Pick up those knees! There's crocodiles everywhere and they're hungry for ankles!",
+          "pred_text": "Nice work! Keep going!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8662007451057434,
+              "recall": 0.8179532289505005,
+              "f1": 0.8413859009742737
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.06666666666666667
+          }
+        },
+        {
+          "gt_time": "12.97-12.97s",
+          "gt_text": "Come on! Waiting for you to bring those knees all the way up to your chest.",
+          "pred_text": "Come on, let's pick up the pace! Arms up!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8758814334869385,
+              "recall": 0.8577932715415955,
+              "f1": 0.8667429685592651
+            },
+            "rouge": {
+              "precision": 0.4,
+              "recall": 0.25,
+              "f1": 0.3076923076923077
+            },
+            "meteor": 0.21257142857142855
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8680825630823771,
+          "recall": 0.8337229490280151,
+          "f1": 0.8505075971285502
+        },
+        "rouge": {
+          "precision": 0.24444444444444446,
+          "recall": 0.14393939393939395,
+          "f1": 0.1809954751131222
+        },
+        "meteor": 0.1139126984126984
+      }
+    },
+    "0016-hknees": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 1,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 4,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "3.90-3.90s",
+          "text": "I know you can go higher! I wanna see you put in the work!"
+        },
+        {
+          "time": "7.87-7.87s",
+          "text": "Lift those knees and keep it up!"
+        },
+        {
+          "time": "11.37-11.37s",
+          "text": "Knees up way higher! There is still time!"
+        },
+        {
+          "time": "14.10-14.10s",
+          "text": "I know you can get those knees higher!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "1.50-1.50s",
+          "text": "Nice! Let's see you get those knees higher though."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0027-hknees": {
+      "overlapping_pairs": 4,
+      "total_gt_subtitles": 5,
+      "total_pred_subtitles": 5,
+      "true_positives": 4,
+      "matched_gt_count": 4,
+      "matched_pred_count": 4,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "19.07-19.07s",
+          "text": "Yes but keep stepping the knees up!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "11.42-11.42s",
+          "text": "I want to see you getting those knees up and down. "
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.79999999999984,
+        "recall": 0.79999999999984,
+        "f1": 0.7999999999993399
+      },
+      "scores": [
+        {
+          "gt_time": "2.13-2.13s",
+          "gt_text": "Great, now let's add some bounce.",
+          "pred_text": "Knees up, knees up!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.7844522595405579,
+              "recall": 0.8440547585487366,
+              "f1": 0.8131627440452576
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0574712643678161
+          }
+        },
+        {
+          "gt_time": "5.30-5.30s",
+          "gt_text": "Let's get hopping!",
+          "pred_text": "Nice!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9111008644104004,
+              "recall": 0.8431562185287476,
+              "f1": 0.8758127093315125
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.10638297872340426
+          }
+        },
+        {
+          "gt_time": "9.20-9.20s",
+          "gt_text": "Don't just stand there and march, put some zip into it!",
+          "pred_text": "Come on, don't stop now!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8836190104484558,
+              "recall": 0.845611035823822,
+              "f1": 0.864197313785553
+            },
+            "rouge": {
+              "precision": 0.3333333333333333,
+              "recall": 0.16666666666666666,
+              "f1": 0.2222222222222222
+            },
+            "meteor": 0.23554104477611937
+          }
+        },
+        {
+          "gt_time": "14.17-14.17s",
+          "gt_text": "Come on, I want to see you jumping! Lift your feet off the ground!",
+          "pred_text": "I know you can do it!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8773709535598755,
+              "recall": 0.8649115562438965,
+              "f1": 0.871096670627594
+            },
+            "rouge": {
+              "precision": 0.3333333333333333,
+              "recall": 0.14285714285714285,
+              "f1": 0.2
+            },
+            "meteor": 0.125
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8641357719898224,
+          "recall": 0.8494333922863007,
+          "f1": 0.8560673594474792
+        },
+        "rouge": {
+          "precision": 0.16666666666666666,
+          "recall": 0.07738095238095238,
+          "f1": 0.10555555555555556
+        },
+        "meteor": 0.13109882196683492
+      }
+    },
+    "0048-hknees": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 5,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 2,
+      "false_positives_count": 4,
+      "false_negatives": [
+        {
+          "time": "1.63-1.63s",
+          "text": "Good. Now pump those knees!"
+        },
+        {
+          "time": "5.77-5.77s",
+          "text": "Get those knees up to hip height."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "9.58-9.58s",
+          "text": "Let's keep those knees up!"
+        },
+        {
+          "time": "12.67-12.67s",
+          "text": "I know you can get those knees up higher."
+        },
+        {
+          "time": "15.17-15.17s",
+          "text": "That's better"
+        },
+        {
+          "time": "17.33-17.33s",
+          "text": "I feel like I can run through there."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.19999999999996,
+        "recall": 0.33333333333322224,
+        "f1": 0.24999999999946876
+      },
+      "scores": [
+        {
+          "gt_time": "3.97-3.97s",
+          "gt_text": "Get those knees higher.",
+          "pred_text": "We're in hip shot range here. Get it, get it!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8505337834358215,
+              "recall": 0.8670862317085266,
+              "f1": 0.8587302565574646
+            },
+            "rouge": {
+              "precision": 0.09090909090909091,
+              "recall": 0.25,
+              "f1": 0.13333333333333333
+            },
+            "meteor": 0.16949152542372883
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8505337834358215,
+          "recall": 0.8670862317085266,
+          "f1": 0.8587302565574646
+        },
+        "rouge": {
+          "precision": 0.09090909090909091,
+          "recall": 0.25,
+          "f1": 0.13333333333333333
+        },
+        "meteor": 0.16949152542372883
+      }
+    },
+    "0077-hknees": {
+      "overlapping_pairs": 3,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 7,
+      "true_positives": 3,
+      "matched_gt_count": 3,
+      "matched_pred_count": 3,
+      "false_negatives_count": 0,
+      "false_positives_count": 4,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "2.00-2.00s",
+          "text": "Nice work you're at the half point!"
+        },
+        {
+          "time": "12.25-12.25s",
+          "text": "You are really crushing it!"
+        },
+        {
+          "time": "18.67-18.67s",
+          "text": "That was great! Keep it up!"
+        },
+        {
+          "time": "21.42-21.42s",
+          "text": "That was great! Keep it up!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.4285714285713673,
+        "recall": 0.9999999999996666,
+        "f1": 0.5999999999994599
+      },
+      "scores": [
+        {
+          "gt_time": "10.83-10.83s",
+          "gt_text": "Let's see if we can get those knees higher.",
+          "pred_text": "That's it! Keep it up!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8394869565963745,
+              "recall": 0.8566515445709229,
+              "f1": 0.8479824066162109
+            },
+            "rouge": {
+              "precision": 0.16666666666666666,
+              "recall": 0.1,
+              "f1": 0.125
+            },
+            "meteor": 0.04672897196261682
+          }
+        },
+        {
+          "gt_time": "14.63-14.63s",
+          "gt_text": "Uh oh, looks like your knees are getting lower.",
+          "pred_text": "Look where you are going! Straight! Straight!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8298888206481934,
+              "recall": 0.8423941731452942,
+              "f1": 0.8360947966575623
+            },
+            "rouge": {
+              "precision": 0.14285714285714285,
+              "recall": 0.1111111111111111,
+              "f1": 0.125
+            },
+            "meteor": 0.23445463812436282
+          }
+        },
+        {
+          "gt_time": "17.47-17.47s",
+          "gt_text": "Knees up way higher, let's go.",
+          "pred_text": "Excellent!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8402208089828491,
+              "recall": 0.8248895406723022,
+              "f1": 0.8324846029281616
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.0
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.836532195409139,
+          "recall": 0.8413117527961731,
+          "f1": 0.8388539354006449
+        },
+        "rouge": {
+          "precision": 0.10317460317460318,
+          "recall": 0.07037037037037037,
+          "f1": 0.08333333333333333
+        },
+        "meteor": 0.0937278700289932
+      }
+    },
+    "0079-hknees": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 5,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 3,
+      "false_negatives": [
+        {
+          "time": "6.47-6.47s",
+          "text": "Let's see if you can pick up the pace a bit."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "1.50-1.50s",
+          "text": "Nice! Let's see you get those knees higher though."
+        },
+        {
+          "time": "15.17-15.17s",
+          "text": "You got a little wobble, focus on keeping your core tight and your center of gravity over your feet."
+        },
+        {
+          "time": "18.83-18.83s",
+          "text": "Great!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.39999999999992,
+        "recall": 0.6666666666664445,
+        "f1": 0.4999999999994062
+      },
+      "scores": [
+        {
+          "gt_time": "9.97-9.97s",
+          "gt_text": "Nice work! I know you've got more height in those knees.",
+          "pred_text": "I know you can get those knees higher!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9121523499488831,
+              "recall": 0.9016766548156738,
+              "f1": 0.9068843126296997
+            },
+            "rouge": {
+              "precision": 0.625,
+              "recall": 0.4166666666666667,
+              "f1": 0.5
+            },
+            "meteor": 0.4166666666666667
+          }
+        },
+        {
+          "gt_time": "14.33-14.33s",
+          "gt_text": "Don't slow down on me now. Keep pushing!",
+          "pred_text": "You got a little wobble, focus on keeping your core tight and your center of gravity over your feet.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8417092561721802,
+              "recall": 0.8525329828262329,
+              "f1": 0.8470865488052368
+            },
+            "rouge": {
+              "precision": 0.05263157894736842,
+              "recall": 0.1111111111111111,
+              "f1": 0.07142857142857142
+            },
+            "meteor": 0.125
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8769308030605316,
+          "recall": 0.8771048188209534,
+          "f1": 0.8769854307174683
+        },
+        "rouge": {
+          "precision": 0.3388157894736842,
+          "recall": 0.2638888888888889,
+          "f1": 0.2857142857142857
+        },
+        "meteor": 0.27083333333333337
+      }
+    },
+    "0145-hknees": {
+      "overlapping_pairs": 4,
+      "total_gt_subtitles": 6,
+      "total_pred_subtitles": 7,
+      "true_positives": 4,
+      "matched_gt_count": 4,
+      "matched_pred_count": 4,
+      "false_negatives_count": 2,
+      "false_positives_count": 3,
+      "false_negatives": [
+        {
+          "time": "0.00-0.00s",
+          "text": "You are still not moving your hands!"
+        },
+        {
+          "time": "21.53-21.53s",
+          "text": "Higher knees!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "2.00-2.00s",
+          "text": "Good, keep this up!"
+        },
+        {
+          "time": "5.08-5.08s",
+          "text": "I know you can get those knees higher!"
+        },
+        {
+          "time": "8.00-8.00s",
+          "text": "Come on, get those knees higher!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.5714285714284898,
+        "recall": 0.6666666666665555,
+        "f1": 0.6153846153840236
+      },
+      "scores": [
+        {
+          "gt_time": "11.13-11.13s",
+          "gt_text": "Come on, I wanna see you jumping!",
+          "pred_text": "That's a little better!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8589609861373901,
+              "recall": 0.856241762638092,
+              "f1": 0.8575991988182068
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.05208333333333333
+          }
+        },
+        {
+          "gt_time": "14.07-14.07s",
+          "gt_text": "Come on, faster! Jump! Jump! Jump!",
+          "pred_text": "I'm counting on you, come on!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8530070781707764,
+              "recall": 0.8432334065437317,
+              "f1": 0.8480920791625977
+            },
+            "rouge": {
+              "precision": 0.2857142857142857,
+              "recall": 0.3333333333333333,
+              "f1": 0.30769230769230765
+            },
+            "meteor": 0.29224537037037035
+          }
+        },
+        {
+          "gt_time": "16.73-16.73s",
+          "gt_text": "That's better! But you can go faster still!",
+          "pred_text": "Great speed but let's higher with those knees.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8536723256111145,
+              "recall": 0.8552414774894714,
+              "f1": 0.8544561862945557
+            },
+            "rouge": {
+              "precision": 0.1111111111111111,
+              "recall": 0.1111111111111111,
+              "f1": 0.1111111111111111
+            },
+            "meteor": 0.09174311926605505
+          }
+        },
+        {
+          "gt_time": "19.50-19.50s",
+          "gt_text": "Yes! That's it! Now lift your knees higher!",
+          "pred_text": "Higher!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9053484201431274,
+              "recall": 0.8346428871154785,
+              "f1": 0.8685590624809265
+            },
+            "rouge": {
+              "precision": 1.0,
+              "recall": 0.1111111111111111,
+              "f1": 0.19999999999999998
+            },
+            "meteor": 0.17045454545454544
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8677472025156021,
+          "recall": 0.8473398834466934,
+          "f1": 0.8571766316890717
+        },
+        "rouge": {
+          "precision": 0.3492063492063492,
+          "recall": 0.1388888888888889,
+          "f1": 0.15470085470085468
+        },
+        "meteor": 0.15163159210607605
+      }
+    },
+    "0154-hknees": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 4,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 2,
+      "false_positives_count": 4,
+      "false_negatives": [
+        {
+          "time": "3.53-3.53s",
+          "text": "Bring those knees all the way up to your chest."
+        },
+        {
+          "time": "5.67-5.67s",
+          "text": "There's more in there. Come on, knees up, up, up!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "1.50-1.50s",
+          "text": "Nice!"
+        },
+        {
+          "time": "10.75-10.75s",
+          "text": "Keep up the hustle! Get those knees high!"
+        },
+        {
+          "time": "14.17-14.17s",
+          "text": "You're doing so well! I still want to see those knees higher though."
+        },
+        {
+          "time": "17.75-17.75s",
+          "text": "Yes! Yes! That's better!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0165-hknees": {
+      "overlapping_pairs": 5,
+      "total_gt_subtitles": 7,
+      "total_pred_subtitles": 5,
+      "true_positives": 5,
+      "matched_gt_count": 5,
+      "matched_pred_count": 5,
+      "false_negatives_count": 2,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "13.33-13.33s",
+          "text": "That height is good but lets start hopping!"
+        },
+        {
+          "time": "19.83-19.83s",
+          "text": "Let's get the heart and knees pumping!"
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.9999999999997999,
+        "recall": 0.7142857142856123,
+        "f1": 0.8333333333327083
+      },
+      "scores": [
+        {
+          "gt_time": "1.77-1.77s",
+          "gt_text": "Add some zip to these, let's bounce!",
+          "pred_text": "Good start!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8644432425498962,
+              "recall": 0.8267867565155029,
+              "f1": 0.8451957702636719
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.053763440860215055
+          }
+        },
+        {
+          "gt_time": "5.87-5.87s",
+          "gt_text": "Feet off the floor as you work, come on!",
+          "pred_text": "Wow, you're getting way out there with those high knees.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8547857403755188,
+              "recall": 0.8532585501670837,
+              "f1": 0.8540214896202087
+            },
+            "rouge": {
+              "precision": 0.09090909090909091,
+              "recall": 0.1111111111111111,
+              "f1": 0.09999999999999999
+            },
+            "meteor": 0.13392857142857142
+          }
+        },
+        {
+          "gt_time": "8.37-8.37s",
+          "gt_text": "Let's add some bounce!",
+          "pred_text": "Keep bringing those knees up towards your chest!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8512929677963257,
+              "recall": 0.8741782307624817,
+              "f1": 0.8625837564468384
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.15873015873015875
+          }
+        },
+        {
+          "gt_time": "9.93-9.93s",
+          "gt_text": "That's way too slow... get those knees pumping!",
+          "pred_text": "I want to see you lift those knees higher! Come on!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8828210234642029,
+              "recall": 0.8764380812644958,
+              "f1": 0.8796179890632629
+            },
+            "rouge": {
+              "precision": 0.18181818181818182,
+              "recall": 0.2222222222222222,
+              "f1": 0.19999999999999998
+            },
+            "meteor": 0.2818080357142857
+          }
+        },
+        {
+          "gt_time": "16.97-16.97s",
+          "gt_text": "Looks good! Now give me a little more pep! Come on!",
+          "pred_text": "I know you can do it. Let's get higher and higher!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8627563118934631,
+              "recall": 0.8786104917526245,
+              "f1": 0.8706111907958984
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.07142857142857142
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8632198572158813,
+          "recall": 0.8618544220924378,
+          "f1": 0.8624060392379761
+        },
+        "rouge": {
+          "precision": 0.05454545454545454,
+          "recall": 0.06666666666666667,
+          "f1": 0.06
+        },
+        "meteor": 0.13993175563236046
+      }
+    },
+    "0214-hknees": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 6,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 5,
+      "false_negatives": [
+        {
+          "time": "3.20-3.20s",
+          "text": "Keep your hands out in front."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "1.25-1.25s",
+          "text": "Nice!"
+        },
+        {
+          "time": "5.75-5.75s",
+          "text": "Hops to one feet! Bring your knees up higher!"
+        },
+        {
+          "time": "14.75-14.75s",
+          "text": "Try to get your knees a little higher in the front!"
+        },
+        {
+          "time": "17.67-17.67s",
+          "text": "Your knees are still too low!"
+        },
+        {
+          "time": "19.67-19.67s",
+          "text": "Let's try to put in more effort next time."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.16666666666663887,
+        "recall": 0.49999999999975,
+        "f1": 0.2499999999995625
+      },
+      "scores": [
+        {
+          "gt_time": "11.00-11.00s",
+          "gt_text": "Come on, keep those knees up, you got it!",
+          "pred_text": "Your knees are still too low!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8759960532188416,
+              "recall": 0.8525489568710327,
+              "f1": 0.8641135096549988
+            },
+            "rouge": {
+              "precision": 0.16666666666666666,
+              "recall": 0.1111111111111111,
+              "f1": 0.13333333333333333
+            },
+            "meteor": 0.08695652173913043
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8759960532188416,
+          "recall": 0.8525489568710327,
+          "f1": 0.8641135096549988
+        },
+        "rouge": {
+          "precision": 0.16666666666666666,
+          "recall": 0.1111111111111111,
+          "f1": 0.13333333333333333
+        },
+        "meteor": 0.08695652173913043
+      }
+    }
+  },
+  "exercise_average": {
+    "similarity_average": {
+      "bertscore": {
+        "precision": 0.86414652551921,
+        "recall": 0.8535417028835597,
+        "f1": 0.8586136017526653
+      },
+      "rouge": {
+        "precision": 0.16190399408444056,
+        "recall": 0.1126891362605616,
+        "f1": 0.11687251001492152
+      },
+      "meteor": 0.1369729390352625
+    },
+    "detection_average": {
+      "precision": 0.43749999999999456,
+      "recall": 0.5932203389830408,
+      "f1": 0.5035971223016623,
+      "total_matched_gt": 35,
+      "total_matched_pred": 35,
+      "total_gt": 59,
+      "total_pred": 80,
+      "num_clips": 17
+    }
+  }
+}

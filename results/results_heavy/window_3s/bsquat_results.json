@@ -1,0 +1,1070 @@
+{
+  "clips": {
+    "0030-bsquat.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 2,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 3,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "4.53-7.13s",
+          "text": "Let's get working. Drop it low and get those punches in."
+        },
+        {
+          "time": "7.80-10.33s",
+          "text": "Yeah! That looks better! Keep trying to do deep squats."
+        },
+        {
+          "time": "11.37-13.87s",
+          "text": "Good job! That's a deep squat!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.83-5.83s",
+          "text": "Squat deeper, thighs parallel to the floor!"
+        },
+        {
+          "time": "18.37-23.37s",
+          "text": "Squat deeper, thighs parallel to the floor!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0031-bsquat.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 2,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 2,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "3.23-5.67s",
+          "text": "Good. Try to go deeper with the squats."
+        },
+        {
+          "time": "6.63-9.13s",
+          "text": "Speed up your transition from squats to punches. Make it nice and smooth."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "1.20-6.20s",
+          "text": "Squat deeper, thighs parallel to the floor!"
+        },
+        {
+          "time": "14.57-19.57s",
+          "text": "Squat deeper, thighs parallel to the floor!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0032-bsquat.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 4,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 3,
+      "false_positives_count": 3,
+      "false_negatives": [
+        {
+          "time": "6.67-9.20s",
+          "text": "Remember to squat after every punch!"
+        },
+        {
+          "time": "13.03-15.23s",
+          "text": "Good! But remember to punch it out at the top of the squat!"
+        },
+        {
+          "time": "32.83-34.90s",
+          "text": "That's a squat, but where is the kick?"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "2.20-7.20s",
+          "text": "Punch it out at the top of the squat!"
+        },
+        {
+          "time": "8.50-13.50s",
+          "text": "Squat deeper, thighs parallel to the floor!"
+        },
+        {
+          "time": "28.30-32.97s",
+          "text": "Punch it out at the top of the squat!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.2499999999999375,
+        "recall": 0.2499999999999375,
+        "f1": 0.2499999999994375
+      },
+      "scores": [
+        {
+          "gt_time": "16.80-18.97s",
+          "gt_text": "Come on! I'm not seeing any punches at the top of your squat!",
+          "pred_text": "Punch it out at the top of the squat!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8953704833984375,
+              "recall": 0.8741735219955444,
+              "f1": 0.8846450448036194
+            },
+            "rouge": {
+              "precision": 0.5555555555555556,
+              "recall": 0.35714285714285715,
+              "f1": 0.43478260869565216
+            },
+            "meteor": 0.37172011661807575
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8953704833984375,
+          "recall": 0.8741735219955444,
+          "f1": 0.8846450448036194
+        },
+        "rouge": {
+          "precision": 0.5555555555555556,
+          "recall": 0.35714285714285715,
+          "f1": 0.43478260869565216
+        },
+        "meteor": 0.37172011661807575
+      }
+    },
+    "0039-bsquat.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 2,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 2,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "10.63-13.17s",
+          "text": "Good depth on those squats."
+        },
+        {
+          "time": "18.10-20.60s",
+          "text": "Try to straighten your arm at the wrists. Punch straight out with the knuckles."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "2.00-7.00s",
+          "text": "Punch it out at the top of the squat!"
+        },
+        {
+          "time": "25.57-26.13s",
+          "text": "Punch it out at the top of the squat!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0041-bsquat.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 1,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "5.90-8.10s",
+          "text": "Focus on your squats and just add a quick punch combo to the top. It's all one motion."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "10.07-15.07s",
+          "text": "Squat deeper, thighs parallel to the floor!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0048-bsquat.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 2,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 3,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "2.50-4.63s",
+          "text": "That's it. Don't forget those punches though!"
+        },
+        {
+          "time": "5.93-8.03s",
+          "text": "Nice. Make that transition from squats to punches nice and smooth."
+        },
+        {
+          "time": "18.33-20.40s",
+          "text": "Speed up your transition from squats to punches."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.77-5.77s",
+          "text": "Squat deeper, thighs parallel to the floor!"
+        },
+        {
+          "time": "14.97-19.97s",
+          "text": "No need to go that low, keep it a controlled squat."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0052-bsquat.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 2,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "13.10-15.20s",
+          "text": "Careful not to squat too deep now."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "7.33-12.33s",
+          "text": "Punch it out at the top of the squat!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.49999999999975,
+        "recall": 0.49999999999975,
+        "f1": 0.49999999999924993
+      },
+      "scores": [
+        {
+          "gt_time": "17.47-19.63s",
+          "gt_text": "Squat down until your thighs are parallel to the floor.",
+          "pred_text": "No need to go that low, keep it a controlled squat.",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8500645160675049,
+              "recall": 0.8596414923667908,
+              "f1": 0.8548261523246765
+            },
+            "rouge": {
+              "precision": 0.09090909090909091,
+              "recall": 0.1,
+              "f1": 0.09523809523809525
+            },
+            "meteor": 0.17857142857142858
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8500645160675049,
+          "recall": 0.8596414923667908,
+          "f1": 0.8548261523246765
+        },
+        "rouge": {
+          "precision": 0.09090909090909091,
+          "recall": 0.1,
+          "f1": 0.09523809523809525
+        },
+        "meteor": 0.17857142857142858
+      }
+    },
+    "0079-bsquat.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 0,
+      "total_pred_subtitles": 3,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 0,
+      "false_positives_count": 3,
+      "false_negatives": [],
+      "false_positives": [
+        {
+          "time": "1.60-6.60s",
+          "text": "Squat deeper, thighs parallel to the floor!"
+        },
+        {
+          "time": "14.73-19.73s",
+          "text": "Squat deeper, thighs parallel to the floor!"
+        },
+        {
+          "time": "23.73-25.97s",
+          "text": "Punch it out at the top of the squat!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0168-bsquat.srt": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 4,
+      "total_pred_subtitles": 2,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 2,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "7.03-8.90s",
+          "text": "Keep your squats deep!"
+        },
+        {
+          "time": "10.10-12.27s",
+          "text": "Hmm it's two punches! Left punch, right punch!"
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.9999999999995,
+        "recall": 0.499999999999875,
+        "f1": 0.6666666666659999
+      },
+      "scores": [
+        {
+          "gt_time": "2.93-5.00s",
+          "gt_text": "That's a start! Remember to punch it out at the top of the squat.",
+          "pred_text": "Punch it out at the top of the squat!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.9337580800056458,
+              "recall": 0.904557466506958,
+              "f1": 0.918925940990448
+            },
+            "rouge": {
+              "precision": 1.0,
+              "recall": 0.6,
+              "f1": 0.7499999999999999
+            },
+            "meteor": 0.6110429447852761
+          }
+        },
+        {
+          "gt_time": "14.67-17.27s",
+          "gt_text": "Come on, two punches after every squat!",
+          "pred_text": "Punch it out at the top of the squat!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8677489161491394,
+              "recall": 0.8681179285049438,
+              "f1": 0.867933452129364
+            },
+            "rouge": {
+              "precision": 0.1111111111111111,
+              "recall": 0.14285714285714285,
+              "f1": 0.125
+            },
+            "meteor": 0.2808302808302808
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.9007534980773926,
+          "recall": 0.8863376975059509,
+          "f1": 0.893429696559906
+        },
+        "rouge": {
+          "precision": 0.5555555555555556,
+          "recall": 0.37142857142857144,
+          "f1": 0.43749999999999994
+        },
+        "meteor": 0.4459366128077784
+      }
+    },
+    "0169-bsquat.srt": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 5,
+      "total_pred_subtitles": 2,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 3,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "3.87-5.87s",
+          "text": "I'm not seeing any punches at the top of your squat."
+        },
+        {
+          "time": "6.20-8.20s",
+          "text": "Hey! It's a squat followed by two punches, left punch, right punch!"
+        },
+        {
+          "time": "14.37-16.43s",
+          "text": "Try going even deeper into those squats!"
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.9999999999995,
+        "recall": 0.39999999999992,
+        "f1": 0.571428571428
+      },
+      "scores": [
+        {
+          "gt_time": "2.40-3.87s",
+          "gt_text": "Good start! But don't stay too long in the squatting position.",
+          "pred_text": "Punch it out at the top of the squat!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8749570846557617,
+              "recall": 0.876102864742279,
+              "f1": 0.8755295276641846
+            },
+            "rouge": {
+              "precision": 0.1111111111111111,
+              "recall": 0.08333333333333333,
+              "f1": 0.09523809523809525
+            },
+            "meteor": 0.18790849673202614
+          }
+        },
+        {
+          "gt_time": "17.60-19.73s",
+          "gt_text": "Deeper!",
+          "pred_text": "Punch it out at the top of the squat!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.835906982421875,
+              "recall": 0.8616429567337036,
+              "f1": 0.8485798835754395
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.17857142857142858
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8554320335388184,
+          "recall": 0.8688729107379913,
+          "f1": 0.862054705619812
+        },
+        "rouge": {
+          "precision": 0.05555555555555555,
+          "recall": 0.041666666666666664,
+          "f1": 0.04761904761904762
+        },
+        "meteor": 0.18323996265172737
+      }
+    },
+    "0170-bsquat.srt": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 5,
+      "total_pred_subtitles": 3,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 3,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "6.57-8.57s",
+          "text": "Follow up the punches with a squat!"
+        },
+        {
+          "time": "11.37-13.63s",
+          "text": "Now try to squat a little bit deeper!"
+        },
+        {
+          "time": "19.70-22.10s",
+          "text": "Remember two punches after each squat!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "2.00-7.00s",
+          "text": "Punch it out at the top of the squat!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.6666666666664445,
+        "recall": 0.39999999999992,
+        "f1": 0.4999999999994062
+      },
+      "scores": [
+        {
+          "gt_time": "15.83-18.50s",
+          "gt_text": "Follow each squat with two punches! Right punch, left punch!",
+          "pred_text": "Punch it out at the top of the squat!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8644627332687378,
+              "recall": 0.8506443500518799,
+              "f1": 0.8574978709220886
+            },
+            "rouge": {
+              "precision": 0.1111111111111111,
+              "recall": 0.1,
+              "f1": 0.10526315789473685
+            },
+            "meteor": 0.11811023622047245
+          }
+        },
+        {
+          "gt_time": "27.87-29.90s",
+          "gt_text": "Follow every squat with a kick!",
+          "pred_text": "Punch it out at the top of the squat!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8742452263832092,
+              "recall": 0.880201518535614,
+              "f1": 0.8772132992744446
+            },
+            "rouge": {
+              "precision": 0.1111111111111111,
+              "recall": 0.16666666666666666,
+              "f1": 0.13333333333333333
+            },
+            "meteor": 0.136986301369863
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8693539798259735,
+          "recall": 0.865422934293747,
+          "f1": 0.8673555850982666
+        },
+        "rouge": {
+          "precision": 0.1111111111111111,
+          "recall": 0.13333333333333333,
+          "f1": 0.1192982456140351
+        },
+        "meteor": 0.12754826879516773
+      }
+    },
+    "0180-bsquat.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 5,
+      "total_pred_subtitles": 2,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 4,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "0.00-2.40s",
+          "text": "This kick is rather short. Higher, higher."
+        },
+        {
+          "time": "8.67-10.90s",
+          "text": "You are not squatting! It's a squat followed by two punches."
+        },
+        {
+          "time": "15.80-17.90s",
+          "text": "Remember to punch it out at the top of the squat."
+        },
+        {
+          "time": "19.97-22.03s",
+          "text": "Yes! That's it! Now try to squat a bit deeper."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "2.00-7.00s",
+          "text": "Punch it out at the top of the squat!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.49999999999975,
+        "recall": 0.19999999999996,
+        "f1": 0.2857142857137959
+      },
+      "scores": [
+        {
+          "gt_time": "13.07-15.13s",
+          "gt_text": "Yes! Now two punches, right punch, left punch!",
+          "pred_text": "Punch it out at the top of the squat!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8413103222846985,
+              "recall": 0.8422300815582275,
+              "f1": 0.8417699933052063
+            },
+            "rouge": {
+              "precision": 0.1111111111111111,
+              "recall": 0.125,
+              "f1": 0.11764705882352941
+            },
+            "meteor": 0.0847457627118644
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8413103222846985,
+          "recall": 0.8422300815582275,
+          "f1": 0.8417699933052063
+        },
+        "rouge": {
+          "precision": 0.1111111111111111,
+          "recall": 0.125,
+          "f1": 0.11764705882352941
+        },
+        "meteor": 0.0847457627118644
+      }
+    },
+    "0181-bsquat.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 2,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "12.77-14.87s",
+          "text": "Real fast, but make sure your form stays solid!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "9.63-14.63s",
+          "text": "Punch it out at the top of the squat!"
+        },
+        {
+          "time": "15.43-20.43s",
+          "text": "No need to go that low, keep it a controlled squat."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0192-bsquat.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 3,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 1,
+      "false_positives_count": 3,
+      "false_negatives": [
+        {
+          "time": "3.03-5.10s",
+          "text": "That's it! Now try to go a bit deeper."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.00-5.00s",
+          "text": "Squat deeper, thighs parallel to the floor!"
+        },
+        {
+          "time": "5.23-10.23s",
+          "text": "Punch it out at the top of the squat!"
+        },
+        {
+          "time": "10.73-15.73s",
+          "text": "Squat deeper, thighs parallel to the floor!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0194-bsquat.srt": {
+      "overlapping_pairs": 0,
+      "total_gt_subtitles": 1,
+      "total_pred_subtitles": 3,
+      "true_positives": 0,
+      "matched_gt_count": 0,
+      "matched_pred_count": 0,
+      "false_negatives_count": 1,
+      "false_positives_count": 3,
+      "false_negatives": [
+        {
+          "time": "8.47-10.53s",
+          "text": "Try to speed up a little bit!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.10-5.10s",
+          "text": "Squat deeper, thighs parallel to the floor!"
+        },
+        {
+          "time": "6.03-11.03s",
+          "text": "No need to go that low, keep it a controlled squat."
+        },
+        {
+          "time": "14.70-19.70s",
+          "text": "Squat deeper, thighs parallel to the floor!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scores": [],
+      "clip_averages": {}
+    },
+    "0195-bsquat.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 1,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 2,
+      "false_positives_count": 0,
+      "false_negatives": [
+        {
+          "time": "4.30-6.67s",
+          "text": "Come on! No need to touch the floor! But make it a nice deep squat."
+        },
+        {
+          "time": "14.10-16.23s",
+          "text": "5 reps! Pick up the pace though!"
+        }
+      ],
+      "false_positives": [],
+      "detection_metrics": {
+        "precision": 0.9999999999989999,
+        "recall": 0.33333333333322224,
+        "f1": 0.499999999999375
+      },
+      "scores": [
+        {
+          "gt_time": "1.27-3.83s",
+          "gt_text": "Good! But there is no need to touch the floor!",
+          "pred_text": "Squat deeper, thighs parallel to the floor!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8721807599067688,
+              "recall": 0.8682457208633423,
+              "f1": 0.8702087998390198
+            },
+            "rouge": {
+              "precision": 0.42857142857142855,
+              "recall": 0.3,
+              "f1": 0.3529411764705882
+            },
+            "meteor": 0.32051282051282054
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8721807599067688,
+          "recall": 0.8682457208633423,
+          "f1": 0.8702087998390198
+        },
+        "rouge": {
+          "precision": 0.42857142857142855,
+          "recall": 0.3,
+          "f1": 0.3529411764705882
+        },
+        "meteor": 0.32051282051282054
+      }
+    },
+    "0197-bsquat.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "19.10-21.10s",
+          "text": "Real fast, but make sure your form stays solid."
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "2.00-7.00s",
+          "text": "Punch it out at the top of the squat!"
+        },
+        {
+          "time": "20.67-24.37s",
+          "text": "Squat deeper, thighs parallel to the floor!"
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.49999999999975,
+        "f1": 0.39999999999936
+      },
+      "scores": [
+        {
+          "gt_time": "5.97-8.03s",
+          "gt_text": "Good! Now try to go deeper with the squats!",
+          "pred_text": "Squat deeper, thighs parallel to the floor!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8773122429847717,
+              "recall": 0.8762560486793518,
+              "f1": 0.8767837882041931
+            },
+            "rouge": {
+              "precision": 0.2857142857142857,
+              "recall": 0.2222222222222222,
+              "f1": 0.25
+            },
+            "meteor": 0.2314814814814815
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8773122429847717,
+          "recall": 0.8762560486793518,
+          "f1": 0.8767837882041931
+        },
+        "rouge": {
+          "precision": 0.2857142857142857,
+          "recall": 0.2222222222222222,
+          "f1": 0.25
+        },
+        "meteor": 0.2314814814814815
+      }
+    },
+    "0205-bsquat.srt": {
+      "overlapping_pairs": 2,
+      "total_gt_subtitles": 3,
+      "total_pred_subtitles": 3,
+      "true_positives": 2,
+      "matched_gt_count": 2,
+      "matched_pred_count": 2,
+      "false_negatives_count": 1,
+      "false_positives_count": 1,
+      "false_negatives": [
+        {
+          "time": "6.17-8.50s",
+          "text": "Nice! Great depth on that squat!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "1.53-6.53s",
+          "text": "No need to go that low, keep it a controlled squat."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.6666666666664445,
+        "recall": 0.6666666666664445,
+        "f1": 0.6666666666659444
+      },
+      "scores": [
+        {
+          "gt_time": "10.03-12.10s",
+          "gt_text": "Punches are looking a little shallow though.",
+          "pred_text": "Punch it out at the top of the squat!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8481957316398621,
+              "recall": 0.8545483946800232,
+              "f1": 0.8513602018356323
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.06097560975609756
+          }
+        },
+        {
+          "gt_time": "18.00-20.13s",
+          "gt_text": "Squats are getting shallow too. Go deeper.",
+          "pred_text": "Squat deeper, thighs parallel to the floor!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.8623037934303284,
+              "recall": 0.8857441544532776,
+              "f1": 0.8738667964935303
+            },
+            "rouge": {
+              "precision": 0.14285714285714285,
+              "recall": 0.14285714285714285,
+              "f1": 0.14285714285714285
+            },
+            "meteor": 0.1111111111111111
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.8552497625350952,
+          "recall": 0.8701462745666504,
+          "f1": 0.8626134991645813
+        },
+        "rouge": {
+          "precision": 0.07142857142857142,
+          "recall": 0.07142857142857142,
+          "f1": 0.07142857142857142
+        },
+        "meteor": 0.08604336043360433
+      }
+    },
+    "0209-bsquat.srt": {
+      "overlapping_pairs": 1,
+      "total_gt_subtitles": 2,
+      "total_pred_subtitles": 3,
+      "true_positives": 1,
+      "matched_gt_count": 1,
+      "matched_pred_count": 1,
+      "false_negatives_count": 1,
+      "false_positives_count": 2,
+      "false_negatives": [
+        {
+          "time": "18.13-20.80s",
+          "text": "More power!"
+        }
+      ],
+      "false_positives": [
+        {
+          "time": "0.57-5.57s",
+          "text": "Squat deeper, thighs parallel to the floor!"
+        },
+        {
+          "time": "6.87-11.87s",
+          "text": "No need to go that low, keep it a controlled squat."
+        }
+      ],
+      "detection_metrics": {
+        "precision": 0.33333333333322224,
+        "recall": 0.49999999999975,
+        "f1": 0.39999999999936
+      },
+      "scores": [
+        {
+          "gt_time": "14.47-16.47s",
+          "gt_text": "Let's get some more pow in those punches.",
+          "pred_text": "Punch it out at the top of the squat!",
+          "metrics": {
+            "bertscore": {
+              "precision": 0.846385657787323,
+              "recall": 0.84373539686203,
+              "f1": 0.8450584411621094
+            },
+            "rouge": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "meteor": 0.05000000000000001
+          }
+        }
+      ],
+      "clip_averages": {
+        "bertscore": {
+          "precision": 0.846385657787323,
+          "recall": 0.84373539686203,
+          "f1": 0.8450584411621094
+        },
+        "rouge": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "meteor": 0.05000000000000001
+      }
+    }
+  },
+  "exercise_average": {
+    "similarity_average": {
+      "bertscore": {
+        "precision": 0.867443037884514,
+        "recall": 0.8675601354666499,
+        "f1": 0.8674427994659349
+      },
+      "rouge": {
+        "precision": 0.21851164708306003,
+        "recall": 0.16714852607708558,
+        "f1": 0.18587861918221338
+      },
+      "meteor": 0.20875485851942985
+    },
+    "detection_average": {
+      "precision": 0.3111111111111042,
+      "recall": 0.28571428571427987,
+      "f1": 0.29787234042502647,
+      "total_matched_gt": 14,
+      "total_matched_pred": 14,
+      "total_gt": 49,
+      "total_pred": 45,
+      "num_clips": 19
+    }
+  }
+}

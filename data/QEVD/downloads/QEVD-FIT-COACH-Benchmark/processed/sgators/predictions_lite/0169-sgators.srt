@@ -1,0 +1,16 @@
+1
+00:00:01,900 --> 00:00:06,900
+Keep your hands behind your head!
+
+2
+00:00:06,966 --> 00:00:11,966
+Keep your chest up!
+
+3
+00:00:12,033 --> 00:00:17,033
+Keep your hands behind your head!
+
+4
+00:00:18,500 --> 00:00:23,500
+Keep your chest up!
+

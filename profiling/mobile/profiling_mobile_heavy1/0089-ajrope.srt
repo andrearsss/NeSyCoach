@@ -1,0 +1,4 @@
+1
+00:00:25,166 --> 00:00:25,634
+Keep your arms further away from your body!
+

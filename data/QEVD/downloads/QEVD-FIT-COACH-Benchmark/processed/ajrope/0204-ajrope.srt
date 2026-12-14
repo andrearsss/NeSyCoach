@@ -1,0 +1,8 @@
+1
+00:00:03,434 --> 00:00:05,434
+It's not air pom-poms it's air jump rope. Get jumping!
+
+2
+00:00:15,967 --> 00:00:18,333
+It not air stand rope either, JUMP!
+

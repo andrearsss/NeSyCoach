@@ -1,0 +1,13 @@
+1
+00:00:02,867 --> 00:00:04,867
+Ok! Now try to get your feet closer together.
+
+2
+00:00:06,367 --> 00:00:08,367
+Your feet are still too close together!
+
+3
+00:00:10,467 --> 00:00:12,467
+If you can hear me, your feet are too close together!
+
+
